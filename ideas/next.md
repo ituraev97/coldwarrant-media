@@ -1,4 +1,4 @@
-# Ideas for today — 2026-11-28
+# Ideas for today — 2026-11-29
 
 Written automatically by the analytics dashboard. Verdict: Shorts стабильны: свежие dx1rXZJGNIM — 1 069 за 16 ч и 0haqf5JzQ_g — 997 за 19 ч (медиана Shorts 146). Long по-прежнему мертвы: 8 за неделю, медиана 5,5, свежие lKKE6rSfHws и o20aNwnkenw — по 1.
 
