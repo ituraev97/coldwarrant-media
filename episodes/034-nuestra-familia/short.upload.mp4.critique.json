@@ -1,0 +1,17 @@
+{
+ "file": "episodes/034-nuestra-familia/short.upload.mp4",
+ "fail": [],
+ "warn": [
+  "плоский звук: LRA 2.6 LU (нужно ≥ 3–4) — акценты не слышны, проверь сжатие голоса и уровень музыки"
+ ],
+ "frame0_mean": 33.443576388888886,
+ "frame0_std": 52.095509680548375,
+ "black_stretches": [],
+ "frozen_stretches": [],
+ "size": "1080x1920",
+ "frozen_share": 0.0,
+ "lufs": -14.2,
+ "true_peak": -1.4,
+ "lra": 2.6,
+ "low_energy_share": 0.421
+}
