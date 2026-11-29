@@ -1,4 +1,4 @@
-# Ideas for today — 2026-11-29
+# Ideas for today — 2026-11-30
 
 Written automatically by the analytics dashboard. Verdict: Shorts набирают около 1 000 (uSP20LuHyKc — 1 314, score 10,77; 0haqf5JzQ_g — 1 168, 9,57), а 10 long за 7 дней — по 0–7 просмотров при медиане long 7.
 
