@@ -57,3 +57,6 @@ Never use DVIDS videos titled "Lethal Kinetic Strike" or any footage showing peo
 - 029 CASE FILE 029 — Peter "Sana" Ojeda, Orange County Mexican Mafia (convicted 2006 + Jan. 13, 2016; Oct. 30, 2026 hook) — EVERGREEN SATURDAY — done 2026-11-28
 - 030 CASE FILE 030 — Kendrick "Peanut" Young, Four Deuce Oakland Crips, Dallas (ATF Operation Blue Laces; 300 months, Nov. 23, 2026) — done 2026-11-28
 - 031 CASE FILE 031 — Paul Johnson "PJ Glizzy", OGz, Bronx (40 years, Nov. 20, 2026; victim Jayquan McKenley) — done 2026-11-28
+- 032 CASE FILE 032 — Rafael Caro Quintero (EDNY 15-CR-208, plea offer Nov. 27, 2026; charged, not convicted) — done 2026-11-29
+- 033 CASE FILE 033 — Jeffrey Pike, Bandidos national president (life + 10, Sept. 26, 2018) — done 2026-11-29
+- 034 CASE FILE 034 — David "DC" Cervantes, Nuestra Familia (120 months, June 17, 2025) — done 2026-11-29
