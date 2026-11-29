@@ -1,45 +1,45 @@
 # Ideas for today — 2026-11-29
 
-Written automatically by the analytics dashboard. Verdict: Shorts стабильны: свежие dx1rXZJGNIM — 1 069 за 16 ч и 0haqf5JzQ_g — 997 за 19 ч (медиана Shorts 146). Long по-прежнему мертвы: 8 за неделю, медиана 5,5, свежие lKKE6rSfHws и o20aNwnkenw — по 1.
+Written automatically by the analytics dashboard. Verdict: Shorts набирают около 1 000 (uSP20LuHyKc — 1 314, score 10,77; 0haqf5JzQ_g — 1 168, 9,57), а 10 long за 7 дней — по 0–7 просмотров при медиане long 7.
 
-## 20261128-coldwarrant-1 · P1 · long
-**Feds Say a Mexican Mafia Leader Ran California's Streets From a Prison Cell**
+## 20261129-coldwarrant-1 · P1 · short
+**7 Leaders Accused of Running a Prison Gang Empire From Pelican Bay #shorts**
 
-Why: Свежий брейкаут California Reports 4b-MyM4bZXM «California Prison Gang EXPOSED As 7 Leaders Ran Empire From Pelican Bay» — 26 930 за 9 ч (outlier 17.7). Наш Short о тюремных звонках 7LJwpMjuLmk — 1 122.
-Evidence: https://youtu.be/4b-MyM4bZXM, https://youtu.be/7LJwpMjuLmk
+Why: Прорыв ≤72 ч: California Reports 4b-MyM4bZXM «California Prison Gang EXPOSED As 7 Leaders Ran Empire From Pelican Bay» — outlier 10,26, 50,9 тыс. за 24 ч. Наши поисковые запросы: «mexican mafia» (33), «aryan brotherhood» (8).
+Evidence: https://youtu.be/4b-MyM4bZXM, https://youtu.be/HHck4vi4Q5I
 
-## 20261128-coldwarrant-2 · P1 · short
-**AP: 1.4 Million Fentanyl Pills Moved Under DEA Watch. Most Never Recovered #shorts**
+## 20261129-coldwarrant-2 · P1 · short
+**MS-13 Is Now a Terrorist Organization. Here's What That Lets Feds Charge #shorts**
 
-Why: Новость от 26.11: по данным расследования AP, как минимум 1,4 млн таблеток фентанила прошли под наблюдением DEA, и большая часть не изъята.
+Why: Спрос на «MS-13» вырос в 5,12 раза (Google Trends: 47 против 9,2 в среднем за 90 дней), «ms 13» — второй поисковый запрос канала (22).
 Evidence: —
 
-## 20261128-coldwarrant-2 · P2 · short
-**Coast Guard Boards a Moving Narco Sub: What Was Inside #shorts**
+## 20261129-coldwarrant-3 · P2 · short
+**AP: 1.4 Million Fentanyl Pills Moved Under DEA Watch. Most Never Recovered #shorts**
 
-Why: Coast Guard снова лидирует: dx1rXZJGNIM — 1 069 за 16 ч, l62p2Z1eLiI — 919, 9rDYKK9jw28 — 318.
-Evidence: https://youtu.be/dx1rXZJGNIM, https://youtu.be/l62p2Z1eLiI
+Why: Новость ≤72 ч: расследование AP от 26.11 — «at least 1.4 million fentanyl pills moved under DEA surveillance, with most still unaccounted for».
+Evidence: —
 
-## 20261128-coldwarrant-4 · P2 · short
-**Mexico Is Furious About a DEA Tip Line. Here's What It Does #shorts**
+## 20261129-coldwarrant-4 · P2 · short
+**50,000 Carfentanil Pills From Phoenix: Washington Man Sentenced #shorts**
 
-Why: New York Post 28.11 и Norwalk Hour 27.11: Шейнбаум протестует против новой горячей линии DEA, через которую мексиканцы могут сообщать о преступниках и коррумпированных чиновниках.
+Why: AZ Family 27.11: «Washington man sentenced for trafficking 50,000 carfentanil pills from Phoenix». Спрос на «cartel» вырос в 1,91 раза.
 Evidence: —
 
 ## 20261128-coldwarrant-3 · P3 · long
 **Undercover Inside the Hells Angels: The ATF Agent Who Became a Member**
 
-Why: Evergreen-резерв для правила NEVER SKIP. Брейкаут по теме: Diabolical TV WxIaB_2uusY о боссе Hells Angels — outlier 31 за 23 ч, aJm8hn9ZSFc о Pagan's MC — outlier 19.4.
-Evidence: https://youtu.be/WxIaB_2uusY, https://youtu.be/aJm8hn9ZSFc
+Why: Evergreen для правила NEVER SKIP: у BingeWorthy oHhljBExymQ («Hells Angels… FBI Raids») 430 тыс., у Diabolical TV WxIaB_2uusY (босс Hells Angels) outlier 30,57 за 38 ч.
+Evidence: https://youtu.be/oHhljBExymQ, https://youtu.be/WxIaB_2uusY
 
 ## What works on this channel now
-- Перехваты Coast Guard: dx1rXZJGNIM «154-Foot Cutter Stops 2 Drug Boats» — 1 069 (hot 7.3), l62p2Z1eLiI — 919. Динамичное видео и цифры
-- Тоннели и тайники: 0haqf5JzQ_g «Cartel Tunnel Under a Store: 1,933 Feet, $45M» — 997, VbNtNyICf9I (капуста) — 1 009
-- Тюремные главари: 7LJwpMjuLmk «His Own Prison Phone Calls…» — 1 122 (7.7)
+- uSP20LuHyKc «Captured in a Firefight: 4 Soldiers Killed, 8 Detained in Guasave» — 1 314, score 10,77, AVP 69,6%.
+- 0haqf5JzQ_g «Cartel Tunnel Under a Store: 1,933 Feet, $45M of Cocaine» — 1 168 (9,57); dx1rXZJGNIM «154-Foot Cutter Stops 2 Drug Boats» — 1 073 (8,8); l62p2Z1eLiI (narco sub valve) — 970 (7,95).
+- Паттерн: картель, море или тоннель плюс размер или сумма в заголовке ($45M, 1,933 Feet, 154-Foot).
 
 ## What does not work
-- Long-дубли хитовых Shorts не срабатывают: Lofh13KQinI (тоннель) — 2, o20aNwnkenw (катер) — 1, -HGwJKHIYRA (narco sub) — 7. Зрители Shorts не переходят
-- 3 long за день 27.11, все с 1–7 просмотрами. Темп выпуска выше, чем канал может продвинуть
+- Местные уличные дела: zxMLOrOsFw0 (rapper killing) — 20, UpRrqST2F6E «Dead End Boss Man» — 3, их long Xh7QZlO1tg4 и fDgjybpWmoU — 2 и 0.
+- Все long: QuNvWZA2hUI — 1, lKKE6rSfHws — 2, o20aNwnkenw — 2 при 4 110 подписчиках. Трафик из подписок — всего 36 просмотров за 28 дней.
 
 ## Fix
-Остановить автоматический long-дубль каждого хитового Short (Lofh13KQinI — 2, o20aNwnkenw — 1) и вернуть график 1 long в 2 дня.
+Остановить темы местных уличных убийств (PJ Glizzy, Dead End Boss Man — 0–20 просмотров) и отдать эти слоты картелям, морским перехватам и MS-13.
