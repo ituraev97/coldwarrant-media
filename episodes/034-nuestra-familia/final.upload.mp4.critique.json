@@ -1,0 +1,29 @@
+{
+ "file": "episodes/034-nuestra-familia/final.upload.mp4",
+ "fail": [],
+ "warn": [
+  "плоский звук: LRA 2.3 LU (нужно ≥ 3–4) — акценты не слышны, проверь сжатие голоса и уровень музыки",
+  "4 событий без чёткого звукового акцента"
+ ],
+ "frame0_mean": 31.510850694444443,
+ "frame0_std": 51.52531794377279,
+ "black_stretches": [
+  [
+   38.5333,
+   39.0667
+  ]
+ ],
+ "frozen_stretches": [],
+ "size": "2560x1440",
+ "frozen_share": 0.0,
+ "lufs": -15.0,
+ "true_peak": -1.7,
+ "lra": 2.3,
+ "low_energy_share": 0.398,
+ "weak_events": [
+  "reveal@38.0s rise -6.3dB off 74ms",
+  "chapter@51.2s rise 0.4dB off 76ms",
+  "reveal@690.2s rise -11.1dB off 29ms",
+  "reveal@744.5s rise -1.2dB off 67ms"
+ ]
+}

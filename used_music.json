@@ -19,6 +19,15 @@
     "music_somber_03.mp3",
     "music_somber_01.mp3"
    ]
+  },
+  {
+   "id": "034",
+   "tracks": [
+    "music_dark_04.mp3",
+    "music_dark_05.mp3",
+    "music_dark_03.mp3",
+    "music_dark_06.mp3"
+   ]
   }
  ]
 }

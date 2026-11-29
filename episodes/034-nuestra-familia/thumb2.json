@@ -1,0 +1,28 @@
+{
+ "image": "/home/claude/coldwarrant-media/episodes/034-nuestra-familia/plates/plate_A_nf.png",
+ "pos": "50% 50%",
+ "zoom": 100,
+ "A": {
+  "image": "/home/claude/coldwarrant-media/episodes/034-nuestra-familia/plates/plate_A_nf.png",
+  "pos": "50% 50%",
+  "zoom": 110,
+  "l1": "NUESTRA",
+  "l2": "FAMILIA",
+  "c1": "w",
+  "c2": "y",
+  "tag": "10 YEARS",
+  "s1": 190
+ },
+ "B": {
+  "image": "/home/claude/coldwarrant-media/episodes/034-nuestra-familia/plates/plate_B_nf.png",
+  "pos": "50% 50%",
+  "zoom": 100,
+  "l1": "WIRETAPPED",
+  "l2": "CALLS",
+  "c1": "y",
+  "c2": "w",
+  "side": "right",
+  "tag": "OAKLAND",
+  "s1": 150
+ }
+}
