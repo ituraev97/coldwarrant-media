@@ -1,0 +1,25 @@
+{
+ "image": "/home/claude/coldwarrant-media/episodes/033-bandidos-pike/plates/plate_B_bd.png",
+ "pos": "50% 50%",
+ "zoom": 100,
+ "A": {
+  "image": "/home/claude/coldwarrant-media/episodes/033-bandidos-pike/plates/plate_B_bd.png",
+  "pos": "50% 50%",
+  "zoom": 112,
+  "l1": "LIFE + 10",
+  "l2": "BANDIDOS",
+  "c1": "y",
+  "c2": "w",
+  "tag": "SENTENCED"
+ },
+ "B": {
+  "image": "/home/claude/coldwarrant-media/episodes/033-bandidos-pike/plates/plate_A_bd.png",
+  "pos": "50% 50%",
+  "zoom": 100,
+  "l1": "8 COUNTS",
+  "l2": "GUILTY",
+  "c1": "w",
+  "c2": "r",
+  "side": "right"
+ }
+}

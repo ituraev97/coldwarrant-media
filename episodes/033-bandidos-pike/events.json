@@ -1,0 +1,154 @@
+{
+ "duration": 654.88,
+ "events": [
+  {
+   "t": 0.0,
+   "type": "open"
+  },
+  {
+   "t": 3.45,
+   "type": "number"
+  },
+  {
+   "t": 11.02,
+   "type": "reveal",
+   "strength": 1
+  },
+  {
+   "t": 42.43,
+   "type": "chapter"
+  },
+  {
+   "t": 48.6,
+   "type": "chapter"
+  },
+  {
+   "t": 48.6,
+   "type": "cut",
+   "ambience": "amb_room"
+  },
+  {
+   "t": 60.38,
+   "type": "number"
+  },
+  {
+   "t": 117.93,
+   "type": "photo"
+  },
+  {
+   "t": 137.5,
+   "type": "chapter"
+  },
+  {
+   "t": 137.5,
+   "type": "cut",
+   "ambience": "amb_city"
+  },
+  {
+   "t": 164.4,
+   "type": "doc"
+  },
+  {
+   "t": 165.3,
+   "type": "stamp"
+  },
+  {
+   "t": 201.83,
+   "type": "chapter"
+  },
+  {
+   "t": 201.83,
+   "type": "cut",
+   "ambience": "amb_desert"
+  },
+  {
+   "t": 287.03,
+   "type": "doc"
+  },
+  {
+   "t": 287.93,
+   "type": "stamp"
+  },
+  {
+   "t": 309.83,
+   "type": "chapter"
+  },
+  {
+   "t": 309.83,
+   "type": "cut",
+   "ambience": "amb_industrial"
+  },
+  {
+   "t": 345.13,
+   "type": "doc"
+  },
+  {
+   "t": 346.03,
+   "type": "stamp"
+  },
+  {
+   "t": 402.87,
+   "type": "doc"
+  },
+  {
+   "t": 403.77,
+   "type": "stamp"
+  },
+  {
+   "t": 429.87,
+   "type": "chapter"
+  },
+  {
+   "t": 429.87,
+   "type": "cut",
+   "ambience": "amb_room"
+  },
+  {
+   "t": 529.72,
+   "type": "number"
+  },
+  {
+   "t": 534.17,
+   "type": "doc"
+  },
+  {
+   "t": 535.07,
+   "type": "stamp"
+  },
+  {
+   "t": 542.99,
+   "type": "reveal",
+   "strength": 1
+  },
+  {
+   "t": 549.97,
+   "type": "chapter"
+  },
+  {
+   "t": 549.97,
+   "type": "cut",
+   "ambience": "amb_city"
+  },
+  {
+   "t": 564.02,
+   "type": "reveal",
+   "strength": 1
+  },
+  {
+   "t": 579.1,
+   "type": "doc"
+  },
+  {
+   "t": 580.0,
+   "type": "stamp"
+  },
+  {
+   "t": 625.1,
+   "type": "doc"
+  },
+  {
+   "t": 626.0,
+   "type": "stamp"
+  }
+ ]
+}

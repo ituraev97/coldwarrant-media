@@ -1,0 +1,20 @@
+# REPORT — CASE FILE 033 (episode B)
+- **Title:** Inside the Bandidos: Jeffrey Pike Got Life Plus 10 Years (INSIDE format, 56 chars)
+- **Length:** 10:55 (654.9 s), ~1,640 spoken words, voice = channel Kokoro blend, long-form speed <= 1.0
+- **Case:** Jeffrey Fay Pike, Bandidos national president, W.D. Tex., Operation Texas Rocker. Convicted May 17 2018 on 8 counts; sentenced Sept 26 2018 to life + 10; 5th Cir. affirmed Aug 5 2020.
+- **Summary:** A document-driven biography of the office, not the man: the club, the Benesh order (2006), the Cossacks war, the 2016 arrests, the trial and the sentence. It says plainly that the public record has no childhood or origin story.
+- **Chapters:** 0:00 sentence / 0:48 club / 2:17 order / 3:21 war / 5:09 investigation / 7:09 trial / 9:09 sentence + appeal / 10:01 what it shows.
+- **Finalize verdict (3rd encode = 2nd rerun):** `{"fails": [], "lra": 2.1, "lufs": -14.9, "repeat_share": 0.135, "cross_share": 0.02, "frozen_share": 0.0, "verdict": "PASS"}` (first run FAILed: true peak -0.1 dBTP and repeat_share 0.252; fixed by -0.9 dB at mux and re-cutting repeated shots/varied cards).
+- **Critique:** fail [] ; warnings: LRA 2.1 LU (< 3-4) and 6 sound events without clear accent (see below). No black stretches, no frozen picture.
+- **Variety:** PASS (repeat 13.5%, top visual 4.6%, cross 2%). 28 distinct source pictures (18 relay news clips, 9 DVIDS videos + 1 still) plus designed graphics, cards 18.4% of runtime.
+- **Pause histogram:** gap values 0.4-2.0 s; most common value 0.8 s = 18% of pauses (<= 30%).
+- **Fact-check:** NO independent agent was available (no Agent tool). A strict separate self-check pass was done and documented in FACTCHECK.md (2 lines edited: c3 motive attributed to prosecutors, i4 "same day"). Lead should treat it as self-checked.
+- **Skipped / gaps (honest):**
+  - No SFX/ambience library files exist on this machine (tools/cinema/library holds only library.json; Openverse unreachable). Mix = voice + music (Kevin MacLeod CC BY via archive.org: Deep Haze, Darkening Developments, Dark Times, Dark Standoff, Ghost Processional, Epic Unease) -> low LRA warning, no whooshes/paper hits. music ledger updated (used_music.json).
+  - justice.gov serves a bot challenge; read via WebFetch summaries and dea.gov; no real documents/photos from the case exist on those pages, so cards are designed typography labeled as summaries.
+  - No federal photo of Pike was available -> thumbnails use AI atmosphere plates (cw1129: vest on fence, motorcycles at night; no faces). Pike's face appears only inside labeled news clips.
+  - Relay clip kcen_stand was a different trial (Twin Peaks) and was not used. Waco only mentioned as context per KSAT/Click2Houston (no one in this case charged).
+  - Opinion says "all thirteen counts" for both men; DOJ says Pike 8 counts. Script uses DOJ (8). 23-month (DOJ) vs 3.5-year (Click2Houston) investigation both stated, attributed.
+  - Generic ICE/FBI DVIDS B-roll (other operations) is labeled FILE FOOTAGE. The Short is a vertical fit over blurred background (letterboxed).
+  - Not scheduled in Metricool, no drop-* push. Final.mp4 / final.upload.mp4 / short.mp4 are local only (not committed).
+- **Heavy lock:** taken 033-bandidos-pike for gfx/build/mux/finalize and released after the Short.

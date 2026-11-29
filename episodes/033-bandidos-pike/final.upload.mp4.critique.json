@@ -1,0 +1,26 @@
+{
+ "file": "episodes/033-bandidos-pike/final.upload.mp4",
+ "fail": [],
+ "warn": [
+  "плоский звук: LRA 2.1 LU (нужно ≥ 3–4) — акценты не слышны, проверь сжатие голоса и уровень музыки",
+  "6 событий без чёткого звукового акцента"
+ ],
+ "frame0_mean": 77.88932291666667,
+ "frame0_std": 50.67778788198043,
+ "black_stretches": [],
+ "frozen_stretches": [],
+ "size": "2560x1440",
+ "frozen_share": 0.0,
+ "lufs": -14.9,
+ "true_peak": -1.7,
+ "lra": 2.1,
+ "low_energy_share": 0.417,
+ "weak_events": [
+  "reveal@11.0s rise -4.0dB off -74ms",
+  "chapter@42.4s rise -1.5dB off -78ms",
+  "chapter@201.8s rise -2.9dB off -63ms",
+  "chapter@309.8s rise -1.6dB off -77ms",
+  "reveal@543.0s rise -3.1dB off 58ms",
+  "reveal@564.0s rise -0.2dB off 67ms"
+ ]
+}
