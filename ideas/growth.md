@@ -86,12 +86,12 @@ Engine: Chatterbox **Turbo** on the office PC / relay since 2026-11-28 (≈4.5×
 - Check the Whisper QA report: any line with similarity < 0.86 or a misread name is re-voiced before rendering.
 
 ## Last video — measured automatically (2026-11-29)
-"Convicted Twice, He Still Gave Mexican Mafia Orders From a Cell": FIX in the next episode:
-- frozen picture 46% of the runtime (limit 10%), longest 18 s
-- flat sound: loudness range 2.5 LU (need 4+)
+"40 Years for One Morning: The PJ Glizzy Case": FIX in the next episode:
+- frozen picture 40% of the runtime (limit 10%), longest 14 s
+- repeated pictures 25% (limit 15%)
+- flat sound: loudness range 2.6 LU (need 4+)
 - frame 0 is black
-- served at 1080p max (662 kbit/s) — upload the 1440p master (deliver.py)
-- 21.8 minutes long — aim for 10–15
+- served at 1080p max (988 kbit/s) — upload the 1440p master (deliver.py)
 
 ## This channel
 - MEASURED 2026-11-29 on your latest long video: 46% of the runtime was a frozen picture (89 pieces, up to 18 s), 15 of 24 sampled frames were dark text cards, frame 0 was black, captions too small, a caption said "an empty cell" over a gym. Next episode: cards ≤ 20% of runtime and always over moving footage, real footage/maps/document pushes instead, first frame = strongest shot, captions ≥ 48 px at 1080p.
