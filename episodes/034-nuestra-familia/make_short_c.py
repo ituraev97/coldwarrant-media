@@ -1,7 +1,10 @@
 #!/usr/bin/env python3
-"""CASE FILE 034 trailer Short, 1080x1920, from video_raw.mp4 + sd/mix.wav. Footage segments: square crop around the 1.5x picture; card segment: full width over blurred bg."""
+"""CASE FILE 034 trailer Short, 1080x1920, from video_raw.mp4 + sd/mix.wav. Layout (owner 2026-11-29 "fix the Shorts", qa_gate picture >= 55%): tools/cinema/vertical.py window — every footage segment
+("win") fills a 1080x1180 window at y=380 (centre crop, slow push-in); a 16:9 card with text ("card", keep <= 3 s) sits full width
+in that window on the brand-dark colour. Number/hook in the band above, captions in the band below. No blurred-copy fill."""
 import json, subprocess, os, re, importlib.util, sys
 EP = os.path.dirname(os.path.abspath(__file__)); os.chdir(EP); sys.path.insert(0, EP)
+sys.path.insert(0, os.path.join(EP, "..", "..", "tools", "cinema")); from vertical import window, BG
 from lines_c import T
 ids = [x[0] for x in T]; tm = json.load(open("timing.json")); st, vd = tm["starts"], tm["vdur"]
 spec = importlib.util.spec_from_file_location("e", "episode.py"); E = importlib.util.module_from_spec(spec); spec.loader.exec_module(E)
@@ -10,18 +13,17 @@ def disp(t):
     return t
 S = lambda k: st[ids.index(k)]; D = lambda k: vd[ids.index(k)]
 segs = [  # (a, b, mode)
- (0.0, S("c1") + D("c1") + 0.3, "sq"),
- (S("c2") - 0.1, S("c3") + D("c3") + 0.25, "sq"),
- (S("c6") - 0.1, S("c7") + D("c7") + 0.25, "full"),
- (S("c8") - 0.1, S("c8") + 3.95, "sq"),
+ (0.0, S("c1") + D("c1") + 0.3, "win"),
+ (S("c2") - 0.1, S("c3") + D("c3") + 0.25, "win"),
+ (S("c6") - 0.1, S("c7") + D("c7") + 0.25, "card"),
+ (S("c8") - 0.1, S("c8") + 3.95, "win"),
 ]
 n = len(segs); XF = 0.12
 fc = []
 for k, (a, b, m) in enumerate(segs):
-    base = f"[0:v]trim={a:.3f}:{b:.3f},setpts=PTS-STARTPTS,fps=30,split[x{k}][y{k}];[x{k}]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,boxblur=40:3,eq=brightness=-0.3:saturation=0.8[bg{k}];"
-    if m == "sq": base += f"[y{k}]crop=1080:1080:420:0[fg{k}];"
-    else: base += f"[y{k}]scale=1080:-2:flags=lanczos[fg{k}];"
-    base += f"[bg{k}][fg{k}]overlay=0:(H-h)/2-80,setsar=1[v{k}]"
+    src = f"[0:v]trim={a:.3f}:{b:.3f},setpts=PTS-STARTPTS[s{k}];"
+    if m == "win": base = src + window(f"[s{k}]", f"[v{k}]", b - a, tag=f"w{k}")
+    else: base = src + f"[s{k}]fps=30,scale=1080:-2:flags=lanczos,setsar=1[fg{k}];color=c={BG}:s=1080x1920:r=30:d={b - a + 1:.3f}[bg{k}];[bg{k}][fg{k}]overlay=0:(380+590)-h/2:shortest=1,format=yuv420p[v{k}]"
     fc.append(base); fc.append(f"[1:a]atrim={a:.3f}:{b:.3f},asetpts=PTS-STARTPTS[a{k}]")
 fc.append("".join(f"[v{k}]" for k in range(n)) + f"concat=n={n}:v=1:a=0[vs]")
 prev = "[a0]"
@@ -43,11 +45,11 @@ WrapStyle: 2
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Cap,Oswald Medium,84,&H00F2F2F2,&H00FFFFFF,&H00000000,&H78000000,0,0,0,0,100,100,0.6,0,1,6,2,2,60,60,520,1
-Style: Num,Anton,170,&H004D7AFF,&H00FFFFFF,&H00000000,&H78000000,0,0,0,0,100,100,0,0,1,10,3,8,40,40,200,1
-Style: Sub,Oswald,52,&H0034B1F2,&H00FFFFFF,&H00000000,&H78000000,1,0,0,0,100,100,3,0,1,5,2,8,40,40,430,1
+Style: Cap,Oswald Medium,80,&H00F2F2F2,&H00FFFFFF,&H00000000,&H78000000,0,0,0,0,100,100,0.6,0,1,6,2,2,60,60,170,1
+Style: Num,Anton,170,&H004D7AFF,&H00FFFFFF,&H00000000,&H78000000,0,0,0,0,100,100,0,0,1,10,3,8,40,40,40,1
+Style: Sub,Oswald,50,&H0034B1F2,&H00FFFFFF,&H00000000,&H78000000,1,0,0,0,100,100,3,0,1,5,2,8,40,40,265,1
 Style: Lab,IBM Plex Mono SemiBold,30,&H00F2F2F2,&H00FFFFFF,&H00000000,&H90000000,0,0,0,0,100,100,2,0,3,6,0,8,40,40,1500,1
-Style: End,Oswald,92,&H00FFFFFF,&H00FFFFFF,&H00000000,&H78000000,1,0,0,0,100,100,1,0,1,8,2,2,60,60,240,1
+Style: End,Oswald,84,&H00FFFFFF,&H00FFFFFF,&H00000000,&H78000000,1,0,0,0,100,100,1,0,1,8,2,2,60,60,150,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
