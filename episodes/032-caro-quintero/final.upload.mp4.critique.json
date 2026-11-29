@@ -1,0 +1,41 @@
+{
+ "file": "episodes/032-caro-quintero/final.upload.mp4",
+ "fail": [],
+ "warn": [
+  "плоский звук: LRA 2.6 LU (нужно ≥ 3–4) — акценты не слышны, проверь сжатие голоса и уровень музыки",
+  "4 событий без чёткого звукового акцента"
+ ],
+ "frame0_mean": 97.734375,
+ "frame0_std": 77.94304209751458,
+ "black_stretches": [
+  [
+   33.9667,
+   34.5333
+  ],
+  [
+   278.1,
+   278.6
+  ],
+  [
+   499.9,
+   501.033
+  ],
+  [
+   513.9,
+   514.567
+  ]
+ ],
+ "frozen_stretches": [],
+ "size": "2560x1440",
+ "frozen_share": 0.0,
+ "lufs": -14.8,
+ "true_peak": -1.6,
+ "lra": 2.6,
+ "low_energy_share": 0.363,
+ "weak_events": [
+  "chapter@122.5s rise -8.9dB off -19ms",
+  "number@266.8s rise 1.4dB off 52ms",
+  "chapter@281.9s rise 1.9dB off 44ms",
+  "number@380.0s rise 1.5dB off 80ms"
+ ]
+}

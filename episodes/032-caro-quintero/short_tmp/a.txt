@@ -1,0 +1,4 @@
+file '/home/claude/coldwarrant-media/episodes/032-caro-quintero/short_tmp/a0.wav'
+file '/home/claude/coldwarrant-media/episodes/032-caro-quintero/short_tmp/a1.wav'
+file '/home/claude/coldwarrant-media/episodes/032-caro-quintero/short_tmp/a2.wav'
+file '/home/claude/coldwarrant-media/episodes/032-caro-quintero/short_tmp/a3.wav'
