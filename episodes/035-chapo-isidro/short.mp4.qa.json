@@ -1,0 +1,105 @@
+{
+ "file": "/home/claude/coldwarrant-media/episodes/035-chapo-isidro/short.mp4",
+ "type": "short",
+ "duration": 26.43,
+ "size": "1080x1920",
+ "verdict": "PASS",
+ "fails": [],
+ "warns": [],
+ "checks": {
+  "format": {
+   "size": "1080x1920",
+   "duration": 26.43,
+   "fps": 30.0,
+   "vcodec": "h264",
+   "status": "PASS"
+  },
+  "audio": {
+   "codec": "aac",
+   "rate": 96000,
+   "channels": 2,
+   "audio_duration": 26.41,
+   "lufs": -14.0,
+   "true_peak": -1.5,
+   "lra": 3.3,
+   "rms_db": {
+    "1": -17.394734,
+    "2": -17.394718,
+    "all": -17.394726
+   },
+   "silences": [],
+   "status": "PASS"
+  },
+  "voice": {
+   "narrator_median_hz": 106.7,
+   "limit_hz": 180,
+   "verdict": "PASS",
+   "status": "PASS"
+  },
+  "mix": {
+   "integrated": -14.0,
+   "speech": -13.4,
+   "pauses": -53.5,
+   "voice_over_background_db": 40.1,
+   "verdict": "PASS",
+   "status": "PASS"
+  },
+  "decode": {
+   "mode": "2fps",
+   "frames": 53,
+   "gop_s": 6.3,
+   "status": "PASS"
+  },
+  "stills": {
+   "black": [],
+   "frozen": [],
+   "packet_threshold": 377,
+   "candidates": 0,
+   "status": "PASS"
+  },
+  "opening": {
+   "frame0_mean": 46.9,
+   "black_frames": 0,
+   "frames": 12,
+   "max_step": 18.25,
+   "change_0_to_3s": 26.31,
+   "status": "PASS"
+  },
+  "variety": {
+   "samples": 27,
+   "sample_step_s": 1.0,
+   "repeat_share": 0.0,
+   "repeat_share_sampled": 0.0,
+   "top_visual": 0.037,
+   "status": "PASS"
+  },
+  "picture": {
+   "picture_share": 0.615,
+   "moving_block_share": 0.637,
+   "hard_edges_rows": [
+    380,
+    1560
+   ],
+   "hard_edges_cols": [],
+   "rows_profile": "......###################.+...",
+   "status": "PASS"
+  },
+  "text": {
+   "frames": 53,
+   "median_blocks": 2.0,
+   "max_blocks": 4,
+   "share_frames_ge3": 0.132,
+   "method": "heuristic (no OCR)",
+   "status": "PASS"
+  },
+  "thumbnail": {
+   "skipped": "Short",
+   "status": "PASS"
+  }
+ },
+ "sheet": "/home/claude/coldwarrant-media/episodes/035-chapo-isidro/short.mp4.qa.sheet.jpg",
+ "json": "/home/claude/coldwarrant-media/episodes/035-chapo-isidro/short.mp4.qa.json",
+ "runtime_s": 6.3,
+ "checked": "2026-11-30T08:14:03+0500",
+ "file_size": 14601715
+}

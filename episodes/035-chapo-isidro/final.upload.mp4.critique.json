@@ -1,0 +1,18 @@
+{
+ "file": "episodes/035-chapo-isidro/final.upload.mp4",
+ "fail": [],
+ "warn": [
+  "плоский звук: LRA 2.2 LU (нужно ≥ 3–4) — акценты не слышны, проверь сжатие голоса и уровень музыки"
+ ],
+ "frame0_mean": 62.782552083333336,
+ "frame0_std": 49.98579684812903,
+ "black_stretches": [],
+ "frozen_stretches": [],
+ "size": "2560x1440",
+ "frozen_share": 0.0,
+ "lufs": -15.0,
+ "true_peak": -1.9,
+ "lra": 2.2,
+ "low_energy_share": 0.266,
+ "weak_events": []
+}

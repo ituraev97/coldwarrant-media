@@ -1,0 +1,42 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Oswald Medium,80,&H00F2F2F2,&H00FFFFFF,&H00000000,&H78000000,0,0,0,0,100,100,0.6,0,1,6,2,2,60,60,170,1
+Style: Num,Anton,170,&H004D7AFF,&H00FFFFFF,&H00000000,&H78000000,0,0,0,0,100,100,0,0,1,10,3,8,40,40,40,1
+Style: Sub,Oswald,50,&H0035B1F2,&H00FFFFFF,&H00000000,&H78000000,1,0,0,0,100,100,3,0,1,5,2,8,40,40,265,1
+Style: Lab,IBM Plex Mono SemiBold,30,&H00F2F2F2,&H00FFFFFF,&H00000000,&H90000000,0,0,0,0,100,100,2,0,3,6,0,8,40,40,1500,1
+Style: End,Oswald,84,&H00FFFFFF,&H00FFFFFF,&H00000000,&H78000000,1,0,0,0,100,100,1,0,1,8,2,2,60,60,150,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.36,0:00:02.17,Cap,,0,0,0,,Four times, Mexican authorities
+Dialogue: 0,0:00:02.19,0:00:03.48,Cap,,0,0,0,,say, they detained the
+Dialogue: 0,0:00:03.50,0:00:04.54,Cap,,0,0,0,,man in this story.
+Dialogue: 0,0:00:04.56,0:00:05.78,Cap,,0,0,0,,Four times, he walked
+Dialogue: 0,0:00:05.80,0:00:06.08,Cap,,0,0,0,,free.
+Dialogue: 0,0:00:07.28,0:00:08.40,Cap,,0,0,0,,On the night of
+Dialogue: 0,0:00:08.42,0:00:09.32,Cap,,0,0,0,,Friday, Nov.
+Dialogue: 0,0:00:09.34,0:00:10.92,Cap,,0,0,0,,20, 2026, 14 military
+Dialogue: 0,0:00:10.94,0:00:12.91,Cap,,0,0,0,,aircraft and 361 personnel
+Dialogue: 0,0:00:12.93,0:00:14.05,Cap,,0,0,0,,took part in an
+Dialogue: 0,0:00:14.07,0:00:15.89,Cap,,0,0,0,,operation to capture him
+Dialogue: 0,0:00:15.91,0:00:16.88,Cap,,0,0,0,,in on a house
+Dialogue: 0,0:00:16.90,0:00:18.25,Cap,,0,0,0,,in Guasave, in the
+Dialogue: 0,0:00:18.27,0:00:20.16,Cap,,0,0,0,,Mexican state of Sinaloa.
+Dialogue: 0,0:00:21.31,0:00:22.82,Cap,,0,0,0,,Mexican officials say four
+Dialogue: 0,0:00:22.84,0:00:23.36,Cap,,0,0,0,,soldiers and at least
+Dialogue: 1,0:00:00.01,0:00:03.42,Lab,,0,0,0,,SOURCE: MEXICAN DEFENSE SECRETARIAT
+Dialogue: 1,0:00:03.44,0:00:07.27,Lab,,0,0,0,,SOURCE: MEXICAN DEFENSE SECRETARIAT
+Dialogue: 1,0:00:07.29,0:00:10.64,Lab,,0,0,0,,FILE FOOTAGE · U.S. HELICOPTERS · NOT THIS RAID
+Dialogue: 1,0:00:10.66,0:00:14.04,Lab,,0,0,0,,SOURCE: MEXICAN DEFENSE SECRETARIAT
+Dialogue: 1,0:00:14.06,0:00:17.40,Lab,,0,0,0,,FILE FOOTAGE · U.S. HELICOPTERS · NOT THIS RAID
+Dialogue: 1,0:00:21.32,0:00:23.41,Lab,,0,0,0,,FILE FOOTAGE · U.S. HELICOPTERS · NOT THIS RAID
+Dialogue: 1,0:00:00.20,0:00:23.41,Num,,0,0,0,,4 TIMES
+Dialogue: 1,0:00:00.20,0:00:23.41,Sub,,0,0,0,,DETAINED, THEN FREED
+Dialogue: 1,0:00:23.41,0:00:26.41,Num,,0,0,0,,CHAPO ISIDRO
+Dialogue: 1,0:00:23.41,0:00:26.41,End,,0,0,0,,Full story on the channel.
