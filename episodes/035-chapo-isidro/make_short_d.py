@@ -20,15 +20,16 @@ segs = [(0.0, S("l00") + D("l00") + 0.25, "win"),
         (S("l01") - 0.05, S("l01") + D("l01") + 0.2, "win"),
         (S("l59") - 0.05, cut59 + 0.15, "win")]
 n = len(segs); XF = 0.12
+PADS = [1.0, 1.0, 0.0]
 fc = []
 for k, (a, b, m) in enumerate(segs):
-    fc.append(f"[{2*k}:v]setpts=PTS-STARTPTS[s{k}];" + window(f"[s{k}]", f"[v{k}]", b - a, tag=f"w{k}"))
-    fc.append(f"[{2*k+1}:a]asetpts=PTS-STARTPTS[a{k}]")
+    fc.append(f"[{2*k}:v]setpts=PTS-STARTPTS[s{k}];" + window(f"[s{k}]", f"[v{k}]", b - a + PADS[k], tag=f"w{k}"))
+    fc.append(f"[{2*k+1}:a]asetpts=PTS-STARTPTS,apad=pad_dur={PADS[k]}[a{k}]" if PADS[k] else f"[{2*k+1}:a]asetpts=PTS-STARTPTS[a{k}]")
 fc.append("".join(f"[v{k}]" for k in range(n)) + f"concat=n={n}:v=1:a=0[vs]")
 prev = "[a0]"
 for k in range(1, n):
     fc.append(f"{prev}[a{k}]acrossfade=d={XF}:c1=tri:c2=tri[ax{k}]"); prev = f"[ax{k}]"
-parts = [b - a for a, b, _ in segs]; total = sum(parts) - XF * (n - 1)
+parts = [b - a + p for (a, b, _), p in zip(segs, PADS)]; total = sum(parts) - XF * (n - 1)
 def remap(t):
     acc = 0.0
     for (a, b, _), d in zip(segs, parts):
@@ -85,9 +86,9 @@ ev.append(f"Dialogue: 1,{ts(endt)},{ts(total)},Num,,0,0,0,,CHAPO ISIDRO")
 ev.append(f"Dialogue: 1,{ts(endt)},{ts(total)},End,,0,0,0,,Full story on the channel.")
 open("short.ass", "w", encoding="utf-8").write(head + "\n".join(ev) + "\n")
 fc.append(f"[vs]ass=short.ass:fontsdir=/root/.fonts[vo]")
-fc.append(f"{prev}afade=t=out:st={total-1.2:.2f}:d=1.2,loudnorm=I=-14:TP=-1.5:LRA=11[ao]")
+fc.append(f"anoisesrc=d={total+1:.2f}:c=brown:a=0.006:r=48000,aformat=channel_layouts=stereo[nz];{prev}[nz]amix=inputs=2:duration=first:normalize=0,afade=t=out:st={total-1.2:.2f}:d=1.2,loudnorm=I=-14:TP=-1.5:LRA=11[ao]")
 INP = []
-for a, b, _ in segs: INP += ["-ss", f"{a:.3f}", "-t", f"{b-a:.3f}", "-i", "video_raw.mp4", "-ss", f"{a:.3f}", "-t", f"{b-a:.3f}", "-i", "short_bed.wav"]
+for a, b, _ in segs: INP += ["-ss", f"{a:.3f}", "-t", f"{b-a+PADS[segs.index((a,b,_))]:.3f}", "-i", "video_raw.mp4", "-ss", f"{a:.3f}", "-t", f"{b-a:.3f}", "-i", "short_bed.wav"]
 subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-y"] + INP + ["-filter_complex", ";".join(fc), "-map", "[vo]", "-map", "[ao]",
   "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-t", f"{total:.2f}", "short.mp4"], check=True)
 print("short", round(total, 1))
