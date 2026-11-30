@@ -60,3 +60,4 @@ Never use DVIDS videos titled "Lethal Kinetic Strike" or any footage showing peo
 - 032 CASE FILE 032 — Rafael Caro Quintero (EDNY 15-CR-208, plea offer Nov. 27, 2026; charged, not convicted) — done 2026-11-29
 - 033 CASE FILE 033 — Jeffrey Pike, Bandidos national president (life + 10, Sept. 26, 2018) — done 2026-11-29
 - 034 CASE FILE 034 — David "DC" Cervantes, Nuestra Familia (120 months, June 17, 2025) — done 2026-11-29
+- 035 CASE FILE 035 — Fausto Isidro Meza Flores 'Chapo Isidro' (captured Nov. 20, 2026, Guasave; charged/alleged in D.C., bound over in Mexico Nov. 28) — voiced/built 2026-11-30 for Dec. 1 slot A — uploaded via relay, scheduled Dec. 1 12:00 ET (Short 11:00 ET); B and C not made

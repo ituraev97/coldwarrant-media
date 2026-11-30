@@ -28,6 +28,15 @@
     "music_dark_03.mp3",
     "music_dark_06.mp3"
    ]
+  },
+  {
+   "id": "035",
+   "tracks": [
+    "music_tension_01.mp3",
+    "music_investigative_01.mp3",
+    "music_tension_02.mp3",
+    "music_tension_01.mp3"
+   ]
   }
  ]
 }

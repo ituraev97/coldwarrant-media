@@ -1,0 +1,25 @@
+import json
+HD=lambda s:"CASE FILE 035 · "+s
+DJ="SOURCE: U.S. DEPARTMENT OF JUSTICE · NOV. 21, 2026"
+G=[]
+def add(key,type,**k): G.append(dict(key=key,type=type,**k))
+add("title","title",title="CHAPO ISIDRO: THE RAID",sub="CASE FILE 035 · CHARGED, NOT CONVICTED")
+add("end","title",title="CHARGED, NOT CONVICTED",sub="FAUSTO ISIDRO MEZA FLORES · CASE FILE 035")
+add("num4","num",kicker="MEXICAN OFFICIALS, NOV. 23, 2026",text="4 TIMES",sub="DETAINED, THEN FREED",sub2="Reasons not published",source="SOURCE: MEXICAN SECURITY AND DEFENSE OFFICIALS, AS REPORTED BY N+ AND LA RAZON",fs=330,color="#FF7A4D")
+add("num14","num",kicker="DEFENSE SECRETARY TREVILLA, NOV. 23",text="14 AIRCRAFT",sub="361 PERSONNEL",sub2="Operation Centella, Guasave, Sinaloa",source="SOURCE: DEFENSE SECRETARY RICARDO TREVILLA, VIA FORBES MEXICO / REUTERS",fs=250,color="#F2B134")
+add("num5m","num",kicker="STATE DEPARTMENT NARCOTICS REWARDS PROGRAM",text="$5 MILLION",sub="REWARD OFFERED",sub2="FBI Ten Most Wanted since Feb. 4, 2025",source=DJ,fs=260,color="#FF7A4D")
+add("num44","num",kicker="DEPARTMENT OF JUSTICE",text="AGE 44",sub="FROM SONORA, MEXICO",sub2="Birthplace and birth date: not officially published",source=DJ,fs=330,color="#F2B134")
+add("q_blanche","quote",kicker="NOV. 21, 2026 · U.S. ATTORNEY GENERAL",q="We commend Mexico's military and special forces on last night's capture of Sinaloa Cartel senior leader 'Chapo Isidro.'",who="Todd Blanche",source=DJ,fs=70,top=240)
+add("q_gordon","quote",kicker="NOV. 21, 2026 · U.S. ATTORNEY, S.D. CALIF.",q="Chapo Isidro built an empire in the shadows.",who="Adam Gordon",source=DJ,fs=92,top=280)
+add("q_patel","quote",kicker="NOV. 21, 2026 · FBI DIRECTOR",q="Another FBI Ten Most Wanted fugitive is off the board.",who="Kash Patel",source=DJ,fs=92,top=280)
+add("doc_gap","doc",kicker="WHAT THE RECORD DOES NOT GIVE US",header=HD("OUR READING OF THE FILE"),title="The thin part",lines=["No official birthplace or birth date","No explanation of the nickname","No reason given for four releases","No amounts of drugs or cash"],hl=-1,stamp="NOT PUBLISHED",source="SOURCE: DOJ RELEASES AND NEWS REPORTS WE COULD OPEN",tfs=72,fs=40)
+add("doc_counts","doc",kicker="SIX-COUNT INDICTMENT · D.C.",header=HD("DOJ RELEASE · SUMMARY"),title="What the indictment charges",lines=["Continuing criminal enterprise","Drug conspiracy, incl. fentanyl","Money laundering conspiracy","Terror support, narcoterrorism, guns"],hl=-1,stamp="ALLEGATIONS",source=DJ,tfs=58,fs=36)
+add("doc_mx","doc",kicker="NOV. 28, 2026 · MEXICAN JUDGE",header=HD("NEWS REPORTS · SUMMARY"),title="The Mexican charges",lines=["Bound over on two counts","Military-grade firearms","Meth possession, intent to sell","U.S. extradition: no ruling found"],hl=3,stamp="NOT CONVICTED",source="SOURCES: MEXICAN MEDIA REPORTS · INFOBAE · DIARIO PORTAL",tfs=62,fs=34)
+add("tl_us","timeline",kicker="THE U.S. CASE",title="FROM 2012 TO NOVEMBER 2026",source="SOURCES: DOJ RELEASES (2019, 2025, 2026) · U.S. TREASURY",events=[dict(y="MAY 2, 2012",t="First indictment, federal court in Washington"),dict(y="JAN 2013",t="Treasury Kingpin sanctions"),dict(y="DEC 6, 2019",t="Superseding indictment announced"),dict(y="FEB 4, 2025",t="FBI Ten Most Wanted",hot=True),dict(y="NOV 20, 2026",t="Captured in Guasave",hot=True)])
+add("tl_det","timeline",kicker="DETAINED FOUR TIMES",title="THE DETENTIONS WE CAN DATE",source="SOURCE: MEXICAN MEDIA REPORTS (LA RAZON, LUZ NOTICIAS, N+) · FIRST DETENTION'S YEAR DISPUTED",events=[dict(y="MAY 4",t="Culiacan · year reported differently"),dict(y="JUL 9, 2014",t="Guasave"),dict(y="AUG 8, 2014",t="Reported detention"),dict(y="APR 16, 2015",t="Guasave"),dict(y="NOV 20, 2026",t="Captured, 11 years later",hot=True)])
+add("tl_cost","timeline",kicker="AFTERMATH · REPORTED",title="THE FIRST WEEKEND",source="SOURCES: MEXICAN DEFENSE SECRETARIAT VIA CBS/AFP · TRIBUNE/ANI",events=[dict(y="NOV 20",t="Raid, Guasave"),dict(y="NOV 21",t="Capture announced; consulate shelter notice"),dict(y="NOV 22",t="Eight more detained, per Defense"),dict(y="NOV 23",t="4 soldiers, 16 suspected gunmen dead",hot=True),dict(y="NOV 28",t="Bound over in Mexico",hot=True)])
+add("doc_known","doc",kicker="WHAT THE RECORD SUPPORTS",header=HD("OUR READING OF THE FILE"),title="Known so far",lines=["Wanted by the U.S. since 2012","Captured Nov. 20, 2026 in Guasave","In a Mexican prison, charged in Mexico","U.S. case: death penalty or life"],hl=-1,stamp="ALLEGED",source="SOURCES: DOJ · MEXICAN GOVERNMENT STATEMENTS AS REPORTED",tfs=70,fs=40)
+add("doc_where","doc",kicker="WHERE THE RECORD TOUCHES THE STORY",header=HD("LOCATIONS IN THE REPORTS"),title="Sinaloa, northern coast",lines=["Guasave: the raid, Nov. 20, 2026","Los Mochis: alleged territory; diversion raids reported","Hermosillo: U.S. consulate shelter notice","Altiplano prison, Almoloya de Juarez: held since Nov. 23"],hl=0,stamp="REPORTED",source="SOURCES: DOJ · MEXICAN MEDIA · CBS · AL JAZEERA",tfs=70,fs=36)
+for k in ["I","II","III","IV","V","VI","VII"]:
+    pass
+json.dump(G,open("gspec.json","w"),indent=1); print(len(G),"scenes")

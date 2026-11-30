@@ -1,0 +1,28 @@
+{
+ "image": "/home/claude/coldwarrant-media/episodes/035-chapo-isidro/plates/plate_A.png",
+ "pos": "50% 50%",
+ "zoom": 100,
+ "A": {
+  "image": "/home/claude/coldwarrant-media/episodes/035-chapo-isidro/plates/plate_A.png",
+  "pos": "50% 50%",
+  "zoom": 105,
+  "l1": "14 AIRCRAFT",
+  "l2": "ONE HOUSE",
+  "c1": "y",
+  "c2": "w",
+  "tag": "NOV. 20, 2026",
+  "s1": 170
+ },
+ "B": {
+  "image": "/home/claude/coldwarrant-media/episodes/035-chapo-isidro/plates/plate_B.png",
+  "pos": "50% 50%",
+  "zoom": 100,
+  "l1": "4 TIMES",
+  "l2": "FREED",
+  "c1": "y",
+  "c2": "w",
+  "side": "right",
+  "tag": "MEXICAN OFFICIALS SAY",
+  "s1": 190
+ }
+}
