@@ -1,4 +1,4 @@
-# Ideas for today — 2026-12-01
+# Ideas for today — 2026-12-02
 
 Written automatically by the analytics dashboard. Verdict: Shorts стабильно дают около 1 000 просмотров (0haqf5JzQ_g — 1 194, score 8,81), а 10 long за 7 дней набрали 0–10 просмотров каждый при медиане long 5.
 
