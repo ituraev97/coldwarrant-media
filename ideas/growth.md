@@ -108,6 +108,29 @@ How: `python3 tools/cinema/tts_client.py request-spec <RUN> spec.json --creds /t
 - Acronyms: letters with hyphens when spelled (`F-B-I`), as a word only if people say it as a word (NASA).
 - Check the Whisper QA report: any line with similarity < 0.86 or a misread name is re-voiced before rendering.
 
+## PACKAGING FIRST — owner 2026-12-02: "package to the maximum" (overrides older title/thumbnail steps)
+Low views on every channel come from weak click-through (1-3% on long videos), not from production quality. So the package is made and
+approved BEFORE the script is recorded, and the video is built to deliver exactly that package.
+1. Topic -> write 6-8 candidate titles (known name or concrete stake in the first 45 characters, <= 60 characters, a curiosity gap, facts only,
+   charged/alleged wording kept) and 2-3 thumbnail drafts (ONE subject, 2-4 huge words, readable at phone size; the thumbnail ADDS to the
+   title - a second hook - never repeats it and never shows a different number/claim).
+2. Ask the relay to rank them (free, ~1 min, no YouTube quota): meta.json = {"channel", "title": best guess, "titles": [the others],
+   "description": the topic in 1-2 sentences};  `python3 tools/cinema/upload_client.py pack <RUN>-pk1 --meta meta.json --thumbs a.jpg b.jpg`
+   then `upload_client.py wait <RUN>-pk1`. The answer has packaging.score, ready, best_title, best_thumb, ranking, problems, thumb_fix, better_titles.
+3. ready (score >= 7) -> produce with best_title + best_thumb. Not ready -> rewrite from problems / better_titles and ask again (max 3 rounds,
+   then take the best pair). If the TOPIC itself cannot reach 6 after 3 rounds, change the topic: take the next idea from ideas/next.md.
+4. The first 30 seconds of the video must show/say exactly what the title + thumbnail promise (same name, same number).
+5. Shorts cut from this long: first frame = the strongest picture (no title card), hook sentence inside the first 2 seconds, and the Short's
+   title names the same person/stake as the long so viewers can find it.
+6. The final upload is scored again: <= 5/10 is rejected. After a packaging reject do NOT re-upload the video:
+   `upload_client.py request <NEW RUN> --meta meta.json --reuse-video vid_<OLD RUN>.mp4 --thumb new.jpg`.
+
+## PACKAGING GATE + AUTO-REPAIR (owner 2026-12-02)
+- Every LONG video sent to the upload relay is scored on title + thumbnail against what gets views in the niche right now. Score <= 5/10 = `rejected` in done_<RUN>.json with `packaging.better_titles` / `packaging.thumb_fix`: re-request with a NEW run id, the SAME video file (it stays on Drive, do not re-upload) and the stronger title/thumbnail. Title and thumbnail must state the SAME number/claim.
+- Before rendering write 5 candidate titles (known name or concrete stake in the first 45 characters, <= 60 characters, curiosity gap, facts only) and take the strongest; thumbnail = ONE subject + 2-4 huge words, readable at phone size.
+- Audio: the relay now repairs small level problems itself (music up to ~4 dB too loud, loudness, peaks) and releases the video; `autofix` in done_<RUN>.json lists what it changed. Anything else (voice, picture, repeats, Shorts layout) is still rejected - fix and re-request.
+- `ideas/growth.md` may start with "FIX FIRST": those lines come from the dashboard health check and go before any new work.
+
 ## Last video — measured automatically (2026-11-29)
 "40 Years for One Morning: The PJ Glizzy Case": FIX in the next episode:
 - frozen picture 40% of the runtime (limit 10%), longest 14 s
