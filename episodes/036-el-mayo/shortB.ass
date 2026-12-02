@@ -1,0 +1,43 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Oswald Medium,80,&H00F2F2F2,&H00FFFFFF,&H00000000,&H78000000,0,0,0,0,100,100,0.6,0,1,6,2,2,60,60,170,1
+Style: Num,Anton,170,&H004D7AFF,&H00FFFFFF,&H00000000,&H78000000,0,0,0,0,100,100,0,0,1,10,3,8,40,40,40,1
+Style: Sub,Oswald,50,&H0035B1F2,&H00FFFFFF,&H00000000,&H78000000,1,0,0,0,100,100,3,0,1,5,2,8,40,40,265,1
+Style: Lab,IBM Plex Mono SemiBold,30,&H00F2F2F2,&H00FFFFFF,&H00000000,&H90000000,0,0,0,0,100,100,2,0,3,6,0,8,40,40,1500,1
+Style: End,Oswald,84,&H00FFFFFF,&H00FFFFFF,&H00000000,&H78000000,1,0,0,0,100,100,1,0,1,8,2,2,60,60,150,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.06,0:00:01.69,Cap,,0,0,0,,Attorney General Pamela Bondi
+Dialogue: 0,0:00:01.71,0:00:02.66,Cap,,0,0,0,,called the plea a
+Dialogue: 0,0:00:02.68,0:00:03.92,Cap,,0,0,0,,crucial victory in the
+Dialogue: 0,0:00:03.94,0:00:05.68,Cap,,0,0,0,,fight against foreign terrorist
+Dialogue: 0,0:00:05.70,0:00:06.48,Cap,,0,0,0,,organizations.
+Dialogue: 0,0:00:07.03,0:00:08.99,Cap,,0,0,0,,The sentencing was first
+Dialogue: 0,0:00:09.01,0:00:10.73,Cap,,0,0,0,,set for January 13th,
+Dialogue: 0,0:00:10.75,0:00:11.15,Cap,,0,0,0,,2026.
+Dialogue: 0,0:00:11.17,0:00:12.72,Cap,,0,0,0,,It would take until
+Dialogue: 0,0:00:12.74,0:00:13.13,Cap,,0,0,0,,July.
+Dialogue: 0,0:00:13.68,0:00:15.63,Cap,,0,0,0,,On Monday, July twentieth,
+Dialogue: 0,0:00:15.65,0:00:17.37,Cap,,0,0,0,,2026, Judge Brian Cogan
+Dialogue: 0,0:00:17.39,0:00:18.20,Cap,,0,0,0,,imposed it.
+Dialogue: 0,0:00:18.22,0:00:19.94,Cap,,0,0,0,,Life in prison, without
+Dialogue: 0,0:00:19.96,0:00:21.91,Cap,,0,0,0,,the possibility of parole.
+Dialogue: 0,0:00:22.66,0:00:23.62,Cap,,0,0,0,,Does it close?
+Dialogue: 0,0:00:23.64,0:00:24.74,Cap,,0,0,0,,Not the way that
+Dialogue: 0,0:00:24.76,0:00:25.42,Cap,,0,0,0,,sentence sounds.
+Dialogue: 1,0:00:00.08,0:00:03.59,Lab,,0,0,0,,SOURCE: AP · PLEA ANNOUNCEMENT · AUG. 25, 2025
+Dialogue: 1,0:00:03.61,0:00:07.01,Lab,,0,0,0,,SOURCE: ABC NEWS · AUG. 25, 2025
+Dialogue: 1,0:00:07.03,0:00:10.48,Lab,,0,0,0,,FILE FOOTAGE · U.S. CBP · NOT FROM THIS CASE
+Dialogue: 1,0:00:10.50,0:00:13.68,Lab,,0,0,0,,FILE FOOTAGE · U.S. CBP · NOT FROM THIS CASE
+Dialogue: 1,0:00:13.70,0:00:18.11,Lab,,0,0,0,,FILE FOOTAGE · U.S. CBP · NOT FROM THIS CASE
+Dialogue: 1,0:00:00.20,0:00:25.47,Num,,0,0,0,,LIFE
+Dialogue: 1,0:00:00.20,0:00:25.47,Sub,,0,0,0,,NO PAROLE · JULY 20, 2026
+Dialogue: 1,0:00:25.47,0:00:28.47,Num,,0,0,0,,EL MAYO
+Dialogue: 1,0:00:25.47,0:00:28.47,End,,0,0,0,,Full story on the channel.
