@@ -1,0 +1,28 @@
+{
+ "image": "/home/claude/coldwarrant-media/episodes/036-el-mayo/thumbsrc/pA.png",
+ "pos": "50% 50%",
+ "zoom": 100,
+ "A": {
+  "image": "/home/claude/coldwarrant-media/episodes/036-el-mayo/thumbsrc/pA.png",
+  "pos": "50% 50%",
+  "zoom": 105,
+  "l1": "LIFE +",
+  "l2": "$15B",
+  "c1": "y",
+  "c2": "w",
+  "tag": "EL MAYO \u00b7 FORFEITED",
+  "s1": 190
+ },
+ "B": {
+  "image": "/home/claude/coldwarrant-media/episodes/036-el-mayo/thumbsrc/pB.png",
+  "pos": "50% 50%",
+  "zoom": 100,
+  "l1": "THE FLIGHT",
+  "l2": "THAT ENDED IT",
+  "c1": "y",
+  "c2": "w",
+  "side": "right",
+  "tag": "EL MAYO ZAMBADA",
+  "s1": 150
+ }
+}

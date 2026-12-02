@@ -1,0 +1,27 @@
+{
+ "file": "episodes/036-el-mayo/final.upload.mp4",
+ "fail": [],
+ "warn": [
+  "плоский звук: LRA 2.3 LU (нужно ≥ 3–4) — акценты не слышны, проверь сжатие голоса и уровень музыки"
+ ],
+ "frame0_mean": 85.80729166666667,
+ "frame0_std": 62.16793884666524,
+ "black_stretches": [
+  [
+   44.5333,
+   45.7333
+  ],
+  [
+   55.8333,
+   57.8333
+  ]
+ ],
+ "frozen_stretches": [],
+ "size": "2560x1440",
+ "frozen_share": 0.0,
+ "lufs": -15.0,
+ "true_peak": -2.3,
+ "lra": 2.3,
+ "low_energy_share": 0.265,
+ "weak_events": []
+}

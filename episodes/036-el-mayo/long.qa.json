@@ -1,0 +1,87 @@
+{
+ "file": "/home/claude/coldwarrant-media/episodes/036-el-mayo/final.upload.mp4",
+ "type": "long",
+ "duration": 603.7,
+ "size": "2560x1440",
+ "verdict": "PASS",
+ "fails": [],
+ "warns": [],
+ "checks": {
+  "format": {
+   "size": "2560x1440",
+   "duration": 603.7,
+   "fps": 30.0,
+   "vcodec": "h264",
+   "status": "PASS"
+  },
+  "audio": {
+   "codec": "aac",
+   "rate": 48000,
+   "channels": 2,
+   "audio_duration": 603.69,
+   "lufs": -15.0,
+   "true_peak": -2.3,
+   "lra": 2.3,
+   "rms_db": {
+    "1": -18.076804,
+    "2": -18.07502,
+    "all": -18.075912
+   },
+   "silences": [],
+   "status": "PASS"
+  },
+  "voice": {
+   "narrator_median_hz": 106.0,
+   "limit_hz": 160,
+   "verdict": "PASS",
+   "status": "PASS"
+  },
+  "mix": {
+   "integrated": -15.0,
+   "speech": -14.3,
+   "pauses": -28.5,
+   "voice_over_background_db": 14.2,
+   "verdict": "PASS",
+   "status": "PASS"
+  },
+  "decode": {
+   "mode": "keyframes",
+   "frames": 371,
+   "gop_s": 2.0,
+   "status": "PASS"
+  },
+  "stills": {
+   "black": [],
+   "frozen": [],
+   "packet_threshold": 445,
+   "candidates": 0,
+   "status": "PASS"
+  },
+  "opening": {
+   "frame0_mean": 85.6,
+   "black_frames": 0,
+   "frames": 12,
+   "max_step": 43.82,
+   "change_0_to_3s": 61.76,
+   "status": "PASS"
+  },
+  "variety": {
+   "source": "variety_check.py (1 fps, full video)",
+   "repeat_share": 0.138,
+   "top_visual": 0.022,
+   "cross_share": 0.073,
+   "status": "PASS"
+  },
+  "thumbnail": {
+   "present": true,
+   "size": "1280x720",
+   "bytes": 229127,
+   "status": "PASS"
+  }
+ },
+ "sheet": "/home/claude/coldwarrant-media/episodes/036-el-mayo/long.qa.sheet.jpg",
+ "json": "/home/claude/coldwarrant-media/episodes/036-el-mayo/long.qa.json",
+ "runtime_s": 20.9,
+ "checked": "2026-12-02T09:00:28+0500",
+ "file_size": 450666040
+}

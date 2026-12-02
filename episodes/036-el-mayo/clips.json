@@ -1,0 +1,200 @@
+[
+ {
+  "name": "dea_cole1",
+  "src": "7yQfnQXw5_E",
+  "start": "0:00",
+  "end": "1:30"
+ },
+ {
+  "name": "dea_cole2",
+  "src": "7yQfnQXw5_E",
+  "start": "1:30",
+  "end": "3:10"
+ },
+ {
+  "name": "edny_plea1",
+  "src": "0KiSRn8ZFmg",
+  "start": "1:00",
+  "end": "2:30"
+ },
+ {
+  "name": "edny_plea2",
+  "src": "0KiSRn8ZFmg",
+  "start": "5:00",
+  "end": "6:30"
+ },
+ {
+  "name": "edny_plea3",
+  "src": "0KiSRn8ZFmg",
+  "start": "9:00",
+  "end": "10:30"
+ },
+ {
+  "name": "edny_plea4",
+  "src": "0KiSRn8ZFmg",
+  "start": "14:00",
+  "end": "15:30"
+ },
+ {
+  "name": "edny_plea5",
+  "src": "0KiSRn8ZFmg",
+  "start": "20:00",
+  "end": "21:30"
+ },
+ {
+  "name": "ap_plea",
+  "src": "jTUD2ubhxfI",
+  "start": "0:00",
+  "end": "1:30"
+ },
+ {
+  "name": "ap_plea2",
+  "src": "jTUD2ubhxfI",
+  "start": "1:30",
+  "end": "2:30"
+ },
+ {
+  "name": "cbs6_profile",
+  "src": "dfstmxWLT04",
+  "start": "0:00",
+  "end": "1:40"
+ },
+ {
+  "name": "kfox_garland",
+  "src": "u5dqaRw7Znw",
+  "start": "0:00",
+  "end": "0:50"
+ },
+ {
+  "name": "bbc_arrest",
+  "src": "pIgSULJcuKs",
+  "start": "0:00",
+  "end": "1:30"
+ },
+ {
+  "name": "bbc_arrest2",
+  "src": "pIgSULJcuKs",
+  "start": "1:30",
+  "end": "3:10"
+ },
+ {
+  "name": "nn_sent1",
+  "src": "D8ovcKkf_9A",
+  "start": "0:00",
+  "end": "1:30"
+ },
+ {
+  "name": "nn_sent2",
+  "src": "D8ovcKkf_9A",
+  "start": "1:30",
+  "end": "3:15"
+ },
+ {
+  "name": "nypost_sent1",
+  "src": "epg-wTDEggk",
+  "start": "0:00",
+  "end": "1:30"
+ },
+ {
+  "name": "nypost_sent2",
+  "src": "epg-wTDEggk",
+  "start": "1:30",
+  "end": "2:30"
+ },
+ {
+  "name": "usat_sent1",
+  "src": "yJF3YPmW8zo",
+  "start": "0:00",
+  "end": "1:30"
+ },
+ {
+  "name": "usat_sent2",
+  "src": "yJF3YPmW8zo",
+  "start": "1:30",
+  "end": "3:00"
+ },
+ {
+  "name": "nbc_chi",
+  "src": "I9ZJIUxMcH4",
+  "start": "0:00",
+  "end": "1:30"
+ },
+ {
+  "name": "abc7_chi",
+  "src": "z6XzAanzLvI",
+  "start": "0:00",
+  "end": "1:30"
+ },
+ {
+  "name": "abc7_chi_plea",
+  "src": "I8dncjBkg7M",
+  "start": "0:00",
+  "end": "1:30"
+ },
+ {
+  "name": "cbsny_chapo",
+  "src": "C4NkqY9t4nM",
+  "start": "0:00",
+  "end": "0:14"
+ },
+ {
+  "name": "cbsny_chapo2",
+  "src": "rJew42v4NvY",
+  "start": "0:00",
+  "end": "1:30"
+ },
+ {
+  "name": "cbs_chapo_esc",
+  "src": "ZJERCFjt89s",
+  "start": "0:00",
+  "end": "1:30"
+ },
+ {
+  "name": "cbs_vicente",
+  "src": "MBKCHtIw2K8",
+  "start": "0:00",
+  "end": "1:30"
+ },
+ {
+  "name": "livenow1",
+  "src": "6Z2t5leV5AM",
+  "start": "0:00",
+  "end": "1:30"
+ },
+ {
+  "name": "livenow2",
+  "src": "6Z2t5leV5AM",
+  "start": "3:00",
+  "end": "4:30"
+ },
+ {
+  "name": "abc_plea",
+  "src": "LjIcLW29M6c",
+  "start": "0:00",
+  "end": "1:11"
+ },
+ {
+  "name": "bondi1",
+  "src": "8bgDepw61_A",
+  "start": "0:00",
+  "end": "1:30"
+ },
+ {
+  "name": "bondi2",
+  "src": "8bgDepw61_A",
+  "start": "2:00",
+  "end": "3:30"
+ },
+ {
+  "name": "bondi3",
+  "src": "8bgDepw61_A",
+  "start": "5:00",
+  "end": "6:30"
+ },
+ {
+  "name": "nbc_chapo_conv",
+  "src": "_SQ8elFT2IM",
+  "start": "0:00",
+  "end": "1:30"
+ }
+]

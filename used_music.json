@@ -37,6 +37,15 @@
     "music_tension_02.mp3",
     "music_tension_01.mp3"
    ]
+  },
+  {
+   "id": "036",
+   "tracks": [
+    "music_documentary_02.mp3",
+    "music_documentary_01.mp3",
+    "music_calm_03.mp3",
+    "music_calm_01.mp3"
+   ]
   }
  ]
 }

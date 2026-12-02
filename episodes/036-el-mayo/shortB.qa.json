@@ -1,0 +1,109 @@
+{
+ "file": "/home/claude/coldwarrant-media/episodes/036-el-mayo/shortB.mp4",
+ "type": "short",
+ "duration": 28.5,
+ "size": "1080x1920",
+ "verdict": "PASS",
+ "fails": [],
+ "warns": [],
+ "checks": {
+  "format": {
+   "size": "1080x1920",
+   "duration": 28.5,
+   "fps": 30.0,
+   "vcodec": "h264",
+   "status": "PASS"
+  },
+  "audio": {
+   "codec": "aac",
+   "rate": 96000,
+   "channels": 2,
+   "audio_duration": 28.47,
+   "lufs": -14.2,
+   "true_peak": -1.5,
+   "lra": 2.2,
+   "rms_db": {
+    "1": -17.794726,
+    "2": -17.791437,
+    "all": -17.793081
+   },
+   "silences": [
+    [
+     26.1,
+     28.5
+    ]
+   ],
+   "status": "PASS"
+  },
+  "voice": {
+   "narrator_median_hz": 106.0,
+   "limit_hz": 180,
+   "verdict": "PASS",
+   "status": "PASS"
+  },
+  "mix": {
+   "integrated": -14.2,
+   "speech": -13.7,
+   "pauses": -45.0,
+   "voice_over_background_db": 31.3,
+   "verdict": "PASS",
+   "status": "PASS"
+  },
+  "decode": {
+   "mode": "2fps",
+   "frames": 57,
+   "gop_s": 5.73,
+   "status": "PASS"
+  },
+  "stills": {
+   "black": [],
+   "frozen": [],
+   "packet_threshold": 250,
+   "candidates": 0,
+   "status": "PASS"
+  },
+  "opening": {
+   "frame0_mean": 38.0,
+   "black_frames": 0,
+   "frames": 12,
+   "max_step": 2.54,
+   "change_0_to_3s": 8.85,
+   "status": "PASS"
+  },
+  "variety": {
+   "samples": 29,
+   "sample_step_s": 1.0,
+   "repeat_share": 0.0,
+   "repeat_share_sampled": 0.0,
+   "top_visual": 0.034,
+   "status": "PASS"
+  },
+  "picture": {
+   "picture_share": 0.802,
+   "moving_block_share": 0.648,
+   "hard_edges_rows": [
+    380
+   ],
+   "hard_edges_cols": [],
+   "rows_profile": "......###################.+...",
+   "status": "PASS"
+  },
+  "text": {
+   "frames": 57,
+   "median_blocks": 2.0,
+   "max_blocks": 5,
+   "share_frames_ge3": 0.263,
+   "method": "heuristic (no OCR)",
+   "status": "PASS"
+  },
+  "thumbnail": {
+   "skipped": "Short",
+   "status": "PASS"
+  }
+ },
+ "sheet": "/home/claude/coldwarrant-media/episodes/036-el-mayo/shortB.qa.sheet.jpg",
+ "json": "/home/claude/coldwarrant-media/episodes/036-el-mayo/shortB.qa.json",
+ "runtime_s": 6.3,
+ "checked": "2026-12-02T08:23:51+0500",
+ "file_size": 11726580
+}
