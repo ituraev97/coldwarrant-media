@@ -46,14 +46,14 @@
   },
   "decode": {
    "mode": "keyframes",
-   "frames": 371,
+   "frames": 370,
    "gop_s": 2.0,
    "status": "PASS"
   },
   "stills": {
    "black": [],
    "frozen": [],
-   "packet_threshold": 445,
+   "packet_threshold": 450,
    "candidates": 0,
    "status": "PASS"
   },
@@ -62,14 +62,14 @@
    "black_frames": 0,
    "frames": 12,
    "max_step": 43.82,
-   "change_0_to_3s": 61.76,
+   "change_0_to_3s": 61.75,
    "status": "PASS"
   },
   "variety": {
    "source": "variety_check.py (1 fps, full video)",
-   "repeat_share": 0.138,
+   "repeat_share": 0.11,
    "top_visual": 0.022,
-   "cross_share": 0.073,
+   "cross_share": 0.063,
    "status": "PASS"
   },
   "thumbnail": {
@@ -81,7 +81,7 @@
  },
  "sheet": "/home/claude/coldwarrant-media/episodes/036-el-mayo/long.qa.sheet.jpg",
  "json": "/home/claude/coldwarrant-media/episodes/036-el-mayo/long.qa.json",
- "runtime_s": 20.9,
- "checked": "2026-12-02T09:00:28+0500",
- "file_size": 450666040
+ "runtime_s": 22.9,
+ "checked": "2026-12-02T10:00:21+0500",
+ "file_size": 450683494
 }

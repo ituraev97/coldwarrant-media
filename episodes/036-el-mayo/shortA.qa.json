@@ -20,14 +20,19 @@
    "channels": 2,
    "audio_duration": 29.56,
    "lufs": -14.2,
-   "true_peak": -1.4,
+   "true_peak": -1.6,
    "lra": 2.9,
    "rms_db": {
-    "1": -17.64308,
-    "2": -17.645137,
-    "all": -17.644109
+    "1": -17.64432,
+    "2": -17.645077,
+    "all": -17.644699
    },
-   "silences": [],
+   "silences": [
+    [
+     28.0,
+     29.6
+    ]
+   ],
    "status": "PASS"
   },
   "voice": {
@@ -39,8 +44,8 @@
   "mix": {
    "integrated": -14.2,
    "speech": -13.6,
-   "pauses": -60.0,
-   "voice_over_background_db": 46.4,
+   "pauses": -60.1,
+   "voice_over_background_db": 46.5,
    "verdict": "PASS",
    "status": "PASS"
   },
@@ -99,7 +104,7 @@
  },
  "sheet": "/home/claude/coldwarrant-media/episodes/036-el-mayo/shortA.qa.sheet.jpg",
  "json": "/home/claude/coldwarrant-media/episodes/036-el-mayo/shortA.qa.json",
- "runtime_s": 7.4,
- "checked": "2026-12-02T08:22:35+0500",
- "file_size": 11612472
+ "runtime_s": 5.8,
+ "checked": "2026-12-02T09:23:03+0500",
+ "file_size": 11611952
 }

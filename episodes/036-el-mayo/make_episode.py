@@ -22,7 +22,7 @@ POOL={
  "G":[("abc7_chi",50,60,"SOURCE: HSI ARRIVAL · VIA ABC7 CHICAGO",{}),("nbc_chi",70,82,"SOURCE: HSI ARRIVAL · VIA NBC CHICAGO",{}),("abc7_chi_plea",3,12,"SOURCE: ABC7 CHICAGO · DEC. 2025",{})],
  "C":[("cbs_chapo_esc",12,26,"SOURCE: EL CHAPO, BROOKLYN COURT · VIA CBS NEWS",{}),("cbs_chapo_esc",50,70,"SOURCE: EL CHAPO ARREST, 2016 · MEXICAN GOVERNMENT PHOTO VIA CBS",{}),("cbsny_chapo",0,13,"SOURCE: CBS NEW YORK",{}),("cbsny_chapo2",48,60,"SOURCE: EL CHAPO ARREST · MEXICAN ARMY VIA WLNY",{})],
  "V":[("cbs_vicente",60,80,"SOURCE: VICENTE ZAMBADA · VIA CBS NEWS · 2019",{}),("cbs_vicente",12,28,"SOURCE: EL CHAPO TRIAL · VIA CBS NEWS",{})],
- "F":[("364931",8,72,FF("U.S. COAST GUARD OFFLOAD"),{"lab":1}),("648788",0,24,FF("U.S. COAST GUARD"),{"lab":1}),("608288",3,50,FF("CBP K9 PARCEL INSPECTION"),{"lab":1}),("745667",10,105,FF("CBP NOGALES CROSSING"),{"lab":1}),("754137",24,200,FF("HSI CARGO INSPECTION"),{"lab":1}),("619906",2,105,FF("ARIZONA BORDER OPERATIONS"),{"lab":1}),("968535",30,60,FF("CBP AIRPORT"),{"lab":1})],
+ "F":[("364931",8,40,FF("U.S. COAST GUARD OFFLOAD"),{"lab":1}),("648788",0,24,FF("U.S. COAST GUARD"),{"lab":1}),("608288",3,50,FF("CBP K9 PARCEL INSPECTION"),{"lab":1}),("745667",10,80,FF("CBP NOGALES CROSSING"),{"lab":1}),("754137",24,200,FF("HSI CARGO INSPECTION"),{"lab":1}),("619906",2,105,FF("ARIZONA BORDER OPERATIONS"),{"lab":1}),("968535",30,60,FF("CBP AIRPORT"),{"lab":1})],
 }
 CASE={"S","L","B","K","M","Pl","Ga","G","C","V"}
 STRIDE={"S":4.6,"L":4.6,"B":4.6,"K":3.8,"M":4.2,"Pl":4.6,"Ga":4.6,"G":4.2,"C":4.6,"V":4.6,"F":4.6}
@@ -39,8 +39,8 @@ PLAN={0:"S K",1:"Pl F",2:"M",3:"g:q_wray M",4:"K g:title",5:"Pl",6:"Pl F",7:"G M
 26:"F",27:"F F",28:"F F",29:"F F",30:"g:q_cole F",31:"F F",32:"F K",33:"K F",34:"g:doc_how F",
 35:"F",36:"K F",37:"K F",38:"K",39:"F K",40:"F",41:"K g:end_dummy",
 42:"F K",43:"g:doc_counts F",44:"g:num35 F",45:"g:num15b B",46:"B",47:"K",
-48:"S F",49:"g:num1m F",50:"g:q_zam K",51:"F K",52:"g:q_memo F",53:"g:q_sec K",54:"K",55:"g:q_nocella S",
-56:"K",57:"G K",58:"g:doc_gl G",59:"K G",60:"g:doc_bros K",61:"S",62:"g:q_oc F",63:"C K",64:"g:tl_court g:end"}
+48:"F F",49:"g:num1m F",50:"g:q_zam K",51:"F K",52:"F",53:"F",54:"K",55:"g:q_nocella S",
+56:"K",57:"G K",58:"g:doc_gl G",59:"K G",60:"g:doc_bros K",61:"F",62:"F",63:"C K",64:"g:tl_court g:end"}
 GW={"title":4.4,"end":4.5,"num15b":4.5,"num35":4.5,"num15m":4.5,"num1m":4.5,"q_nocella":5.5,"q_zam":7.5,"q_cole":6.5,"q_wray":4.0,"doc_counts":6.0,"doc_how":6.0,"doc_two":6.0,"tl_wanted":6.5,"tl_court":6.0,"q_memo":6.0,"q_sec":4.0,"q_oc":4.0,"doc_gl":6.0,"doc_bros":6.0,"end_dummy":0}
 DIS=[("July twentieth, two thousand twenty-six","July 20, 2026"),("seventy-six","76"),("fifteen billion dollars","$15 billion"),("thirty-eight","38"),("fifteen million dollars","$15 million"),("two thousand sixteen","2016"),("twenty twenty-one","2021"),("twenty twenty-four","2024"),("twenty twenty-five","2025"),("twenty twenty-six","2026"),("twenty twelve","2012"),("twenty eleven","2011"),("twenty nineteen","2019"),("twenty ten","2010"),("two thousand nine","2009"),("two thousands","2000s"),("nineteen eighty-nine","1989"),("nineteen eighties","1980s"),("one point five million","1.5 million"),("thirty-five","35"),("Thirty-five","35"),("fifteen years","15 years"),("ten million dollars","$10 million"),("thirteenth","13th"),("twenty-fifth","25th"),("July twenty-fifth","July 25")]
 LINES=[]
