@@ -162,3 +162,9 @@
 - drive_upload names by basename: copy each long to a unique name (long029/030/031.mp4) first.
 - IMG relay (FLUX plates) can take 50+ min and may never deliver; fall back to thumb2.mjs real-frame thumbs.
 - DVIDS clips: check for slates/black gaps (blackdetect) and shift shots before building.
+
+## 2026-12-03 run (Shorts-only Thursday)
+- The scheduled brief (3 longs/day) conflicts with the 12-01 owner rule (long Mon/Wed/Fri only); followed the newer rule, built 2 standalone Shorts (episodes/037-shorts/build_short.py: voice via TTS relay -> sound_design -> vertical.window). Voice came back in ~6 min.
+- Container may restart mid-run (pip packages gone): reinstall soundfile/scipy; shell commands cap at 2 min -> run relay `wait` with nohup.
+- mixcheck measures pauses with 400 ms windows: Shorts need gaps >= 0.6-0.8 s after hype lines or music-under alone never passes.
+- DOJ pages and photos are behind a bot wall from the cloud; DVIDS 2026 Coast Guard clips are mostly already in used_clips.json (use older unused file footage, labelled).

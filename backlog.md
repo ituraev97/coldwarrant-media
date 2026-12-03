@@ -62,3 +62,4 @@ Never use DVIDS videos titled "Lethal Kinetic Strike" or any footage showing peo
 - 034 CASE FILE 034 — David "DC" Cervantes, Nuestra Familia (120 months, June 17, 2025) — done 2026-11-29
 - 035 CASE FILE 035 — Fausto Isidro Meza Flores 'Chapo Isidro' (captured Nov. 20, 2026, Guasave; charged/alleged in D.C., bound over in Mexico Nov. 28) — voiced/built 2026-11-30 for Dec. 1 slot A — uploaded via relay, scheduled Dec. 1 12:00 ET (Short 11:00 ET); B and C not made
 - 036 CASE FILE 036 — Ismael 'El Mayo' Zambada Garcia (convicted; life + $15B forfeiture, EDNY, July 20, 2026) — done 2026-12-02 — one long (Wed rule) uploaded via relay, scheduled Dec. 2 12:00 ET + 2 Shorts (09:00 and 15:00 ET); B and C not made
+- 037 Shorts-only Thu 2026-12-03 ET: A Cutter Tampa $226.7M offload (Oct 14), B Cutter Tahoma 3,622 lb (Nov 4) — done 2026-12-03 (no long: Thursday per 12-01 rule)

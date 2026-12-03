@@ -1,0 +1,58 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Hook,Anton,104,&H00DCE7EC,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,1,0,1,0,6,8,60,60,60,1
+Style: Cap,Anton,88,&H00DCE7EC,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,1,0,1,5,0,5,60,60,0,1
+Style: Brand,Anton,46,&H00DCE7EC,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,1,0,1,0,0,2,60,60,36,1
+Style: CTA,Oswald,54,&H003DA3E8,&H00FFFFFF,&H00000000,&H00000000,1,0,0,0,100,100,4,0,1,3,0,5,60,60,0,1
+Style: Lab,IBM Plex Mono SemiBold,30,&H00F2F2F2,&H00FFFFFF,&H00000000,&H90000000,0,0,0,0,100,100,2,0,3,6,0,8,40,40,1,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 2,0:00:00.00,0:00:34.78,Hook,,0,0,0,,{\fad(120,0)}{\fs96}{\c&H2D21D3&}29,600 LBS{\c&HDCE7EC&}\NOF COCAINE
+Dialogue: 2,0:00:00.00,0:00:34.78,Brand,,0,0,0,,COLD {\3c&H2D21D3&\bord8}WARRANT
+Dialogue: 1,0:00:00.00,0:00:01.25,Cap,,0,0,0,,{\an5\pos(540,1740)}TWENTY-NINE THOUSAND SIX
+Dialogue: 1,0:00:01.26,0:00:02.13,Cap,,0,0,0,,{\an5\pos(540,1740)}HUNDRED POUNDS OF
+Dialogue: 1,0:00:02.14,0:00:02.55,Cap,,0,0,0,,{\an5\pos(540,1740)}COCAINE.
+Dialogue: 1,0:00:03.31,0:00:03.99,Cap,,0,0,0,,{\an5\pos(540,1740)}THAT IS WHAT
+Dialogue: 1,0:00:04.00,0:00:04.84,Cap,,0,0,0,,{\an5\pos(540,1740)}ONE COAST GUARD
+Dialogue: 1,0:00:04.85,0:00:05.93,Cap,,0,0,0,,{\an5\pos(540,1740)}CUTTER CARRIED INTO
+Dialogue: 1,0:00:05.94,0:00:06.96,Cap,,0,0,0,,{\an5\pos(540,1740)}PORT EVERGLADES ON
+Dialogue: 1,0:00:06.97,0:00:08.04,Cap,,0,0,0,,{\an5\pos(540,1740)}OCTOBER FOURTEENTH.
+Dialogue: 1,0:00:08.65,0:00:09.53,Cap,,0,0,0,,{\an5\pos(540,1740)}THE CUTTER TAMPA
+Dialogue: 1,0:00:09.54,0:00:10.20,Cap,,0,0,0,,{\an5\pos(540,1740)}HAD MADE SIX
+Dialogue: 1,0:00:10.21,0:00:11.32,Cap,,0,0,0,,{\an5\pos(540,1740)}INTERDICTIONS IN THE
+Dialogue: 1,0:00:11.33,0:00:12.43,Cap,,0,0,0,,{\an5\pos(540,1740)}EASTERN PACIFIC, FAR
+Dialogue: 1,0:00:12.44,0:00:13.16,Cap,,0,0,0,,{\an5\pos(540,1740)}FROM FLORIDA.
+Dialogue: 1,0:00:13.77,0:00:14.80,Cap,,0,0,0,,{\an5\pos(540,1740)}ADD THREE THOUSAND
+Dialogue: 1,0:00:14.81,0:00:16.20,Cap,,0,0,0,,{\an5\pos(540,1740)}THREE HUNDRED FIFTY-FIVE
+Dialogue: 1,0:00:16.21,0:00:17.36,Cap,,0,0,0,,{\an5\pos(540,1740)}POUNDS OF MARIJUANA,
+Dialogue: 1,0:00:17.37,0:00:18.12,Cap,,0,0,0,,{\an5\pos(540,1740)}AND THE COAST
+Dialogue: 1,0:00:18.13,0:00:18.93,Cap,,0,0,0,,{\an5\pos(540,1740)}GUARD PUTS THE
+Dialogue: 1,0:00:18.94,0:00:19.51,Cap,,0,0,0,,{\an5\pos(540,1740)}HAUL AT AN
+Dialogue: 1,0:00:19.52,0:00:20.73,Cap,,0,0,0,,{\an5\pos(540,1740)}ESTIMATED TWO HUNDRED
+Dialogue: 1,0:00:20.74,0:00:22.01,Cap,,0,0,0,,{\an5\pos(540,1740)}TWENTY-SIX POINT SEVEN
+Dialogue: 1,0:00:22.02,0:00:22.94,Cap,,0,0,0,,{\an5\pos(540,1740)}MILLION DOLLARS.
+Dialogue: 1,0:00:23.65,0:00:25.26,Cap,,0,0,0,,{\an5\pos(540,1740)}NEARLY THIRTY-THREE THOUSAND
+Dialogue: 1,0:00:25.27,0:00:26.25,Cap,,0,0,0,,{\an5\pos(540,1740)}POUNDS, IN TOTAL.
+Dialogue: 1,0:00:27.06,0:00:27.84,Cap,,0,0,0,,{\an5\pos(540,1740)}STOPPED AT SEA,
+Dialogue: 1,0:00:27.85,0:00:28.58,Cap,,0,0,0,,{\an5\pos(540,1740)}BEFORE IT EVER
+Dialogue: 1,0:00:28.59,0:00:29.85,Cap,,0,0,0,,{\an5\pos(540,1740)}REACHED AMERICAN SHORES.
+Dialogue: 3,0:00:30.46,0:00:34.78,CTA,,0,0,0,,{\an5\pos(540,1740)\fad(200,0)}FOLLOW FOR THE NEXT CASE FILE
+Dialogue: 4,0:00:00.00,0:00:03.31,Lab,,0,0,0,,{\an9\pos(1040,400)\fs30\bord3\3c&H000000&}FILE FOOTAGE · U.S. COAST GUARD · NOT FROM THIS CASE
+Dialogue: 4,0:00:03.31,0:00:05.98,Lab,,0,0,0,,{\an9\pos(1040,400)\fs30\bord3\3c&H000000&}U.S. COAST GUARD / DVIDS · OCT. 14, 2026
+Dialogue: 4,0:00:05.98,0:00:08.65,Lab,,0,0,0,,{\an9\pos(1040,400)\fs30\bord3\3c&H000000&}U.S. COAST GUARD / DVIDS · OCT. 14, 2026
+Dialogue: 4,0:00:08.65,0:00:11.21,Lab,,0,0,0,,{\an9\pos(1040,400)\fs30\bord3\3c&H000000&}FILE FOOTAGE · U.S. COAST GUARD · NOT FROM THIS CASE
+Dialogue: 4,0:00:11.21,0:00:13.77,Lab,,0,0,0,,{\an9\pos(1040,400)\fs30\bord3\3c&H000000&}FILE FOOTAGE · U.S. COAST GUARD · NOT FROM THIS CASE
+Dialogue: 4,0:00:13.77,0:00:16.24,Lab,,0,0,0,,{\an9\pos(1040,400)\fs30\bord3\3c&H000000&}U.S. COAST GUARD / DVIDS · OCT. 14, 2026
+Dialogue: 4,0:00:16.24,0:00:18.71,Lab,,0,0,0,,{\an9\pos(1040,400)\fs30\bord3\3c&H000000&}FILE FOOTAGE · U.S. COAST GUARD · NOT FROM THIS CASE
+Dialogue: 4,0:00:18.71,0:00:21.18,Lab,,0,0,0,,{\an9\pos(1040,400)\fs30\bord3\3c&H000000&}FILE FOOTAGE · U.S. COAST GUARD · NOT FROM THIS CASE
+Dialogue: 4,0:00:21.18,0:00:23.65,Lab,,0,0,0,,{\an9\pos(1040,400)\fs30\bord3\3c&H000000&}U.S. COAST GUARD / DVIDS · OCT. 14, 2026
+Dialogue: 4,0:00:23.65,0:00:27.06,Lab,,0,0,0,,{\an9\pos(1040,400)\fs30\bord3\3c&H000000&}FILE FOOTAGE · U.S. COAST GUARD · NOT FROM THIS CASE
+Dialogue: 4,0:00:27.06,0:00:30.56,Lab,,0,0,0,,{\an9\pos(1040,400)\fs30\bord3\3c&H000000&}FILE FOOTAGE · U.S. COAST GUARD · NOT FROM THIS CASE
+Dialogue: 4,0:00:30.56,0:00:34.78,Lab,,0,0,0,,{\an9\pos(1040,400)\fs30\bord3\3c&H000000&}U.S. COAST GUARD / DVIDS · OCT. 14, 2026
