@@ -1,3 +1,20 @@
+# DEMAND FIRST — owner 2026-12-03 (overrides every older topic / title / thumbnail line below)
+Measured 2026-12-03 with the YouTube API: in our own niches, channels 1–3 months old with under 20k subscribers got 0.4–4.5 MILLION views
+on long videos this month, on the SAME topics we covered (Florida Learjet: theirs 4.5M, ours 54; Midway: 1.2M vs 131; NEOM: 370k vs 63).
+The niche and the topic are fine. We lose on the title, the thumbnail and speed. So:
+1. TOPIC: take it from the "PROVEN THIS MONTH" list at the end of this file (long videos of SMALL channels that won this month) or a clear
+   sibling of one (same event, same person, same kind of story). A topic with no proven sibling is not produced as a long video.
+   News-type topics (crash, arrest, verdict, game scandal): publish within 48 h of the event, 8–12 minutes. Late = skip.
+2. TITLE: human stakes in plain words, the way the winners write: "The Last 77 Seconds of ...", "... Was Even Worse Than We Thought",
+   "The Twins Who Sold Out El Chapo". FORBIDDEN in titles: agency names as the hook (NTSB, DOJ, DEA said/found), "So Far", "What X Has Said",
+   model codes in brackets "(CRJ-900)", case numbers, hedging. Accuracy stays in the VIDEO, not in the title. Never lie; simplify.
+3. THUMBNAIL: bright and colourful, readable at phone size, PEOPLE in it (a face, or people visible inside the plane/ship/cell),
+   one phrase of 2–3 words about the people ("9 ON BOARD", "NO WARNING"). FORBIDDEN: dark grey/black backgrounds, document or "REPORT"
+   badges, HUD/terminal text, a number nobody understands ("0.0%"), a frame from the video. Look at the winners thumbnails first
+   (https://i.ytimg.com/vi/<id>/mqdefault.jpg for ids in the list) and beat them in the same visual language.
+4. FIRST 30 SECONDS: open on the most dramatic moment and the open question; no channel intro, no source list, no "in this video".
+5. Shorts are trailers of the current long video (same event, title points to the long), not separate small topics.
+
 # GROWTH RULES — all channels (owner 2026-11-28)
 Source: YouTube Help Center / Creator Insider (Todd Beaupré, Sep 2026) / YPP policy + our own YouTube Analytics (28 days).
 
@@ -157,3 +174,21 @@ approved BEFORE the script is recorded, and the video is built to deliver exactl
 ## Voice
 - This channel's voice: Chatterbox Turbo, relay voice "cw" (=cw_a). Kokoro is retired (2026-11-29): if the relay is late, move the post, never voice with Kokoro.
 - Voice audit 2026-11-28: lively (pitch 6.9–7.3, 157–169 wpm) — keep the current narrator.
+
+## PROVEN THIS MONTH — long videos of small channels that won in this niche (auto, YouTube API)
+views | minutes | channel (subs, channel age) | title | id
+- 1,215,872 | 29 min | EXPEDIENTE NEGRO 352 (2,760 subs, 1 mo) | Iván Archivaldo: Rey Intocable del Narco… Lujo, Tigres y Sangre en Sinaloa | 4PvF331D7zM
+- 931,773 | 67 min | DramaShine AI (20,800 subs, 6 mo) | One Night With a Mafia Boss Turned Me Into His Wife—He's My Bestie's Dad! | XL0d9SmAA1M
+- 909,188 | 26 min | History in Moments (16,400 subs, 15 mo) | Bonnie and Clyde Were WAY Worse Than the Movie Showed | 4izklOHFKzc
+- 741,921 | 12 min | Level Hidupmu (1,380 subs, 2 mo) | POV: Kamu Terjebak Lowongan Kerja Kartel CJNG #kartelnarkoba #edukasi | SNPZVqK_m0I
+- 672,337 | 13 min | Titanes de  Ingenieria (2,510 subs, 1 mo) | La Cárcel de la que Nadie Escapa: Así Vive El Chapo 23 Horas al Día | iUvZsiseF2s
+- 623,316 | 10 min | California Reports (13,800 subs, 6 mo) | California's Secret $45M Cartel Tunnel INDICTED As FBI Charges Engineer With TERRORISM Charge | GkrN5v0cJ5g
+- 620,372 | 30 min | MUVAN (3,560 subs, 2 mo) | Almanya'nın Konuştuğu Belgesel: Daltonlar Avrupa'yı Nasıl Ele Geçirdi? | oVu45nDmMQ4
+- 619,994 | 16 min | The Marrow (29,000 subs, 5 mo) | Bukele's Invasion of Haiti Has Nothing to Do With Gangs | HLtuOOUuqSg
+- 600,231 | 45 min | Zero Reports (68,000 subs, 13 mo) | The Twins Who Sold Out El Chapo | 1RebBRcRsYA
+- 565,448 | 66 min | Crónicas del Chapo (7,510 subs, 16 mo) | Cayó el CAPO que DESAFIÓ al CHAPO: ¿QUIÉN se QUEDA con SINALOA? | Documental | xC1fSvu__rU
+- 558,618 | 35 min | Canal de la Mafia (29,900 subs, 18 mo) | PABLO ESCOBAR y la LEGIÓN de SICARIOS que PROTEGIÓ su IMPERIO (Videos y Audios Reales) | aqFvx6WIUYw
+- 500,438 | 10 min | California Reports (13,800 subs, 6 mo) | California's Largest Mexican Mafia Raid Turns DEADLY As FBI Agents Are FIRED ON In San Diego | Q3QC6fY_xZQ
+- 452,537 | 57 min | La Huella (88,600 subs, 17 mo) | Cártel de Sinaloa: El Imperio del Narco por Dentro | Documental HD | TDo3GkCG-S0
+- 410,561 | 9 min | Wealth Unframed (1,640 subs, 2 mo) | A Gang Boss Dead, Another Caught at Sea: Bukele's War in Haiti Explained | fH-fFfB3xpI
+- 1,124,010 | 38 min | Mafia Secrets (11,700 subs, 119 mo) | The Real Reason the Mafia Never Controlled Chinatown — It Wasn’t the Triads | QKEuGsAUnVM
