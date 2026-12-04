@@ -3,27 +3,15 @@
  "pos": "50% 50%",
  "zoom": 100,
  "A": {
-  "image": "/home/claude/work/th/pA.png",
-  "pos": "0% 50%",
+  "image": "/home/claude/work/th/pD.png",
+  "pos": "50% 50%",
   "zoom": 100,
-  "l1": "2 PLEADED",
-  "l2": "2 STILL FREE",
-  "c1": "y",
-  "c2": "w",
-  "side": "right",
-  "tag": "EL CHAPO'S SONS",
-  "s1": 150
- },
- "B": {
-  "image": "/home/claude/work/th/pB.png",
-  "pos": "0% 50%",
-  "zoom": 100,
-  "l1": "TWO DOWN",
-  "l2": "TWO TO GO",
+  "l1": "GUILTY",
+  "l2": "2 MORE TO GO",
   "c1": "r",
   "c2": "w",
-  "side": "right",
-  "tag": "PER THE DOJ",
-  "s1": 150
+  "side": "left",
+  "tag": "EL CHAPO'S SON",
+  "s1": 190
  }
 }
