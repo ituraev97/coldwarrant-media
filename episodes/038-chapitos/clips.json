@@ -1,0 +1,182 @@
+[
+ {
+  "name": "abc_culiacanazo19",
+  "src": "9N19B7_cab0",
+  "start": "0:00",
+  "end": "1:30"
+ },
+ {
+  "name": "nbc_culiacanazo19",
+  "src": "EsqM9mnGsBw",
+  "start": "0:00",
+  "end": "1:28"
+ },
+ {
+  "name": "cbs_culiacanazo1",
+  "src": "wc9uYnxvxZA",
+  "start": "0:00",
+  "end": "1:30"
+ },
+ {
+  "name": "cbs_culiacanazo2",
+  "src": "wc9uYnxvxZA",
+  "start": "1:30",
+  "end": "3:00"
+ },
+ {
+  "name": "cbs_culiacanazo3",
+  "src": "wc9uYnxvxZA",
+  "start": "3:00",
+  "end": "4:30"
+ },
+ {
+  "name": "elpais_terror23",
+  "src": "t0AZeCLyyjY",
+  "start": "0:00",
+  "end": "1:30"
+ },
+ {
+  "name": "reuters_arrest23",
+  "src": "rfY8cs0ERFw",
+  "start": "0:00",
+  "end": "1:30"
+ },
+ {
+  "name": "nbc_violence23_1",
+  "src": "mIf5ZMlgAtQ",
+  "start": "0:00",
+  "end": "1:30"
+ },
+ {
+  "name": "nbc_violence23_2",
+  "src": "mIf5ZMlgAtQ",
+  "start": "1:30",
+  "end": "2:57"
+ },
+ {
+  "name": "cbs_raw_arrest23",
+  "src": "bHoHGElcKYA",
+  "start": "0:00",
+  "end": "0:46"
+ },
+ {
+  "name": "abc7_flown_chi23",
+  "src": "a4KtJHj5qwk",
+  "start": "0:00",
+  "end": "1:30"
+ },
+ {
+  "name": "abc7_notguilty23_1",
+  "src": "dR91MpeoYqM",
+  "start": "0:00",
+  "end": "1:30"
+ },
+ {
+  "name": "abc7_notguilty23_2",
+  "src": "dR91MpeoYqM",
+  "start": "1:30",
+  "end": "2:44"
+ },
+ {
+  "name": "inquirer_extradite",
+  "src": "f1QwpVU3eiM",
+  "start": "0:00",
+  "end": "1:30"
+ },
+ {
+  "name": "abc7_joaquin_plea24_1",
+  "src": "z6XzAanzLvI",
+  "start": "0:00",
+  "end": "1:30"
+ },
+ {
+  "name": "abc7_joaquin_plea24_2",
+  "src": "z6XzAanzLvI",
+  "start": "1:30",
+  "end": "2:54"
+ },
+ {
+  "name": "abc7_pleadeal24_1",
+  "src": "DZmAYDFXhTY",
+  "start": "0:00",
+  "end": "1:30"
+ },
+ {
+  "name": "abc7_pleadeal24_2",
+  "src": "DZmAYDFXhTY",
+  "start": "1:30",
+  "end": "2:38"
+ },
+ {
+  "name": "abc7_ovidio_guilty25_1",
+  "src": "xtDBG-ImzS4",
+  "start": "0:00",
+  "end": "1:30"
+ },
+ {
+  "name": "nbc_ovidio_guilty25",
+  "src": "I9ZJIUxMcH4",
+  "start": "0:00",
+  "end": "1:30"
+ },
+ {
+  "name": "ap_ovidio_plea25",
+  "src": "mm4wERbNOgg",
+  "start": "0:00",
+  "end": "1:25"
+ },
+ {
+  "name": "abc7_joaquin_plea_dec25_1",
+  "src": "I8dncjBkg7M",
+  "start": "0:00",
+  "end": "1:30"
+ },
+ {
+  "name": "nbc_joaquin_plea_dec25",
+  "src": "3bgR9cQWJUE",
+  "start": "0:00",
+  "end": "1:30"
+ },
+ {
+  "name": "abc_chapo_verdict_1",
+  "src": "X0uZGIiMfIg",
+  "start": "0:00",
+  "end": "1:30"
+ },
+ {
+  "name": "abc_chapo_verdict_2",
+  "src": "X0uZGIiMfIg",
+  "start": "1:30",
+  "end": "3:00"
+ },
+ {
+  "name": "ap_chapo_guilty",
+  "src": "xy0APLs8CCk",
+  "start": "0:00",
+  "end": "1:20"
+ },
+ {
+  "name": "cbs_chapo_presser",
+  "src": "iLSpF-AfjpY",
+  "start": "0:00",
+  "end": "1:30"
+ },
+ {
+  "name": "cbs_chapo_presser2",
+  "src": "iLSpF-AfjpY",
+  "start": "5:00",
+  "end": "6:30"
+ },
+ {
+  "name": "redcarpet_mayo_arrest24",
+  "src": "EU3X-jh39vw",
+  "start": "0:00",
+  "end": "1:30"
+ },
+ {
+  "name": "apa_mayo_arrest24",
+  "src": "dYz6g-fttEg",
+  "start": "0:00",
+  "end": "1:29"
+ }
+]

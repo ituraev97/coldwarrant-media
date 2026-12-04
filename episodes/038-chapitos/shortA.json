@@ -1,0 +1,63 @@
+{
+ "hook": "{\\fs86}\u201cTWO DOWN,<br>[TWO TO GO]\u201d",
+ "cta": "FOLLOW FOR THE NEXT CASE FILE",
+ "gaps": [
+  0.8,
+  0.7,
+  0.8,
+  0.0
+ ],
+ "events": {
+  "0": "number",
+  "2": "reveal"
+ },
+ "shots": [
+  [
+   [
+    "abc7_notguilty23_1",
+    57,
+    "PHOTOS OF THE BROTHERS \u00b7 VIA ABC7 CHICAGO",
+    "iw:ih*0.80:0:0"
+   ],
+   [
+    "cbs_culiacanazo1",
+    20,
+    "SOURCE: CBS NEWS \u00b7 OCT. 2019 \u00b7 CULIACAN",
+    "iw:ih*0.84:0:0"
+   ]
+  ],
+  [
+   [
+    "abc7_notguilty23_1",
+    54,
+    "SOURCE: ABC7 CHICAGO \u00b7 2023 \u00b7 FEDERAL COURTHOUSE, CHICAGO",
+    "iw:ih*0.80:0:0"
+   ],
+   [
+    "abc7_flown_chi23",
+    24,
+    "SOURCE: ABC7 CHICAGO \u00b7 2023 \u00b7 CHICAGO AIRPORT",
+    "iw:ih*0.80:0:0"
+   ]
+  ],
+  [
+   [
+    "989485",
+    12,
+    "FILE FOOTAGE \u00b7 CBP SAN YSIDRO \u00b7 NOT THIS CASE"
+   ],
+   [
+    "989487",
+    40,
+    "FILE FOOTAGE \u00b7 CBP SAN YSIDRO \u00b7 NOT THIS CASE"
+   ]
+  ],
+  [
+   [
+    "989488",
+    14,
+    "FILE FOOTAGE \u00b7 CBP SAN YSIDRO \u00b7 NOT THIS CASE"
+   ]
+  ]
+ ]
+}

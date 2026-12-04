@@ -1,0 +1,60 @@
+{
+ "hook": "{\\fs86}[29+ DEAD]<br>AFTER ONE ARREST",
+ "cta": "FOLLOW FOR THE NEXT CASE FILE",
+ "gaps": [
+  0.8,
+  0.7,
+  0.8,
+  0.0
+ ],
+ "events": {
+  "0": "number",
+  "3": "reveal"
+ },
+ "shots": [
+  [
+   [
+    "nbc_violence23_1",
+    0,
+    "SOURCE: NBC NEWS \u00b7 JAN. 2023 \u00b7 CULIACAN",
+    "iw:ih*0.80:0:0"
+   ],
+   [
+    "reuters_arrest23",
+    54,
+    "SOURCE: REUTERS \u00b7 JAN. 2023 \u00b7 CULIACAN",
+    null
+   ]
+  ],
+  [
+   [
+    "cbs_culiacanazo1",
+    20,
+    "SOURCE: CBS NEWS \u00b7 OCT. 2019 \u00b7 CULIACAN",
+    "iw:ih*0.84:0:0"
+   ]
+  ],
+  [
+   [
+    "abc7_notguilty23_1",
+    74,
+    "SOURCE: ABC7 CHICAGO \u00b7 2023 \u00b7 OVIDIO'S FLIGHT TO CHICAGO, 2023",
+    "iw:ih*0.80:0:0"
+   ],
+   [
+    "abc7_flown_chi23",
+    18,
+    "PHOTO OF OVIDIO GUZMAN LOPEZ \u00b7 VIA ABC7 CHICAGO",
+    "iw:ih*0.80:0:0"
+   ]
+  ],
+  [
+   [
+    "abc7_notguilty23_1",
+    57,
+    "PHOTOS OF THE BROTHERS \u00b7 VIA ABC7 CHICAGO",
+    "iw:ih*0.80:0:0"
+   ]
+  ]
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "sA": {
+  "lines": [
+   "Two down, two to go. That is how a U.S. attorney described the sons of El Chapo.",
+   "Two of the brothers have pleaded guilty in Chicago. Each agreed to forfeit eighty million dollars.",
+   "The other two are charged, not convicted. They are fugitives, with ten million dollar rewards on each.",
+   "Full story on the channel."
+  ],
+  "names": [
+   "l_00.wav",
+   "l_01.wav",
+   "l_02.wav",
+   "l_03.wav"
+  ],
+  "tones": [
+   "hype",
+   "normal",
+   "normal",
+   "calm"
+  ],
+  "tempo": 1.08
+ },
+ "sB": {
+  "lines": [
+   "At least twenty-nine people died in one day, Mexico's defense secretary said, after soldiers arrested a son of El Chapo.",
+   "Three years earlier, an operation to seize that same man was called off.",
+   "Ovidio Guzman Lopez has since pleaded guilty in a Chicago federal court.",
+   "Two of his brothers are still wanted. Full story on the channel."
+  ],
+  "names": [
+   "l_00.wav",
+   "l_01.wav",
+   "l_02.wav",
+   "l_03.wav"
+  ],
+  "tones": [
+   "hype",
+   "normal",
+   "normal",
+   "calm"
+  ],
+  "tempo": 1.08
+ }
+}

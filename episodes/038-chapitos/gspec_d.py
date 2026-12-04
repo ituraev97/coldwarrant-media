@@ -1,0 +1,22 @@
+import json
+HD=lambda s:"CASE FILE 038 · "+s
+G=[]
+def add(key,type,**k): G.append(dict(key=key,type=type,**k))
+add("title","title",title="LOS CHAPITOS",sub="CASE FILE 038 · TWO PLEADED GUILTY · TWO CHARGED")
+add("end","title",title="TWO TO GO",sub="IVAN ARCHIVALDO · JESUS ALFREDO · CHARGED, NOT CONVICTED")
+add("q_gordon","quote",kicker="DEC. 2, 2025 · U.S. ATTORNEY, S.D. CALIFORNIA",q="Two down, two to go.",who="Adam Gordon",source="SOURCE: DOJ RELEASE · DEC. 2, 2025",fs=120,top=290)
+add("q_bessent","quote",kicker="JUNE 9, 2025 · TREASURY SECRETARY",q="Los Chapitos is a powerful, hyperviolent faction of the Sinaloa Cartel.",who="Scott Bessent",source="SOURCE: U.S. TREASURY · JUNE 9, 2025",fs=78,top=260)
+add("q_garland","quote",kicker="APRIL 14, 2023 · ATTORNEY GENERAL",q="Families and communities across our country are being devastated by the fentanyl epidemic.",who="Merrick Garland",source="SOURCE: DOJ · APRIL 14, 2023",fs=70,top=250)
+add("q_kid","quote",kicker="JULY 2024 · VIA HIS LAWYERS",q="I was kidnapped.",who="Ismael Zambada Garcia",source="SOURCE: STATEMENT RELEASED THROUGH HIS LAWYERS",fs=130,top=290)
+add("q_bondi","quote",kicker="DEC. 2, 2025 · ATTORNEY GENERAL · DOJ STATEMENT",q="The Sinaloa Cartel is a terrorist organization.",who="Pamela Bondi",source="SOURCE: DOJ RELEASE · DEC. 2, 2025",fs=96,top=280)
+add("num29","num",kicker="JAN. 5, 2023 · PER MEXICO'S DEFENSE SECRETARY",text="29 DEAD",sub="AT LEAST, INCLUDING 10 SOLDIERS",sub2="After the arrest of Ovidio Guzman Lopez",source="SOURCE: MEXICAN GOVERNMENT VIA AL JAZEERA",fs=300,color="#FF7A4D")
+add("num10m","num",kicker="STATE DEPT. REWARD · EACH",text="$10 MILLION",sub="IVAN ARCHIVALDO · JESUS ALFREDO",sub2="Charged, fugitives, not convicted",source="SOURCE: DOJ · U.S. ICE · HSI NOTICE JULY 6, 2026",fs=250,color="#F2B134")
+add("num80","num",kicker="PLEA AGREEMENTS · OVIDIO AND JOAQUIN",text="$80 MILLION",sub="FORFEITURE, EACH",sub2="Both pleaded guilty in Chicago",source="SOURCE: DOJ RELEASES",fs=250,color="#F2B134")
+add("num28","num",kicker="APRIL 14, 2023 · S.D.N.Y. INDICTMENT",text="28 DEFENDANTS",sub="IN THE NEW YORK CASE",sub2="Three of them were Chapitos brothers",source="SOURCE: DOJ · APRIL 14, 2023",fs=190,color="#F2B134")
+add("num600","num",kicker="TREASURY · JUNE 2025",text="600+ KILLED",sub="IN SINALOA TURF WARS SINCE SEPT. 2024",sub2="Treasury's figure. Other counts are higher and unverified.",source="SOURCE: U.S. TREASURY · JUNE 9, 2025",fs=190,color="#FF7A4D")
+add("doc_four","doc",kicker="THE FOUR BROTHERS · PER DOJ",header=HD("COURT RECORD · STATUS"),title="Where each stands",lines=["Ovidio: pleaded guilty, July 2025","Joaquin: pleaded guilty, Dec. 2025","Ivan Archivaldo: charged, fugitive","Jesus Alfredo: charged, fugitive"],hl=-1,stamp="DEC. 2026",source="SOURCE: DOJ RELEASE · DEC. 2, 2025",tfs=90,fs=34)
+add("doc_gl","doc",kicker="GUZMAN LOPEZ · PLEA · DEC. 1, 2025 · CHICAGO",header=HD("DOJ RELEASE · SUMMARY"),title="What he admitted",lines=["Drug conspiracy","Continuing criminal enterprise","Orchestrated the Zambada kidnapping","No cooperation credit for it"],hl=2,stamp="PLEADED GUILTY",source="SOURCE: DOJ RELEASE · DEC. 2, 2025",tfs=90,fs=36)
+add("doc_dates","doc",kicker="WHAT HAPPENS NEXT",header=HD("COURT CALENDAR"),title="Dates in 2027",lines=["Ovidio: sentencing, April 14, 2027","Joaquin: status hearing, March 1, 2027","No sentence has been set for Joaquin","Ivan and Jesus Alfredo: no court date"],hl=-1,stamp="NOT SENTENCED",source="SOURCES: EXPANSION · REPORTS",tfs=90,fs=34)
+add("tl_road","timeline",kicker="THE ROAD TO DEC. 2025",title="FROM CULIACAN TO CHICAGO",source="SOURCES: DOJ · AL JAZEERA · U.S. TREASURY",events=[dict(y="OCT 2019",t="Culiacan: Ovidio not taken"),dict(y="JAN 2023",t="Ovidio arrested"),dict(y="APR 2023",t="Four brothers charged"),dict(y="JUL 2024",t="Joaquin and Zambada arrested"),dict(y="JUL 2025",t="Ovidio pleads guilty"),dict(y="DEC 2025",t="Joaquin pleads guilty",hot=True)])
+add("tl_war","timeline",kicker="THE WAR INSIDE THE CARTEL",title="CHAPITOS VS. LOS MAYOS",source="SOURCES: U.S. TREASURY · INSIGHT CRIME · EXPANSION",events=[dict(y="SEP 2024",t="War begins in Sinaloa"),dict(y="OCT 2024",t="Monthly homicides peak: 187"),dict(y="FEB 2025",t="Cartel named a terrorist group"),dict(y="JUN 2025",t="Treasury sanctions Chapitos"),dict(y="MAR 2026",t="Monthly homicides: 66",hot=True)])
+json.dump(G,open("gspec.json","w"),indent=1); print(len(G),"scenes")

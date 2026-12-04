@@ -168,3 +168,6 @@
 - Container may restart mid-run (pip packages gone): reinstall soundfile/scipy; shell commands cap at 2 min -> run relay `wait` with nohup.
 - mixcheck measures pauses with 400 ms windows: Shorts need gaps >= 0.6-0.8 s after hype lines or music-under alone never passes.
 - DOJ pages and photos are behind a bot wall from the cloud; DVIDS 2026 Coast Guard clips are mostly already in used_clips.json (use older unused file footage, labelled).
+- 12-04 (038 Chapitos): variety gate cross_share failed (0.107) because the shared dark-navy card background hashes like earlier episodes' cards; fixed by changing the card stage gradient in gfx_d.mjs (warm off-centre), re-rendering gfx, deleting the g: segs and rebuilding with REUSE=1 (fast), then mux+finalize again (~50 min: finalize 1440p encode alone ~30 min). Use a distinct card background per episode from the start.
+- Footage relay delivered only 15/30 clips; pulled the rest from Drive via API. Shell commands cap at ~2 min: run builds with setsid nohup and poll.
+- sound_design --music takes a library prefix (music_documentary, music_somber...); an unknown prefix silently gives no music.
