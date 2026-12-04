@@ -204,18 +204,18 @@ approved BEFORE the script is recorded, and the video is built to deliver exactl
 
 ## PROVEN THIS MONTH — long videos of small channels that won in this niche (auto, YouTube API)
 views | minutes | channel (subs, channel age) | title | id
-- 1,215,872 | 29 min | EXPEDIENTE NEGRO 352 (2,760 subs, 1 mo) | Iván Archivaldo: Rey Intocable del Narco… Lujo, Tigres y Sangre en Sinaloa | 4PvF331D7zM
-- 931,773 | 67 min | DramaShine AI (20,800 subs, 6 mo) | One Night With a Mafia Boss Turned Me Into His Wife—He's My Bestie's Dad! | XL0d9SmAA1M
-- 909,188 | 26 min | History in Moments (16,400 subs, 15 mo) | Bonnie and Clyde Were WAY Worse Than the Movie Showed | 4izklOHFKzc
-- 741,921 | 12 min | Level Hidupmu (1,380 subs, 2 mo) | POV: Kamu Terjebak Lowongan Kerja Kartel CJNG #kartelnarkoba #edukasi | SNPZVqK_m0I
-- 672,337 | 13 min | Titanes de  Ingenieria (2,510 subs, 1 mo) | La Cárcel de la que Nadie Escapa: Así Vive El Chapo 23 Horas al Día | iUvZsiseF2s
-- 623,316 | 10 min | California Reports (13,800 subs, 6 mo) | California's Secret $45M Cartel Tunnel INDICTED As FBI Charges Engineer With TERRORISM Charge | GkrN5v0cJ5g
-- 620,372 | 30 min | MUVAN (3,560 subs, 2 mo) | Almanya'nın Konuştuğu Belgesel: Daltonlar Avrupa'yı Nasıl Ele Geçirdi? | oVu45nDmMQ4
-- 619,994 | 16 min | The Marrow (29,000 subs, 5 mo) | Bukele's Invasion of Haiti Has Nothing to Do With Gangs | HLtuOOUuqSg
-- 600,231 | 45 min | Zero Reports (68,000 subs, 13 mo) | The Twins Who Sold Out El Chapo | 1RebBRcRsYA
-- 565,448 | 66 min | Crónicas del Chapo (7,510 subs, 16 mo) | Cayó el CAPO que DESAFIÓ al CHAPO: ¿QUIÉN se QUEDA con SINALOA? | Documental | xC1fSvu__rU
-- 558,618 | 35 min | Canal de la Mafia (29,900 subs, 18 mo) | PABLO ESCOBAR y la LEGIÓN de SICARIOS que PROTEGIÓ su IMPERIO (Videos y Audios Reales) | aqFvx6WIUYw
-- 500,438 | 10 min | California Reports (13,800 subs, 6 mo) | California's Largest Mexican Mafia Raid Turns DEADLY As FBI Agents Are FIRED ON In San Diego | Q3QC6fY_xZQ
-- 452,537 | 57 min | La Huella (88,600 subs, 17 mo) | Cártel de Sinaloa: El Imperio del Narco por Dentro | Documental HD | TDo3GkCG-S0
-- 410,561 | 9 min | Wealth Unframed (1,640 subs, 2 mo) | A Gang Boss Dead, Another Caught at Sea: Bukele's War in Haiti Explained | fH-fFfB3xpI
-- 1,124,010 | 38 min | Mafia Secrets (11,700 subs, 119 mo) | The Real Reason the Mafia Never Controlled Chinatown — It Wasn’t the Triads | QKEuGsAUnVM
+- 1,227,919 | 29 min | EXPEDIENTE NEGRO 352 (2,790 subs, 1 mo) | Iván Archivaldo: Rey Intocable del Narco… Lujo, Tigres y Sangre en Sinaloa | 4PvF331D7zM
+- 945,701 | 67 min | DramaShine AI (20,900 subs, 6 mo) | One Night With a Mafia Boss Turned Me Into His Wife—He's My Bestie's Dad! | XL0d9SmAA1M
+- 913,041 | 26 min | History in Moments (16,400 subs, 15 mo) | Bonnie and Clyde Were WAY Worse Than the Movie Showed | 4izklOHFKzc
+- 747,244 | 12 min | Level Hidupmu (1,380 subs, 2 mo) | POV: Kamu Terjebak Lowongan Kerja Kartel CJNG #kartelnarkoba #edukasi | SNPZVqK_m0I
+- 676,075 | 13 min | Titanes de  Ingenieria (2,520 subs, 2 mo) | La Cárcel de la que Nadie Escapa: Así Vive El Chapo 23 Horas al Día | iUvZsiseF2s
+- 631,663 | 30 min | MUVAN (3,620 subs, 2 mo) | Almanya'nın Konuştuğu Belgesel: Daltonlar Avrupa'yı Nasıl Ele Geçirdi? | oVu45nDmMQ4
+- 623,358 | 10 min | California Reports (13,800 subs, 6 mo) | California's Secret $45M Cartel Tunnel INDICTED As FBI Charges Engineer With TERRORISM Charge | GkrN5v0cJ5g
+- 621,590 | 16 min | The Marrow (29,100 subs, 5 mo) | Bukele's Invasion of Haiti Has Nothing to Do With Gangs | HLtuOOUuqSg
+- 603,066 | 45 min | Zero Reports (68,100 subs, 13 mo) | The Twins Who Sold Out El Chapo | 1RebBRcRsYA
+- 565,925 | 66 min | Crónicas del Chapo (7,510 subs, 16 mo) | Cayó el CAPO que DESAFIÓ al CHAPO: ¿QUIÉN se QUEDA con SINALOA? | Documental | xC1fSvu__rU
+- 563,494 | 35 min | Canal de la Mafia (29,900 subs, 18 mo) | PABLO ESCOBAR y la LEGIÓN de SICARIOS que PROTEGIÓ su IMPERIO (Videos y Audios Reales) | aqFvx6WIUYw
+- 500,473 | 10 min | California Reports (13,800 subs, 6 mo) | California's Largest Mexican Mafia Raid Turns DEADLY As FBI Agents Are FIRED ON In San Diego | Q3QC6fY_xZQ
+- 453,925 | 57 min | La Huella (88,600 subs, 17 mo) | Cártel de Sinaloa: El Imperio del Narco por Dentro | Documental HD | TDo3GkCG-S0
+- 1,129,547 | 38 min | Mafia Secrets (11,800 subs, 119 mo) | The Real Reason the Mafia Never Controlled Chinatown — It Wasn’t the Triads | QKEuGsAUnVM
+- 1,065,785 | 118 min | rakontur (33,000 subs, 56 mo) | Cocaine Cowboys (2026) | FULL MOVIE | eH38LwwvvEY
