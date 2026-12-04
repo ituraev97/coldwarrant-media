@@ -1,0 +1,22 @@
+{
+ "file": "episodes/038-chapitos/final.upload.mp4",
+ "fail": [],
+ "warn": [
+  "плоский звук: LRA 2.6 LU (нужно ≥ 3–4) — акценты не слышны, проверь сжатие голоса и уровень музыки",
+  "2 событий без чёткого звукового акцента"
+ ],
+ "frame0_mean": 89.85069444444444,
+ "frame0_std": 56.78838275725426,
+ "black_stretches": [],
+ "frozen_stretches": [],
+ "size": "2560x1440",
+ "frozen_share": 0.0,
+ "lufs": -15.0,
+ "true_peak": -2.3,
+ "lra": 2.6,
+ "low_energy_share": 0.264,
+ "weak_events": [
+  "chapter@46.3s rise -3.2dB off -35ms",
+  "number@203.8s rise 1.7dB off 44ms"
+ ]
+}

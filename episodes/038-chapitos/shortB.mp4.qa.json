@@ -1,0 +1,106 @@
+{
+ "file": "/home/claude/coldwarrant-media/episodes/038-chapitos/shortB.mp4",
+ "type": "short",
+ "duration": 20.4,
+ "size": "1080x1920",
+ "verdict": "PASS",
+ "fails": [],
+ "warns": [],
+ "checks": {
+  "format": {
+   "size": "1080x1920",
+   "duration": 20.4,
+   "fps": 30.0,
+   "vcodec": "h264",
+   "status": "PASS"
+  },
+  "audio": {
+   "codec": "aac",
+   "rate": 48000,
+   "channels": 2,
+   "audio_duration": 20.39,
+   "lufs": -14.0,
+   "true_peak": -1.5,
+   "lra": 1.7,
+   "rms_db": {
+    "1": -17.146558,
+    "2": -17.150412,
+    "all": -17.148484
+   },
+   "silences": [],
+   "status": "PASS"
+  },
+  "voice": {
+   "narrator_median_hz": 107.4,
+   "limit_hz": 180,
+   "verdict": "PASS",
+   "status": "PASS"
+  },
+  "mix": {
+   "integrated": -14.0,
+   "speech": -13.2,
+   "pauses": -42.3,
+   "voice_over_background_db": 29.1,
+   "verdict": "PASS",
+   "status": "PASS"
+  },
+  "decode": {
+   "mode": "2fps",
+   "frames": 41,
+   "gop_s": 6.97,
+   "status": "PASS"
+  },
+  "stills": {
+   "black": [],
+   "frozen": [],
+   "packet_threshold": 319,
+   "candidates": 0,
+   "status": "PASS"
+  },
+  "opening": {
+   "frame0_mean": 87.6,
+   "black_frames": 0,
+   "frames": 12,
+   "max_step": 14.97,
+   "change_0_to_3s": 24.79,
+   "status": "PASS"
+  },
+  "variety": {
+   "samples": 21,
+   "sample_step_s": 1.0,
+   "repeat_share": 0.0,
+   "repeat_share_sampled": 0.0,
+   "top_visual": 0.048,
+   "status": "PASS"
+  },
+  "picture": {
+   "picture_share": 0.608,
+   "moving_block_share": 0.648,
+   "hard_edges_rows": [
+    392,
+    432,
+    1560
+   ],
+   "hard_edges_cols": [],
+   "rows_profile": "......###################..+..",
+   "status": "PASS"
+  },
+  "text": {
+   "frames": 41,
+   "median_blocks": 2.0,
+   "max_blocks": 3,
+   "share_frames_ge3": 0.146,
+   "method": "heuristic (no OCR)",
+   "status": "PASS"
+  },
+  "thumbnail": {
+   "skipped": "Short",
+   "status": "PASS"
+  }
+ },
+ "sheet": "/home/claude/coldwarrant-media/episodes/038-chapitos/shortB.mp4.qa.sheet.jpg",
+ "json": "/home/claude/coldwarrant-media/episodes/038-chapitos/shortB.mp4.qa.json",
+ "runtime_s": 6.0,
+ "checked": "2026-12-04T07:21:31+0500",
+ "file_size": 10020863
+}
