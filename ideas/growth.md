@@ -1,3 +1,7 @@
+# FIX FIRST — automatic health check of this channel (2026-12-04)
+Do these BEFORE anything else in this run; say in the run report what you fixed.
+- Packaging keeps scoring <= 5/10. Before rendering, write 5 titles (known name or concrete stake first, <= 60 chars) and pick by the niche outliers in ideas/next.md; thumbnail = one subject + 2-4 huge words.
+
 # DEMAND FIRST — owner 2026-12-03 (overrides every older topic / title / thumbnail line below)
 Measured 2026-12-03 with the YouTube API: in our own niches, channels 1–3 months old with under 20k subscribers got 0.4–4.5 MILLION views
 on long videos this month, on the SAME topics we covered (Florida Learjet: theirs 4.5M, ours 54; Midway: 1.2M vs 131; NEOM: 370k vs 63).
@@ -41,6 +45,30 @@ The niche and the topic are fine. We lose on the title, the thumbnail and speed.
      that pays for it, promise 3 concrete things (the limit, the hidden sources, the first warning sign), then follow it through the body in
      order / by timeline (minute 1, hour 1, week 1, week 4). Winners use flat AI slides; our 3D glass body is the advantage. No medical advice,
      numbers from NIH ODS / textbooks, say what the research does NOT show.
+8. THUMBNAILS — measured 2026-12-04 on 1,041 winning thumbnails (small channels, 20k+ views this month) vs 470 losers vs 68 of ours.
+   In EVERY niche winners are: BRIGHTER (brightness 110–150 of 255; ours 70–110), with LESS near-black area (10–35%; ours 35–60%),
+   LESS saturated (natural photo / painting look, not a neon poster), with MORE real picture detail (people, objects fill the frame;
+   ours were flat background + text), and with almost NO yellow/red paint (ours 5–15x more). Losers differ from winners the same way we do.
+   MANDATORY: run `python3 tools/cinema/thumb_check.py THUMB.jpg --channel <id>` (no LLM; benchmarks = winners of this niche). FAIL = redo.
+   The old advice "bright subject on a dark background" is WRONG for us: do not use it.
+   What the winners show (looked at 640 of them):
+   - lastcontact: the aircraft in daylight + a PERSON (pilot, victim, investigator face) + one red arrow or circle on the failure point +
+     2–3 words in a white/red box ("NO ONE SURVIVED", "ONE FATAL MISTAKE?", "NEW EVIDENCE!"). Cutaway plane with coloured people inside wins often.
+   - coldwarrant: 1–3 BIG real faces of the named criminals (mugshot / news photo), each face ≥ 1/4 of the frame, 2–3 words
+     ("KILLED IN PRISON", "THE REAL SHOT CALLER", "SNITCHES"). No silhouettes, no waveforms, no "WIRETAP" badges.
+   - sworn: the real face of the fraudster (court / news photo), often two faces; text = the sum or the verdict in plain words
+     ("$53M TOWN MONEY GONE FOR 22 YEARS", "NOBODY LISTENED", "LIFE RUINED").
+   - reel41: a painted or colourised SCENE with soldiers' faces and an emotion (surprise, fear, eating, cold), short question or exclamation
+     in the corner ("THEY EAT THIS?!", "HE SPEAKS GERMAN?!", "SEALED ALIVE"). Ships-from-above and smoke on black lose.
+   - megaplans: bright aerial of the structure filling the frame + sometimes a leader's face + 2–3 words ("STILL NOT BUILT", "NEOM FAILED!",
+     "TOO SLOW?", "WHO'S LAUGHING NOW?"). Blue sky, sand, water. Never a satellite map texture or a number card.
+   - howmade: NO text at all. A bright, clean factory hall, a conveyor full of ONE strange object repeated many times, workers in coloured
+     uniforms looking at it. The stranger the raw material, the better.
+   - bookplume long (body): the organ or body drawn large and bright + the everyday object (bottle, food) + 2–4 words
+     ("AFTER 70?", "JUST 2 SPOONS", "INSIDE YOUR BRAIN"). Cartoon or realistic both win; clinical dark renders do not.
+   - hotfix: the game's own bright key art / characters or a creator's shocked face; for retrospectives the console or box on a plain
+     bright background with 2 words ("PIRACY WON", "THE END.").
+   Text on any thumbnail: at most 4 words, white with black outline, ONE accent colour; it must add to the title, not repeat it.
 
 # GROWTH RULES — all channels (owner 2026-11-28)
 Source: YouTube Help Center / Creator Insider (Todd Beaupré, Sep 2026) / YPP policy + our own YouTube Analytics (28 days).
@@ -204,18 +232,18 @@ approved BEFORE the script is recorded, and the video is built to deliver exactl
 
 ## PROVEN THIS MONTH — long videos of small channels that won in this niche (auto, YouTube API)
 views | minutes | channel (subs, channel age) | title | id
-- 1,227,919 | 29 min | EXPEDIENTE NEGRO 352 (2,790 subs, 1 mo) | Iván Archivaldo: Rey Intocable del Narco… Lujo, Tigres y Sangre en Sinaloa | 4PvF331D7zM
-- 945,701 | 67 min | DramaShine AI (20,900 subs, 6 mo) | One Night With a Mafia Boss Turned Me Into His Wife—He's My Bestie's Dad! | XL0d9SmAA1M
-- 913,041 | 26 min | History in Moments (16,400 subs, 15 mo) | Bonnie and Clyde Were WAY Worse Than the Movie Showed | 4izklOHFKzc
-- 747,244 | 12 min | Level Hidupmu (1,380 subs, 2 mo) | POV: Kamu Terjebak Lowongan Kerja Kartel CJNG #kartelnarkoba #edukasi | SNPZVqK_m0I
-- 676,075 | 13 min | Titanes de  Ingenieria (2,520 subs, 2 mo) | La Cárcel de la que Nadie Escapa: Así Vive El Chapo 23 Horas al Día | iUvZsiseF2s
-- 631,663 | 30 min | MUVAN (3,620 subs, 2 mo) | Almanya'nın Konuştuğu Belgesel: Daltonlar Avrupa'yı Nasıl Ele Geçirdi? | oVu45nDmMQ4
-- 623,358 | 10 min | California Reports (13,800 subs, 6 mo) | California's Secret $45M Cartel Tunnel INDICTED As FBI Charges Engineer With TERRORISM Charge | GkrN5v0cJ5g
-- 621,590 | 16 min | The Marrow (29,100 subs, 5 mo) | Bukele's Invasion of Haiti Has Nothing to Do With Gangs | HLtuOOUuqSg
-- 603,066 | 45 min | Zero Reports (68,100 subs, 13 mo) | The Twins Who Sold Out El Chapo | 1RebBRcRsYA
-- 565,925 | 66 min | Crónicas del Chapo (7,510 subs, 16 mo) | Cayó el CAPO que DESAFIÓ al CHAPO: ¿QUIÉN se QUEDA con SINALOA? | Documental | xC1fSvu__rU
-- 563,494 | 35 min | Canal de la Mafia (29,900 subs, 18 mo) | PABLO ESCOBAR y la LEGIÓN de SICARIOS que PROTEGIÓ su IMPERIO (Videos y Audios Reales) | aqFvx6WIUYw
-- 500,473 | 10 min | California Reports (13,800 subs, 6 mo) | California's Largest Mexican Mafia Raid Turns DEADLY As FBI Agents Are FIRED ON In San Diego | Q3QC6fY_xZQ
-- 453,925 | 57 min | La Huella (88,600 subs, 17 mo) | Cártel de Sinaloa: El Imperio del Narco por Dentro | Documental HD | TDo3GkCG-S0
-- 1,129,547 | 38 min | Mafia Secrets (11,800 subs, 119 mo) | The Real Reason the Mafia Never Controlled Chinatown — It Wasn’t the Triads | QKEuGsAUnVM
-- 1,065,785 | 118 min | rakontur (33,000 subs, 56 mo) | Cocaine Cowboys (2026) | FULL MOVIE | eH38LwwvvEY
+- 1,243,592 | 29 min | EXPEDIENTE NEGRO 352 (2,830 subs, 1 mo) | Iván Archivaldo: Rey Intocable del Narco… Lujo, Tigres y Sangre en Sinaloa | 4PvF331D7zM
+- 958,283 | 67 min | DramaShine AI (21,000 subs, 6 mo) | One Night With a Mafia Boss Turned Me Into His Wife—He's My Bestie's Dad! | XL0d9SmAA1M
+- 919,493 | 26 min | History in Moments (16,500 subs, 15 mo) | Bonnie and Clyde Were WAY Worse Than the Movie Showed | 4izklOHFKzc
+- 751,286 | 12 min | Level Hidupmu (1,390 subs, 2 mo) | POV: Kamu Terjebak Lowongan Kerja Kartel CJNG #kartelnarkoba #edukasi | SNPZVqK_m0I
+- 688,256 | 13 min | Titanes de  Ingenieria (2,530 subs, 2 mo) | La Cárcel de la que Nadie Escapa: Así Vive El Chapo 23 Horas al Día | iUvZsiseF2s
+- 642,817 | 30 min | MUVAN (3,660 subs, 2 mo) | Almanya'nın Konuştuğu Belgesel: Daltonlar Avrupa'yı Nasıl Ele Geçirdi? | oVu45nDmMQ4
+- 624,163 | 16 min | The Marrow (29,100 subs, 5 mo) | Bukele's Invasion of Haiti Has Nothing to Do With Gangs | HLtuOOUuqSg
+- 623,468 | 10 min | California Reports (13,800 subs, 6 mo) | California's Secret $45M Cartel Tunnel INDICTED As FBI Charges Engineer With TERRORISM Charge | GkrN5v0cJ5g
+- 607,441 | 45 min | Zero Reports (68,100 subs, 13 mo) | The Twins Who Sold Out El Chapo | 1RebBRcRsYA
+- 572,412 | 35 min | Canal de la Mafia (29,900 subs, 18 mo) | PABLO ESCOBAR y la LEGIÓN de SICARIOS que PROTEGIÓ su IMPERIO (Videos y Audios Reales) | aqFvx6WIUYw
+- 566,552 | 66 min | Crónicas del Chapo (7,510 subs, 16 mo) | Cayó el CAPO que DESAFIÓ al CHAPO: ¿QUIÉN se QUEDA con SINALOA? | Documental | xC1fSvu__rU
+- 500,534 | 10 min | California Reports (13,800 subs, 6 mo) | California's Largest Mexican Mafia Raid Turns DEADLY As FBI Agents Are FIRED ON In San Diego | Q3QC6fY_xZQ
+- 456,416 | 57 min | La Huella (88,700 subs, 17 mo) | Cártel de Sinaloa: El Imperio del Narco por Dentro | Documental HD | TDo3GkCG-S0
+- 1,138,897 | 38 min | Mafia Secrets (11,800 subs, 119 mo) | The Real Reason the Mafia Never Controlled Chinatown — It Wasn’t the Triads | QKEuGsAUnVM
+- 1,081,589 | 118 min | rakontur (33,100 subs, 56 mo) | Cocaine Cowboys (2026) | FULL MOVIE | eH38LwwvvEY
