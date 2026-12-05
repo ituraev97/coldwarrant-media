@@ -171,3 +171,7 @@
 - 12-04 (038 Chapitos): variety gate cross_share failed (0.107) because the shared dark-navy card background hashes like earlier episodes' cards; fixed by changing the card stage gradient in gfx_d.mjs (warm off-centre), re-rendering gfx, deleting the g: segs and rebuilding with REUSE=1 (fast), then mux+finalize again (~50 min: finalize 1440p encode alone ~30 min). Use a distinct card background per episode from the start.
 - Footage relay delivered only 15/30 clips; pulled the rest from Drive via API. Shell commands cap at ~2 min: run builds with setsid nohup and poll.
 - sound_design --music takes a library prefix (music_documentary, music_somber...); an unknown prefix silently gives no music.
+
+## 2026-12-05 run (Shorts-only Saturday)
+- Brief (3 longs/day) again conflicts with the 12-01 owner rule; built 2 standalone Shorts (episodes/039-shorts/build_short.py, same template as 037). Voice via relay took ~17 min for both. DVIDS API search with q=cocaine sort=date finds fresh unused USCG release videos (1031772 Mohawk, 4:3 inside 16:9 -> crop=960:720:160:0 first). Coast Guard clips of Nov 17 (1030153) were already used in 026.
+- The relay posts an automatic comment on Shorts ("comment: pending: posted after the video is public") — the owner should check in Studio that it does not link an unrelated long.
