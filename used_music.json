@@ -67,6 +67,18 @@
     "music_calm_04.mp3",
     "music_calm_02.mp3"
    ]
+  },
+  {
+   "id": "039sA",
+   "tracks": [
+    "music_drive_06.mp3"
+   ]
+  },
+  {
+   "id": "039sB",
+   "tracks": [
+    "music_investigative_01.mp3"
+   ]
   }
  ]
 }

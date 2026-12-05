@@ -1,0 +1,59 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Hook,Anton,104,&H00DCE7EC,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,1,0,1,0,6,8,60,60,60,1
+Style: Cap,Anton,88,&H00DCE7EC,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,1,0,1,5,0,5,60,60,0,1
+Style: Brand,Anton,46,&H00DCE7EC,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,1,0,1,0,0,2,60,60,36,1
+Style: CTA,Oswald,54,&H003DA3E8,&H00FFFFFF,&H00000000,&H00000000,1,0,0,0,100,100,4,0,1,3,0,5,60,60,0,1
+Style: Lab,IBM Plex Mono SemiBold,30,&H00F2F2F2,&H00FFFFFF,&H00000000,&H90000000,0,0,0,0,100,100,2,0,3,6,0,8,40,40,1,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 2,0:00:00.00,0:00:36.15,Hook,,0,0,0,,{\fad(120,0)}{\fs96}{\c&H2D21D3&}22 GROUPS{\c&HDCE7EC&}\NTHE TERROR LABEL
+Dialogue: 2,0:00:00.00,0:00:36.15,Brand,,0,0,0,,COLD {\3c&H2D21D3&\bord8}WARRANT
+Dialogue: 1,0:00:00.00,0:00:01.57,Cap,,0,0,0,,{\an5\pos(540,1740)}TWENTY-TWO LATIN AMERICAN
+Dialogue: 1,0:00:01.58,0:00:02.58,Cap,,0,0,0,,{\an5\pos(540,1740)}GROUPS NOW CARRY
+Dialogue: 1,0:00:02.59,0:00:03.71,Cap,,0,0,0,,{\an5\pos(540,1740)}THE U.S. TERRORIST
+Dialogue: 1,0:00:03.72,0:00:04.09,Cap,,0,0,0,,{\an5\pos(540,1740)}LABEL.
+Dialogue: 1,0:00:04.85,0:00:05.99,Cap,,0,0,0,,{\an5\pos(540,1740)}THE NEWEST, NAMED
+Dialogue: 1,0:00:06.00,0:00:07.54,Cap,,0,0,0,,{\an5\pos(540,1740)}NOVEMBER THIRTEENTH, IS
+Dialogue: 1,0:00:07.55,0:00:08.62,Cap,,0,0,0,,{\an5\pos(540,1740)}LOS LORENZANA, A
+Dialogue: 1,0:00:08.63,0:00:10.52,Cap,,0,0,0,,{\an5\pos(540,1740)}GUATEMALAN TRAFFICKING CLAN.
+Dialogue: 1,0:00:11.03,0:00:12.34,Cap,,0,0,0,,{\an5\pos(540,1740)}THE LIST INCLUDES
+Dialogue: 1,0:00:12.35,0:00:13.82,Cap,,0,0,0,,{\an5\pos(540,1740)}THE SINALOA CARTEL,
+Dialogue: 1,0:00:13.83,0:00:15.30,Cap,,0,0,0,,{\an5\pos(540,1740)}THE JALISCO CARTEL,
+Dialogue: 1,0:00:15.31,0:00:16.39,Cap,,0,0,0,,{\an5\pos(540,1740)}MS-13 AND TREN
+Dialogue: 1,0:00:16.40,0:00:17.16,Cap,,0,0,0,,{\an5\pos(540,1740)}DE ARAGUA.
+Dialogue: 1,0:00:17.67,0:00:18.40,Cap,,0,0,0,,{\an5\pos(540,1740)}EIGHT OF THE
+Dialogue: 1,0:00:18.41,0:00:19.82,Cap,,0,0,0,,{\an5\pos(540,1740)}TWENTY-TWO ARE MEXICAN.
+Dialogue: 1,0:00:19.83,0:00:20.62,Cap,,0,0,0,,{\an5\pos(540,1740)}FOUR ARE FROM
+Dialogue: 1,0:00:20.63,0:00:21.11,Cap,,0,0,0,,{\an5\pos(540,1740)}ECUADOR.
+Dialogue: 1,0:00:21.72,0:00:22.52,Cap,,0,0,0,,{\an5\pos(540,1740)}WHY IT MATTERS:
+Dialogue: 1,0:00:22.53,0:00:23.71,Cap,,0,0,0,,{\an5\pos(540,1740)}PROSECUTORS CAN CHARGE
+Dialogue: 1,0:00:23.72,0:00:24.79,Cap,,0,0,0,,{\an5\pos(540,1740)}MATERIAL SUPPORT FOR
+Dialogue: 1,0:00:24.80,0:00:25.33,Cap,,0,0,0,,{\an5\pos(540,1740)}TERRORISM.
+Dialogue: 1,0:00:25.94,0:00:26.65,Cap,,0,0,0,,{\an5\pos(540,1740)}IN MAY TWENTY
+Dialogue: 1,0:00:26.66,0:00:27.96,Cap,,0,0,0,,{\an5\pos(540,1740)}TWENTY-FIVE, THE JUSTICE
+Dialogue: 1,0:00:27.97,0:00:29.06,Cap,,0,0,0,,{\an5\pos(540,1740)}DEPARTMENT FILED THE
+Dialogue: 1,0:00:29.07,0:00:30.04,Cap,,0,0,0,,{\an5\pos(540,1740)}FIRST SUCH CHARGES
+Dialogue: 1,0:00:30.05,0:00:31.03,Cap,,0,0,0,,{\an5\pos(540,1740)}AGAINST AN ALLEGED
+Dialogue: 1,0:00:31.04,0:00:32.24,Cap,,0,0,0,,{\an5\pos(540,1740)}JALISCO CARTEL MEMBER.
+Dialogue: 3,0:00:32.95,0:00:36.15,CTA,,0,0,0,,{\an5\pos(540,1740)\fad(200,0)}FOLLOW FOR THE NEXT CASE FILE
+Dialogue: 4,0:00:00.00,0:00:04.85,Lab,,0,0,0,,{\an9\pos(1040,400)\fs30\bord3\3c&H000000&}FILE FOOTAGE · NOT FROM THIS CASE
+Dialogue: 4,0:00:04.85,0:00:07.94,Lab,,0,0,0,,{\an9\pos(1040,400)\fs30\bord3\3c&H000000&}FILE FOOTAGE · NOT FROM THIS CASE
+Dialogue: 4,0:00:07.94,0:00:11.03,Lab,,0,0,0,,{\an9\pos(1040,400)\fs30\bord3\3c&H000000&}FILE FOOTAGE · NOT FROM THIS CASE
+Dialogue: 4,0:00:11.03,0:00:14.35,Lab,,0,0,0,,{\an9\pos(1040,400)\fs30\bord3\3c&H000000&}FILE FOOTAGE · NOT FROM THIS CASE
+Dialogue: 4,0:00:14.35,0:00:17.67,Lab,,0,0,0,,{\an9\pos(1040,400)\fs30\bord3\3c&H000000&}FILE FOOTAGE · NOT FROM THIS CASE
+Dialogue: 4,0:00:17.67,0:00:19.70,Lab,,0,0,0,,{\an9\pos(1040,400)\fs30\bord3\3c&H000000&}FILE FOOTAGE · NOT FROM THIS CASE
+Dialogue: 4,0:00:19.70,0:00:21.72,Lab,,0,0,0,,{\an9\pos(1040,400)\fs30\bord3\3c&H000000&}FILE FOOTAGE · NOT FROM THIS CASE
+Dialogue: 4,0:00:21.72,0:00:23.83,Lab,,0,0,0,,{\an9\pos(1040,400)\fs30\bord3\3c&H000000&}FILE FOOTAGE · NOT FROM THIS CASE
+Dialogue: 4,0:00:23.83,0:00:25.94,Lab,,0,0,0,,{\an9\pos(1040,400)\fs30\bord3\3c&H000000&}FILE FOOTAGE · NOT FROM THIS CASE
+Dialogue: 4,0:00:25.94,0:00:28.31,Lab,,0,0,0,,{\an9\pos(1040,400)\fs30\bord3\3c&H000000&}FILE FOOTAGE · NOT FROM THIS CASE
+Dialogue: 4,0:00:28.31,0:00:30.68,Lab,,0,0,0,,{\an9\pos(1040,400)\fs30\bord3\3c&H000000&}FILE FOOTAGE · NOT FROM THIS CASE
+Dialogue: 4,0:00:30.68,0:00:33.05,Lab,,0,0,0,,{\an9\pos(1040,400)\fs30\bord3\3c&H000000&}FILE FOOTAGE · NOT FROM THIS CASE
+Dialogue: 4,0:00:33.05,0:00:36.15,Lab,,0,0,0,,{\an9\pos(1040,400)\fs30\bord3\3c&H000000&}FILE FOOTAGE · NOT FROM THIS CASE
