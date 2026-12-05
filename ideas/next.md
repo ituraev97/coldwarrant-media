@@ -1,45 +1,46 @@
-# Ideas for today — 2026-12-04
+# Ideas for today — 2026-12-05
 
-Written automatically by the analytics dashboard. Verdict: Шорты держат около 1 000 (zS4RxjLC_zs 1 034, score 5.01; 41RZbA3OT6k 1 003, 4.86) при медиане 206, а лонги — 0–11 просмотров.
+Written automatically by the analytics dashboard. Verdict: Шорты об известных именах дают около 1 000 (zS4RxjLC_zs 1 076, score 3.55; 41RZbA3OT6k 1 004, 3.31) при медиане 303, а лонги — 0–12 просмотров.
 
 ## 20261129-coldwarrant-2 · P1 · short
 **MS-13 Is Now a Terrorist Organization. Here's What That Lets Feds Charge #shorts**
 
-Why: MS-13 в Google Trends ×6.77 (пик 100 сегодня), а «ms 13» — главный поисковый запрос канала (21).
+Why: MS-13 в Google Trends ×7.22 (пик 3 декабря), а «ms 13» — главный поисковый запрос канала (15).
 Evidence: https://youtu.be/HHck4vi4Q5I
 
-## 20261202-coldwarrant-1 · P1 · short
-**Feds Say a Florida Man Shipped Stolen Rental Cars to the Jalisco Cartel — and Charged Him With Terror Support #shorts**
+## 20261205-coldwarrant-2 · P1 · short
+**19,000 Pounds of Cocaine in 72 Hours: The Coast Guard's Eastern Pacific Run #shorts**
 
-Why: Новость во многих СМИ 1–3 декабря (NJ.com, El Paso Times, KVIA, AOL), cartel в Trends ×1.87.
-Evidence: https://youtu.be/0haqf5JzQ_g, https://youtu.be/41RZbA3OT6k
-
-## 20261203-coldwarrant-1 · P2 · short
-**El Mayo Was Ordered to Forfeit $15 Billion. Can the U.S. Ever Collect It? #shorts**
-
-Why: zS4RxjLC_zs (1 034, score 5.01) и lx38Q70IO4Y (391) показывают живой интерес к приговору El Mayo.
-Evidence: https://youtu.be/zS4RxjLC_zs, https://youtu.be/lx38Q70IO4Y
-
-## 20261202-coldwarrant-4 · P2 · long
-**The Mexican Mafia, Explained: How a Prison Gang Taxes California's Streets From a Cell**
-
-Why: «mexican mafia» (9) и «aryan brotherhood» (9) — поисковые запросы аудитории, шорт HHck4vi4Q5I — 997; evergreen под поиск вместо разового дела.
-Evidence: https://youtu.be/HHck4vi4Q5I, https://youtu.be/QuNvWZA2hUI
-
-## 20261202-coldwarrant-5 · P3 · short
-**Coast Guard Is Surging Cutters Around Puerto Rico. What the Last Stops Looked Like #shorts**
-
-Why: New York Post (1 декабря) пишет об усилении Coast Guard у Пуэрто-Рико, а перехват dx1rXZJGNIM набрал 1 082 (score 5.24).
+Why: Официальный релиз US Coast Guard (~12 ч): более 19 000 фунтов кокаина на $144M+ за 72 часа; Fox News и NewsNation подхватили.
 Evidence: https://youtu.be/dx1rXZJGNIM, https://youtu.be/l62p2Z1eLiI
 
+## 20261205-coldwarrant-3 · P2 · long
+**MS-13, Explained: What Federal Cases Say About How the Gang Is Run**
+
+Why: Спрос ×7.22 и 15 поисковых просмотров по «ms 13»: лонг под поиск вместо очередного пересказа шорта.
+Evidence: https://youtu.be/HHck4vi4Q5I, https://youtu.be/QuNvWZA2hUI
+
+## 20261205-coldwarrant-4 · P2 · short
+**He Hit a DEA Agent With a Truck During a Drug Deal. Now: 20 Years #shorts**
+
+Why: AZ Family (~1 ч): житель Финикса получил 20 лет за наезд на агента DEA во время сделки в Глендейле.
+Evidence: https://youtu.be/7LJwpMjuLmk, https://youtu.be/zS4RxjLC_zs
+
+## 20261203-coldwarrant-1 · P3 · short
+**El Mayo Was Ordered to Forfeit $15 Billion. Can the U.S. Ever Collect It? #shorts**
+
+Why: zS4RxjLC_zs (1 076, score 3.55) и lx38Q70IO4Y (411) показывают живой интерес к приговору El Mayo, «el mayo» есть в поиске (5).
+Evidence: https://youtu.be/zS4RxjLC_zs, https://youtu.be/lx38Q70IO4Y
+
 ## What works on this channel now
-- 0haqf5JzQ_g «Cartel Tunnel Under a Store: 1,933 Feet, $45M» — 1 208 (score 5.85): место + точные цифры.
-- zS4RxjLC_zs «El Mayo's Last Flight: Life in Prison and $15 Billion» — 1 034 (5.01): известное имя + приговор.
-- HHck4vi4Q5I «99 Charged… Mexican Mafia» — 997 (4.83): название из поиска («mexican mafia» — 9).
+- zS4RxjLC_zs «El Mayo's Last Flight: Life in Prison and $15 Billion» — 1 076 (3.55): имя + приговор + сумма.
+- 0haqf5JzQ_g «Cartel Tunnel Under a Store: 1,933 Feet, $45M» — 1 210 (3.99): место и точные цифры.
+- dx1rXZJGNIM «154-Foot Cutter Stops 2 Drug Boats» — 1 083 (3.57): действие в море.
 
 ## What does not work
-- hQ_Q4VKbZmU (2) и 4haDQ1fYDzQ (0): лонг-пересказы дел из шортов не получают показов.
-- ftVi9gc2dBs (100, score 0.48) и UpRrqST2F6E (11, 0.05): рядовая выгрузка кокаина и местное прозвище не цепляют.
+- 4haDQ1fYDzQ (0), hQ_Q4VKbZmU (2), gXmwOgVb-zI (4): лонги-пересказы дел не получают показов.
+- UpRrqST2F6E «300 Months for the 'Dead End Boss Man'» — 11 (0.04): местное прозвище никому не известно.
+- Mmw_VIEAzro «Two Down, Two to Go» — 79 (0.26): из заголовка не ясно действие.
 
 ## Fix
-Прекратить лонги-дубли дел из шортов и отдать лонг-слот поисковому evergreen с главами.
+Отдать следующий лонг-слот поисковому evergreen с главами (MS-13 или Aryan Brotherhood) вместо дела, уже рассказанного в шорте.
