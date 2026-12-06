@@ -1,46 +1,46 @@
-# Ideas for today — 2026-12-05
+# Ideas for today — 2026-12-06
 
-Written automatically by the analytics dashboard. Verdict: Шорты об известных именах дают около 1 000 (zS4RxjLC_zs 1 076, score 3.55; 41RZbA3OT6k 1 004, 3.31) при медиане 303, а лонги — 0–12 просмотров.
+Written automatically by the analytics dashboard. Verdict: Шорт zwxN2mgVvaw о 19 000 фунтах кокаина набрал 906 (score 3.11) за 12 ч и идёт по 125 в час, а лонг gXmwOgVb-zI о сыновьях El Chapo — 5 за 33 ч.
+
+## 20261206-coldwarrant-1 · P1 · short
+**Gunfire From the Air: The Video Behind the Coast Guard's $144M Cocaine Haul #shorts**
+
+Why: SURFER Magazine (<1 ч) и LiveNOW (~12 ч): видео огня Coast Guard по наркокатеру; наш zwxN2mgVvaw о том же изъятии — score 3.11 и 125 в час.
+Evidence: https://youtu.be/zwxN2mgVvaw, https://youtu.be/dx1rXZJGNIM
 
 ## 20261129-coldwarrant-2 · P1 · short
 **MS-13 Is Now a Terrorist Organization. Here's What That Lets Feds Charge #shorts**
 
-Why: MS-13 в Google Trends ×7.22 (пик 3 декабря), а «ms 13» — главный поисковый запрос канала (15).
-Evidence: https://youtu.be/HHck4vi4Q5I
-
-## 20261205-coldwarrant-2 · P1 · short
-**19,000 Pounds of Cocaine in 72 Hours: The Coast Guard's Eastern Pacific Run #shorts**
-
-Why: Официальный релиз US Coast Guard (~12 ч): более 19 000 фунтов кокаина на $144M+ за 72 часа; Fox News и NewsNation подхватили.
-Evidence: https://youtu.be/dx1rXZJGNIM, https://youtu.be/l62p2Z1eLiI
-
-## 20261205-coldwarrant-3 · P2 · long
-**MS-13, Explained: What Federal Cases Say About How the Gang Is Run**
-
-Why: Спрос ×7.22 и 15 поисковых просмотров по «ms 13»: лонг под поиск вместо очередного пересказа шорта.
-Evidence: https://youtu.be/HHck4vi4Q5I, https://youtu.be/QuNvWZA2hUI
+Why: MS-13 в Google Trends ×7.38 (сегодня 83), а «ms 13» — один из главных поисковых запросов канала (8).
+Evidence: https://youtu.be/HHck4vi4Q5I, https://youtu.be/n0reBziQpbY
 
 ## 20261205-coldwarrant-4 · P2 · short
 **He Hit a DEA Agent With a Truck During a Drug Deal. Now: 20 Years #shorts**
 
-Why: AZ Family (~1 ч): житель Финикса получил 20 лет за наезд на агента DEA во время сделки в Глендейле.
+Why: AZ Family (~26 ч): житель Финикса получил 20 лет за наезд на агента DEA во время сделки в Глендейле.
 Evidence: https://youtu.be/7LJwpMjuLmk, https://youtu.be/zS4RxjLC_zs
 
-## 20261203-coldwarrant-1 · P3 · short
-**El Mayo Was Ordered to Forfeit $15 Billion. Can the U.S. Ever Collect It? #shorts**
+## 20261205-coldwarrant-3 · P2 · long
+**MS-13, Explained: What Federal Cases Say About How the Gang Is Run**
 
-Why: zS4RxjLC_zs (1 076, score 3.55) и lx38Q70IO4Y (411) показывают живой интерес к приговору El Mayo, «el mayo» есть в поиске (5).
+Why: Для ближайшего лонг-слота (понедельник): спрос на MS-13 ×7.38, громкая организация из списка владельца вместо очередного пересказа дела.
+Evidence: https://youtu.be/HHck4vi4Q5I, https://youtu.be/QuNvWZA2hUI
+
+## 20261206-coldwarrant-5 · P3 · short
+**How Chinese Money Networks Allegedly Washed Sinaloa Cartel Cash #shorts**
+
+Why: Latin Times (~37 ч) о том, как китайские сети помогали Sinaloa Cartel отмывать деньги; крупное имя держит интерес (zS4RxjLC_zs 3.73).
 Evidence: https://youtu.be/zS4RxjLC_zs, https://youtu.be/lx38Q70IO4Y
 
 ## What works on this channel now
-- zS4RxjLC_zs «El Mayo's Last Flight: Life in Prison and $15 Billion» — 1 076 (3.55): имя + приговор + сумма.
-- 0haqf5JzQ_g «Cartel Tunnel Under a Store: 1,933 Feet, $45M» — 1 210 (3.99): место и точные цифры.
-- dx1rXZJGNIM «154-Foot Cutter Stops 2 Drug Boats» — 1 083 (3.57): действие в море.
+- zS4RxjLC_zs «El Mayo's Last Flight: Life in Prison and $15 Billion» — 1 084 (3.73): имя + приговор + сумма.
+- 41RZbA3OT6k «4 Times Detained, 4 Times Freed: Then 14 Aircraft Came» — 1 006 (3.46): числа и развязка.
+- zwxN2mgVvaw «19,000 Lbs of Cocaine in 72 Hours: Coast Guard Cutter Mohawk» — 906 (3.11): свежая новость в день релиза.
 
 ## What does not work
-- 4haDQ1fYDzQ (0), hQ_Q4VKbZmU (2), gXmwOgVb-zI (4): лонги-пересказы дел не получают показов.
+- 4haDQ1fYDzQ (0), hQ_Q4VKbZmU (2), gXmwOgVb-zI (5): лонги-пересказы дел не получают показов.
 - UpRrqST2F6E «300 Months for the 'Dead End Boss Man'» — 11 (0.04): местное прозвище никому не известно.
-- Mmw_VIEAzro «Two Down, Two to Go» — 79 (0.26): из заголовка не ясно действие.
+- Mmw_VIEAzro «Two Down, Two to Go» — 112 (0.38): из заголовка не ясно действие.
 
 ## Fix
-Отдать следующий лонг-слот поисковому evergreen с главами (MS-13 или Aryan Brotherhood) вместо дела, уже рассказанного в шорте.
+Следующий лонг-слот отдать поисковому MS-13 с главами, а не делу, уже рассказанному в шорте.
