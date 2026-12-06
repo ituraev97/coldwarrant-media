@@ -233,13 +233,9 @@ approved BEFORE the script is recorded, and the video is built to deliver exactl
 - Audio: the relay now repairs small level problems itself (music up to ~4 dB too loud, loudness, peaks) and releases the video; `autofix` in done_<RUN>.json lists what it changed. Anything else (voice, picture, repeats, Shorts layout) is still rejected - fix and re-request.
 - `ideas/growth.md` may start with "FIX FIRST": those lines come from the dashboard health check and go before any new work.
 
-## Last video — measured automatically (2026-11-29)
-"40 Years for One Morning: The PJ Glizzy Case": FIX in the next episode:
-- frozen picture 40% of the runtime (limit 10%), longest 14 s
-- repeated pictures 25% (limit 15%)
+## Last video — measured automatically (2026-12-06)
+"El Chapo's Sons: Two Pleaded Guilty. Two Are Still Free": FIX in the next episode:
 - flat sound: loudness range 2.6 LU (need 4+)
-- frame 0 is black
-- served at 1080p max (988 kbit/s) — upload the 1440p master (deliver.py)
 
 ## This channel
 - 2026-12-04: HARD CAP — the upload relay refuses more than 3 LONG videos per 7 days (11 longs last week got 0–6 views each). Spend the 3 slots on big names from the PROVEN list; everything else becomes Shorts.

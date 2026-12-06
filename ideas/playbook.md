@@ -3,26 +3,26 @@
 Written by the analytics dashboard from the best competitor and own videos (hooks, titles, thumbnails, retention). Follow it unless it conflicts with this channel's rules.
 
 ## Length
-Long: медиана наших — 7 просмотров (tRmt5ZpuZ6I, 991 s — 29; xAHqycpO7O8, 966 s — 27), данных по удержанию нет, поэтому длину по своим не определить. Победители: Q3QC6fY_xZQ (651 s ≈ 11 мин) — 499k, oHhljBExymQ (2881 s, полный эпизод) — 431k. В формате канала 15–20 мин, правило владельца для <10k — 10–15; рекомендуем 11–15 мин. Shorts 27–31 s работают: uSP20LuHyKc (27 s) — 1314 и 69.6%, 7LJwpMjuLmk (27 s) — 1122 и 59.2%; почти весь трафик канала — лента Shorts (58 489 просмотров за 28 дней).
+Long: 15–20 мин по registry; материал: конкуренты — 3138 s (DsItXRUqAyk, 3.08M, Albanian Mafia), у Banijay Crime эпизоды по 121k–128k без длительности в данных; наши 28d long: gXmwOgVb-zI 539 s, hQ_Q4VKbZmU 604 s, 4haDQ1fYDzQ 585 s (≈9–10 мин). Данных досмотра по long нет, поэтому оставляем 10–15 мин. Shorts: 26–28 с — HSJBH-v1vu0 26 s (90.91% досмотра), 0haqf5JzQ_g 28 s (73.33%), uSP20LuHyKc 27 s (69.52%).
 
 ## Pacing
-Приговор или обвинение и реальный кадр дела — в первые 10 s; дальше «как его поймали» по хронологии, реальных кадров 30–50%, клипы пресс-конференций как точки поворота; в финале — решение суда или «charged, not convicted».
+Short: цифра/факт в первом кадре → 3–4 факта → пометка «charged, not convicted» → без повторяющейся картинки; удержание 69–91%. Long (Banijay): холодный «парадокс» в первых 20 с, затем хронология преступления и суд.
 
 ## Hooks (first 10 s)
-- Приговор первой фразой (Diabolical TV: «On October 22, 2026, a court… sentenced him to a total of 15 years and 6 months»). Пример: "Two life terms. That's what he got, and the evidence that sealed it was his own prison phone calls."
-- Сначала звучит настоящий голос, потом рассказчик (BingeWorthy: «This is the life I chose. I knew I was going to go to jail.»). Пример: [реальный клип пресс-конференции DOJ, 3–5 s] → "That's the U.S. Attorney. The man she's describing is charged, not convicted, and he's already in custody."
-- Масштаб цифрами за 5 s (BingeWorthy: «membership numbers in the thousands… millions of dollars»; наш 0haqf5JzQ_g). Пример: "1,933 feet of tunnel. Under a store. And, prosecutors allege, $45 million of cocaine."
+- ЦЕНА/ЦИФРА В ПЕРВОЙ СТРОКЕ + АЛЛЕГАЦИЯ (наши Shorts): «Cartel Tunnel Under a Store: 1,933 Feet, $45M of Cocaine» → «Prosecutors say…». Пример: «Prosecutors say the tunnel ran 1,933 feet — and the entrance was inside a store.»
+- ПАРАДОКС ПРЕСТУПНИКОВ (Banijay 5639xV3p_Ro): «Most drug lords are cocky… but this crime duo top them all. They didn't make or import drugs — they stole them from a government lab.» Пример: «They didn't smuggle the cocaine. According to the indictment, they took it from an evidence room.»
+- ЧИСЛО ЗАКЛЮЧЁННЫХ/СТАВКА: «In all the prisons… about 40 inmates whose files are marked never to be released. Tonight's drug lord is one of them.» Пример: «Charged with two life terms — here's the phone call the jury heard.»
 
 ## Title formulas
-- [Группировка] [событие] Turns DEADLY As [Агентство] [действие] — "California's Largest Mexican Mafia Raid Turns DEADLY As FBI Agents Are FIRED ON In San Diego" (499k); 1–2 слова капсом.
-- [Событие]: [цифры], [цифры] — "Captured in a Firefight: 4 Soldiers Killed, 8 Detained in Guasave" (1314) / "Cartel Tunnel Under a Store: 1,933 Feet, $45M of Cocaine" (1168).
-- [Имя]: The [титул] Sentenced to [срок] — "Necati Arabacı: The Hells Angels Boss Sentenced to 15 Years in Turkey" (на превью — «THE FALL OF EUROPE'S BIKER BOSS»). Пример: "The Dead End Boss Man: Sentenced to 25 Years"
+- [Событие с цифрой]: [место/сумма] — «Cartel Tunnel Under a Store: 1,933 Feet, $45M of Cocaine» (1 212 просм.).
+- [Человек] + [прокурорское действие]: «His Own Prison Phone Calls Were Used Against Him. He Got 2 Life Terms». Для обвиняемых: «Charged:/Prosecutors Say».
+- Сеть/серия + [сумма/ставка]: «The $516,000 Gambling Debt That Triggered a Murder | Australian Druglords» (128k), «The Most Audacious Drug Heist in Sydney History» (121k). Пример: «The $[X] Phone Call That Brought Down a Cartel Cell | Federal Cases».
 
 ## Thumbnails
-- Реальное фото пресс-конференции по этому самому делу: прокуроры и полиция у трибуны, на столах с гербом DA разложены изъятые винтовки (Q3QC6fY_xZQ, 499k); красная плашка «BREAKING» в левом верхнем углу.
-- Подпись снизу на всю ширину — жирный узкий капс в 2 цвета, белый + жёлтый («MEXICAN MAFIA / TAKES OVER CALIFORNIA», «CALIFORNIA'S / NBA GAMBLE RING»); сплит из двух реальных фото (2cfoCNkIhxM).
-- Один символ банды или дела крупно: нашивка Bandidos во весь левый край, байкер в движении, текст в маджентовой плашке «Stop This Gang» (oHhljBExymQ). Портрет босса у Diabolical (WxIaB_2uusY) похож на AI — нам так нельзя: лицо только с реального фото из релизов DOJ или агентства, в подписи — charged/alleged.
+- Человек на каждом long: крупные лица 1–2 людей (портрет от агентства/суда) слева, предмет преступления справа (фишки, наркотики), красный свет по краям — j65R4na3waw и 5639xV3p_Ro (≈120–128k). Наши тёмные пустые пейзажи проигрывают (registry).
+- Подпись 2 строки белым капсом в красной полупрозрачной плашке снизу + имя серии тегом в правом верхнем углу: «MILLIONS ARE GONE» / «THE FINAL BET THAT ENDED ALL» / «AUSTRALIAN DRUGLORDS».
+- Для Shorts — белая строка факта сверху + красный второй ряд («4 SOLDIERS KILLED / 8 DETAINED»), метка «CHARGED, NOT CONVICTED» (allegation framing) — наш uSP20LuHyKc 1 319 просм.; эмоция лица важнее кадра общей сцены.
 
 ## Avoid
-- Чужой стоковый кадр с пометкой «FILE FOOTAGE · NOT THIS RAID» / «NOT THE BUY 4 LESS TUNNEL» (uSP20LuHyKc, 0haqf5JzQ_g) и пустая камера (7LJwpMjuLmk). Победители показывают реальных людей и улики именно этого дела.
-- Тёмные кадры с мелким текстом по центру и размытыми полями. У победителей насыщенное фото на весь кадр и подпись на всю ширину.
+- Обложки long без человека — тёмные пустые сцены 024–027 одинаковы (registry), против лиц у конкурентов.
+- Формулировки без аллегаций: ставить «prosecutors say / charged» в хук и заголовок, не утверждать вину.
