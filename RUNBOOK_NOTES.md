@@ -175,3 +175,9 @@
 ## 2026-12-05 run (Shorts-only Saturday)
 - Brief (3 longs/day) again conflicts with the 12-01 owner rule; built 2 standalone Shorts (episodes/039-shorts/build_short.py, same template as 037). Voice via relay took ~17 min for both. DVIDS API search with q=cocaine sort=date finds fresh unused USCG release videos (1031772 Mohawk, 4:3 inside 16:9 -> crop=960:720:160:0 first). Coast Guard clips of Nov 17 (1030153) were already used in 026.
 - The relay posts an automatic comment on Shorts ("comment: pending: posted after the video is public") — the owner should check in Studio that it does not link an unrelated long.
+
+## 2026-12-06 run (Shorts-only Sunday)
+- Brief (3 longs/day) again conflicts with the 12-01 owner rule; built 2 Shorts (episodes/040-shorts/build_short.py). Voice relay took ~37 min this time (was 6-17) — order it first. Chatterbox lines run ~48-50 s for 8-9 lines: atempo 1.10 on each line + min gap 0.68 s keeps <= 48 s AND passes mixcheck (shorter gaps fail the 400 ms pause window: voice-over-background 8 dB).
+- DVIDS contact-sheet labels from `fps=1/N,tile` are off by ~N/2 s (917312 slate 80-88 s looked like trunk footage at "85"). Extract single frames at exact times before choosing ss.
+- 1080p renditions of vertical DVIDS clips (988984, 989425) are 9:16 pillarboxed in 16:9: crop=608:1080:656:0 and use vertical.full() (clip names ending "v" in build_short.py).
+- Needed after fresh container: npm i @fontsource/{anton,oswald,ibm-plex-mono} in pipeline + fonttools woff2->ttf into ~/.fonts.
