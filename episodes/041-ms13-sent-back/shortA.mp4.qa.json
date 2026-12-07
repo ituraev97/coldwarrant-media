@@ -1,0 +1,106 @@
+{
+ "file": "/home/claude/coldwarrant-media/episodes/041-ms13-sent-back/shortA.mp4",
+ "type": "short",
+ "duration": 27.17,
+ "size": "1080x1920",
+ "verdict": "PASS",
+ "fails": [],
+ "warns": [],
+ "checks": {
+  "format": {
+   "size": "1080x1920",
+   "duration": 27.17,
+   "fps": 30.0,
+   "vcodec": "h264",
+   "status": "PASS"
+  },
+  "audio": {
+   "codec": "aac",
+   "rate": 48000,
+   "channels": 2,
+   "audio_duration": 27.15,
+   "lufs": -14.0,
+   "true_peak": -1.4,
+   "lra": 2.1,
+   "rms_db": {
+    "1": -17.074468,
+    "2": -17.072606,
+    "all": -17.073537
+   },
+   "silences": [],
+   "status": "PASS"
+  },
+  "voice": {
+   "narrator_median_hz": 107.0,
+   "limit_hz": 180,
+   "verdict": "PASS",
+   "status": "PASS"
+  },
+  "mix": {
+   "integrated": -14.0,
+   "speech": -12.2,
+   "pauses": -45.3,
+   "voice_over_background_db": 31.1,
+   "verdict": "PASS",
+   "status": "PASS"
+  },
+  "decode": {
+   "mode": "2fps",
+   "frames": 54,
+   "gop_s": 6.8,
+   "status": "PASS"
+  },
+  "stills": {
+   "black": [],
+   "frozen": [],
+   "packet_threshold": 250,
+   "candidates": 0,
+   "status": "PASS"
+  },
+  "opening": {
+   "frame0_mean": 63.9,
+   "black_frames": 0,
+   "frames": 12,
+   "max_step": 33.0,
+   "change_0_to_3s": 35.37,
+   "status": "PASS"
+  },
+  "variety": {
+   "samples": 27,
+   "sample_step_s": 1.0,
+   "repeat_share": 0.0,
+   "repeat_share_sampled": 0.0,
+   "top_visual": 0.037,
+   "status": "PASS"
+  },
+  "picture": {
+   "picture_share": 0.608,
+   "moving_block_share": 0.624,
+   "hard_edges_rows": [
+    392,
+    436,
+    1560
+   ],
+   "hard_edges_cols": [],
+   "rows_profile": "......##################...+..",
+   "status": "PASS"
+  },
+  "text": {
+   "frames": 54,
+   "median_blocks": 2.0,
+   "max_blocks": 2,
+   "share_frames_ge3": 0.0,
+   "method": "heuristic (no OCR)",
+   "status": "PASS"
+  },
+  "thumbnail": {
+   "skipped": "Short",
+   "status": "PASS"
+  }
+ },
+ "sheet": "/home/claude/coldwarrant-media/episodes/041-ms13-sent-back/shortA.mp4.qa.sheet.jpg",
+ "json": "/home/claude/coldwarrant-media/episodes/041-ms13-sent-back/shortA.mp4.qa.json",
+ "runtime_s": 7.4,
+ "checked": "2026-12-07T07:32:11+0500",
+ "file_size": 12692672
+}

@@ -1,0 +1,69 @@
+{
+ "hook": "{\\fs80}“WHY TRADE [NINE]<br>FOR [$3 MILLION]?”",
+ "cta": "FOLLOW FOR THE NEXT CASE FILE",
+ "gaps": [
+  0.7,
+  0.8,
+  0.7,
+  0.0
+ ],
+ "events": {
+  "0": "number",
+  "3": "reveal"
+ },
+ "shots": [
+  [
+   [
+    "nplus_juicio25_2",
+    66,
+    "BROOKLYN DETENTION CENTER · SOURCE: N+",
+    "iw*0.32:ih*0.88:iw*0.34:0"
+   ],
+   [
+    "nplus_juicio25_2",
+    58,
+    "SOURCE: N+ · U.S. DEPARTMENT OF JUSTICE",
+    "iw*0.32:ih*0.88:iw*0.34:0"
+   ]
+  ],
+  [
+   [
+    "nplus_juicio25_1",
+    57,
+    "SOURCE: N+ · PRISONS IN EL SALVADOR",
+    "iw*0.32:ih*0.88:iw*0.34:0"
+   ],
+   [
+    "f24_masstrial26",
+    6,
+    "SOURCE: FRANCE 24 · EL SALVADOR, 2026"
+   ]
+  ],
+  [
+   [
+    "nypost_flight25_2",
+    24,
+    "BUKELE VIDEO, MARCH 2025 · VIA NEW YORK POST",
+    "660:1080:630:0"
+   ],
+   [
+    "nypost_flight25_2",
+    64,
+    "BUKELE VIDEO, MARCH 2025 · VIA NEW YORK POST",
+    "660:1080:630:0"
+   ]
+  ],
+  [
+   [
+    "976957",
+    38,
+    "FILE FOOTAGE · FBI OFFICE LOBBY, HONOLULU · NOT THIS CASE"
+   ],
+   [
+    "976957",
+    14,
+    "FILE FOOTAGE · FBI FIELD OFFICE, HONOLULU · NOT THIS CASE"
+   ]
+  ]
+ ]
+}

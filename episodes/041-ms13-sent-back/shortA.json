@@ -1,0 +1,63 @@
+{
+ "hook": "{\\fs86}[9 MONTHS]<br>FROM ARREST TO A PLANE",
+ "cta": "FULL STORY ON THE CHANNEL",
+ "gaps": [
+  0.8,
+  0.7,
+  0.8,
+  0.0
+ ],
+ "events": {
+  "0": "number",
+  "2": "reveal"
+ },
+ "shots": [
+  [
+   [
+    "nypost_flight25_1",
+    14,
+    "ARRIVAL IN EL SALVADOR, MARCH 2025 · VIA NEW YORK POST",
+    "660:1080:630:0"
+   ],
+   [
+    "nypost_flight25_1",
+    36,
+    "ARRIVAL IN EL SALVADOR, MARCH 2025 · VIA NEW YORK POST",
+    "660:1080:630:0"
+   ]
+  ],
+  [
+   [
+    "773334",
+    8,
+    "FILE FOOTAGE · GEORGE BUSH AIRPORT, HOUSTON, 2020 · NOT THIS CASE"
+   ],
+   [
+    "773334",
+    52,
+    "FILE FOOTAGE · GEORGE BUSH AIRPORT, HOUSTON, 2020 · NOT THIS CASE"
+   ]
+  ],
+  [
+   [
+    "nplus_juicio25_2",
+    56,
+    "SOURCE: N+ · U.S. DEPARTMENT OF JUSTICE",
+    "iw*0.32:ih*0.88:iw*0.34:0"
+   ],
+   [
+    "nplus_juicio25_2",
+    64,
+    "BROOKLYN DETENTION CENTER · SOURCE: N+",
+    "iw*0.32:ih*0.88:iw*0.34:0"
+   ]
+  ],
+  [
+   [
+    "893790",
+    90,
+    "FILE FOOTAGE · ICE REMOVAL FLIGHT, 2023 · NOT THIS CASE"
+   ]
+  ]
+ ]
+}

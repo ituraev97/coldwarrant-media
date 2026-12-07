@@ -1,0 +1,21 @@
+import json
+HD=lambda s:"CASE FILE 041 · "+s
+G=[]
+def add(key,type,**k): G.append(dict(key=key,type=type,**k))
+add("title","title",title="SENT BACK",sub="CASE FILE 041 · MS-13 · CHARGED WITH TERRORISM · CASE DROPPED")
+add("end","title",title="A JUDGE ONLY ASKED",sub="CASE FILE 041 · NO PUBLIC ANSWER FOUND · NEXT: JALISCO")
+add("q_rosen","quote",kicker="JAN. 14, 2021 · ACTING ATTORNEY GENERAL",q="The highest-reaching and most sweeping indictment targeting MS-13.",who="Jeffrey Rosen",source="SOURCE: DOJ RELEASE · JAN. 14, 2021",fs=84,top=260)
+add("q_durham","quote",kicker="MARCH 11, 2025 · LETTER TO THE COURT",q="Sensitive and important foreign policy considerations.",who="U.S. Attorney John Durham, E.D.N.Y.",source="SOURCE: COURT FILING, AS REPORTED BY EL FARO AND DROP SITE",fs=96,top=270)
+add("q_mayorga","quote",kicker="FEBRUARY 2025 · EL SALVADOR'S AMBASSADOR",q="I want you to send me the gang leaders who are in the United States.",who="Milena Mayorga, quoting President Bukele",source="SOURCE: TV INTERVIEW, VIA EL FARO",fs=80,top=260)
+add("q_azrack","quote",kicker="JULY 16, 2025 · FEDERAL JUDGE, BROOKLYN",q="A desire to avoid public scrutiny of a decision to seek dismissal of criminal charges does not justify sealing.",who="Judge Joan Azrack",source="SOURCE: MEMORANDUM & ORDER, E.D.N.Y., JULY 16, 2025",fs=64,top=240)
+add("q_why","quote",kicker="JULY 24, 2025 · HEARING · AS REPORTED",q="Why would the United States trade nine defendants alleged to be high-level MS-13 members for $3 million?",who="Judge Joan Azrack",source="SOURCE: HEARING TRANSCRIPT, VIA EL SALVADOR NOW",fs=70,top=250)
+add("q_hrw","quote",kicker="JULY 2026 · HUMAN RIGHTS WATCH",q="This is not justice; it is giving a veneer of legality.",who="Juan Pappier, Americas deputy director",source="SOURCE: ASSOCIATED PRESS · JULY 16, 2026",fs=100,top=280)
+add("num600","num",kicker="JAN. 2021 INDICTMENT · ALLEGED",text="$600,000",sub="COLLECTED FOR WEAPONS",sub2="Rifles, machine guns, grenades — an allegation",source="SOURCE: DOJ RELEASE · JAN. 14, 2021",fs=250,color="#F2B134")
+add("num14","num",kicker="FIRST INDICTMENT · JAN. 2021",text="14 LEADERS",sub="OF MS-13'S TOP COUNCIL",sub2="Charged with terrorism offenses, not convicted",source="SOURCE: DOJ RELEASE · JAN. 14, 2021",fs=230,color="#2FD0C0")
+add("num9mo","num",kicker="JUNE 9, 2024 TO MARCH 11, 2025",text="9 MONTHS",sub="FROM HOUSTON ARREST TO DISMISSAL",sub2="Cesar Lopez Larios, charged, never tried",source="SOURCES: DOJ RELEASE · JUNE 11, 2024 · COURT ORDER",fs=240,color="#F2B134")
+add("num485","num",kicker="EL SALVADOR · MASS TRIAL · 2026",text="485 ON TRIAL",sub="ALLEGED MS-13 MEMBERS, BY VIDEO",sub2="No verdict reported as of Dec. 1, 2026",source="SOURCES: ASSOCIATED PRESS · AL JAZEERA",fs=200,color="#2FD0C0")
+add("doc_board","doc",kicker="HOW THE DOJ DESCRIBES MS-13",header=HD("DOJ RELEASE · STRUCTURE"),title="Three layers",lines=["Ranfla Nacional: the board of directors","Ranfla en las Calles: the streets","Ranfla en los Penales: the prisons"],hl=0,stamp="PER DOJ",source="SOURCE: DOJ RELEASE · MARCH 19, 2025",tfs=90,fs=36)
+add("doc_names","doc",kicker="NAMED IN THE JAN. 2021 INDICTMENT",header=HD("ALLEGATIONS ONLY"),title="Three of the fourteen",lines=["Borromeo Henriquez · Diablito de Hollywood","Elmer Canales-Rivera · Crook de Hollywood","Cesar Lopez-Larios · Greñas de Stoners"],hl=2,stamp="PRESUMED INNOCENT",source="SOURCE: DOJ RELEASE · JAN. 14, 2021",tfs=84,fs=33)
+add("doc_two","doc",kicker="SAME WEEK · MARCH 2025",header=HD("TWO LEADERS"),title="Two different ends",lines=["Roman-Bardales: arraigned on Long Island","Lopez Larios: case dropped, flown to El Salvador"],hl=1,stamp="MARCH 2025",source="SOURCES: DOJ RELEASE · COURT ORDER · EL FARO",tfs=90,fs=34)
+add("tl_case","timeline",kicker="THE CASE, STEP BY STEP",title="FROM INDICTMENT TO A PLANE",source="SOURCES: DOJ · COURT ORDERS · EL FARO · AP",events=[dict(y="JAN 2021",t="14 leaders indicted"),dict(y="JUN 2024",t="Lopez Larios arrested, Houston"),dict(y="FEB 2025",t="MS-13 named terror group"),dict(y="MAR 11",t="Case dropped, under seal"),dict(y="MAR 2025",t="Flown to El Salvador",hot=True),dict(y="JUL 2025",t="Judge unseals, asks why")])
+json.dump(G,open("gspec.json","w"),indent=1); print(len(G),"scenes")

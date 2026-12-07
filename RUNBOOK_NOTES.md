@@ -181,3 +181,12 @@
 - DVIDS contact-sheet labels from `fps=1/N,tile` are off by ~N/2 s (917312 slate 80-88 s looked like trunk footage at "85"). Extract single frames at exact times before choosing ss.
 - 1080p renditions of vertical DVIDS clips (988984, 989425) are 9:16 pillarboxed in 16:9: crop=608:1080:656:0 and use vertical.full() (clip names ending "v" in build_short.py).
 - Needed after fresh container: npm i @fontsource/{anton,oswald,ibm-plex-mono} in pipeline + fonttools woff2->ttf into ~/.fonts.
+
+## 2026-12-07 run (041 MS-13, Monday long)
+- Voice relay for a 74-line long took ~2.5 h this time (request first; Shorts voice came in the same zip). Footage relay delivered 16 clips over ~2 h; pull the rest from Drive with the API if slow.
+- 9:16 sources pillarboxed inside 16:9 (NY Post/AS Bukele video): crop=660:1080:630:0 + fit:1,fit_h:1000 in the long; crop the same and use window() in Shorts. Spanish burned-in subs (N+/Univision): crop ih*0.83 from the top.
+- Pause histogram: gap*0.8 with the script's round gaps put 38% on one value; jitter gaps per line in make_episode.py (voice is not affected) -> max 12%.
+- REUSE=1 keeps old segs when the duration matches: delete segs of any shot whose crop/label changed before rebuilding.
+- Pool capacity: ~215 shots needed for 13.5 min; thin footage -> need=ceil(span/5.2) and many short DVIDS ICE flight/airport clips (773334 Houston airport CBP, 911054/910210/906697/910612 flights). Avoid family-flight clips (minors).
+- repeat_share 0.12 (limit 0.15) with that pool; the teal gradient card background gave cross_share 0.002.
+- LONG REJECTED by upload relay: weekly cap 3 longs/7 days, channel already had 4 (036-el-mayo-long2, cw035l, cw038-long3, mig-coldwarrant-446159847). Check upload cap BEFORE spending hours on a long. Shorts were re-requested without the "Full story: <long title>" line/long_run link and with a neutral CTA (deleted the pending req_ files from the UPLOAD RELAY Drive folder before the server picked them up; RUN ids ...-sA2/-sB2).

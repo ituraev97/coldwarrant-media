@@ -1,0 +1,22 @@
+{
+ "file": "episodes/041-ms13-sent-back/final.upload.mp4",
+ "fail": [],
+ "warn": [
+  "плоский звук: LRA 2.5 LU (нужно ≥ 3–4) — акценты не слышны, проверь сжатие голоса и уровень музыки",
+  "2 событий без чёткого звукового акцента"
+ ],
+ "frame0_mean": 59.46961805555556,
+ "frame0_std": 56.90131363689347,
+ "black_stretches": [],
+ "frozen_stretches": [],
+ "size": "2560x1440",
+ "frozen_share": 0.0,
+ "lufs": -15.0,
+ "true_peak": -2.3,
+ "lra": 2.5,
+ "low_energy_share": 0.273,
+ "weak_events": [
+  "reveal@11.2s rise -6.3dB off 69ms",
+  "reveal@800.9s rise -0.1dB off 69ms"
+ ]
+}

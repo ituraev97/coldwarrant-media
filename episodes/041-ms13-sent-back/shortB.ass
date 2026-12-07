@@ -1,0 +1,48 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Hook,Anton,104,&H00DCE7EC,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,1,0,1,0,6,8,60,60,60,1
+Style: Cap,Anton,88,&H00DCE7EC,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,1,0,1,5,0,5,60,60,0,1
+Style: Brand,Anton,46,&H00DCE7EC,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,1,0,1,0,0,2,60,60,36,1
+Style: CTA,Oswald,54,&H003DA3E8,&H00FFFFFF,&H00000000,&H00000000,1,0,0,0,100,100,4,0,1,3,0,5,60,60,0,1
+Style: Lab,IBM Plex Mono SemiBold,30,&H00F2F2F2,&H00FFFFFF,&H00000000,&H90000000,0,0,0,0,100,100,2,0,3,6,0,8,40,40,1,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 2,0:00:00.00,0:00:28.73,Hook,,0,0,0,,{\fad(120,0)}{\fs80}“WHY TRADE {\c&H2D21D3&}NINE{\c&HDCE7EC&}\NFOR {\c&H2D21D3&}$3 MILLION{\c&HDCE7EC&}?”
+Dialogue: 2,0:00:00.00,0:00:28.73,Brand,,0,0,0,,COLD {\3c&H2D21D3&\bord8}WARRANT
+Dialogue: 1,0:00:00.00,0:00:01.19,Cap,,0,0,0,,{\an5\pos(540,1740)}THREE MILLION DOLLARS
+Dialogue: 1,0:00:01.20,0:00:02.56,Cap,,0,0,0,,{\an5\pos(540,1740)}AGAINST NINE DEFENDANTS.
+Dialogue: 1,0:00:02.57,0:00:03.41,Cap,,0,0,0,,{\an5\pos(540,1740)}A FEDERAL JUDGE
+Dialogue: 1,0:00:03.42,0:00:04.38,Cap,,0,0,0,,{\an5\pos(540,1740)}IN BROOKLYN ASKED
+Dialogue: 1,0:00:04.39,0:00:04.61,Cap,,0,0,0,,{\an5\pos(540,1740)}WHY.
+Dialogue: 1,0:00:05.32,0:00:06.17,Cap,,0,0,0,,{\an5\pos(540,1740)}ACCORDING TO A
+Dialogue: 1,0:00:06.18,0:00:06.98,Cap,,0,0,0,,{\an5\pos(540,1740)}REPORT OF THE
+Dialogue: 1,0:00:06.99,0:00:08.15,Cap,,0,0,0,,{\an5\pos(540,1740)}HEARING, JUDGE JOAN
+Dialogue: 1,0:00:08.16,0:00:09.38,Cap,,0,0,0,,{\an5\pos(540,1740)}AZRACK ASKED, QUOTE,
+Dialogue: 1,0:00:09.39,0:00:10.19,Cap,,0,0,0,,{\an5\pos(540,1740)}WHY WOULD THE
+Dialogue: 1,0:00:10.20,0:00:11.36,Cap,,0,0,0,,{\an5\pos(540,1740)}UNITED STATES TRADE
+Dialogue: 1,0:00:11.37,0:00:12.78,Cap,,0,0,0,,{\an5\pos(540,1740)}NINE DEFENDANTS ALLEGED
+Dialogue: 1,0:00:12.79,0:00:13.77,Cap,,0,0,0,,{\an5\pos(540,1740)}TO BE HIGH-LEVEL
+Dialogue: 1,0:00:13.78,0:00:14.82,Cap,,0,0,0,,{\an5\pos(540,1740)}MS-13 MEMBERS FOR
+Dialogue: 1,0:00:14.83,0:00:16.18,Cap,,0,0,0,,{\an5\pos(540,1740)}THREE MILLION DOLLARS?
+Dialogue: 1,0:00:16.19,0:00:16.79,Cap,,0,0,0,,{\an5\pos(540,1740)}END QUOTE.
+Dialogue: 1,0:00:17.60,0:00:18.33,Cap,,0,0,0,,{\an5\pos(540,1740)}SHE WAS ASKING
+Dialogue: 1,0:00:18.34,0:00:19.39,Cap,,0,0,0,,{\an5\pos(540,1740)}ABOUT AN ARRANGEMENT
+Dialogue: 1,0:00:19.40,0:00:20.19,Cap,,0,0,0,,{\an5\pos(540,1740)}THAT SENT MS-13
+Dialogue: 1,0:00:20.20,0:00:20.98,Cap,,0,0,0,,{\an5\pos(540,1740)}LEADERS BACK TO
+Dialogue: 1,0:00:20.99,0:00:21.61,Cap,,0,0,0,,{\an5\pos(540,1740)}EL SALVADOR.
+Dialogue: 3,0:00:22.22,0:00:28.73,CTA,,0,0,0,,{\an5\pos(540,1740)\fad(200,0)}FOLLOW FOR THE NEXT CASE FILE
+Dialogue: 4,0:00:00.00,0:00:02.66,Lab,,0,0,0,,{\an9\pos(1040,400)\fs30\bord3\3c&H000000&}BROOKLYN DETENTION CENTER · SOURCE: N+
+Dialogue: 4,0:00:02.66,0:00:05.32,Lab,,0,0,0,,{\an9\pos(1040,400)\fs30\bord3\3c&H000000&}SOURCE: N+ · U.S. DEPARTMENT OF JUSTICE
+Dialogue: 4,0:00:05.32,0:00:11.46,Lab,,0,0,0,,{\an9\pos(1040,400)\fs30\bord3\3c&H000000&}SOURCE: N+ · PRISONS IN EL SALVADOR
+Dialogue: 4,0:00:11.46,0:00:17.60,Lab,,0,0,0,,{\an9\pos(1040,400)\fs30\bord3\3c&H000000&}SOURCE: FRANCE 24 · EL SALVADOR, 2026
+Dialogue: 4,0:00:17.60,0:00:19.96,Lab,,0,0,0,,{\an9\pos(1040,400)\fs30\bord3\3c&H000000&}BUKELE VIDEO, MARCH 2025 · VIA NEW YORK POST
+Dialogue: 4,0:00:19.96,0:00:22.32,Lab,,0,0,0,,{\an9\pos(1040,400)\fs30\bord3\3c&H000000&}BUKELE VIDEO, MARCH 2025 · VIA NEW YORK POST
+Dialogue: 4,0:00:22.32,0:00:25.53,Lab,,0,0,0,,{\an9\pos(1040,400)\fs30\bord3\3c&H000000&}FILE FOOTAGE · FBI OFFICE LOBBY, HONOLULU · NOT THIS CASE
+Dialogue: 4,0:00:25.53,0:00:28.73,Lab,,0,0,0,,{\an9\pos(1040,400)\fs30\bord3\3c&H000000&}FILE FOOTAGE · FBI FIELD OFFICE, HONOLULU · NOT THIS CASE

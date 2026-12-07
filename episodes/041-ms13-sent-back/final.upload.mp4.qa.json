@@ -1,0 +1,87 @@
+{
+ "file": "/home/claude/coldwarrant-media/episodes/041-ms13-sent-back/final.upload.mp4",
+ "type": "long",
+ "duration": 811.4,
+ "size": "2560x1440",
+ "verdict": "PASS",
+ "fails": [],
+ "warns": [],
+ "checks": {
+  "format": {
+   "size": "2560x1440",
+   "duration": 811.4,
+   "fps": 30.0,
+   "vcodec": "h264",
+   "status": "PASS"
+  },
+  "audio": {
+   "codec": "aac",
+   "rate": 48000,
+   "channels": 2,
+   "audio_duration": 811.39,
+   "lufs": -15.0,
+   "true_peak": -2.3,
+   "lra": 2.5,
+   "rms_db": {
+    "1": -18.050051,
+    "2": -18.050892,
+    "all": -18.050471
+   },
+   "silences": [],
+   "status": "PASS"
+  },
+  "voice": {
+   "narrator_median_hz": 106.0,
+   "limit_hz": 160,
+   "verdict": "PASS",
+   "status": "PASS"
+  },
+  "mix": {
+   "integrated": -15.0,
+   "speech": -13.1,
+   "pauses": -43.6,
+   "voice_over_background_db": 28.4,
+   "verdict": "PASS",
+   "status": "PASS"
+  },
+  "decode": {
+   "mode": "keyframes",
+   "frames": 490,
+   "gop_s": 2.0,
+   "status": "PASS"
+  },
+  "stills": {
+   "black": [],
+   "frozen": [],
+   "packet_threshold": 284,
+   "candidates": 0,
+   "status": "PASS"
+  },
+  "opening": {
+   "frame0_mean": 65.6,
+   "black_frames": 0,
+   "frames": 12,
+   "max_step": 79.66,
+   "change_0_to_3s": 45.39,
+   "status": "PASS"
+  },
+  "variety": {
+   "source": "variety_check.py (1 fps, full video)",
+   "repeat_share": 0.122,
+   "top_visual": 0.021,
+   "cross_share": 0.002,
+   "status": "PASS"
+  },
+  "thumbnail": {
+   "present": true,
+   "size": "1280x720",
+   "bytes": 204122,
+   "status": "PASS"
+  }
+ },
+ "sheet": "/home/claude/coldwarrant-media/episodes/041-ms13-sent-back/final.upload.mp4.qa.sheet.jpg",
+ "json": "/home/claude/coldwarrant-media/episodes/041-ms13-sent-back/final.upload.mp4.qa.json",
+ "runtime_s": 33.8,
+ "checked": "2026-12-07T09:55:25+0500",
+ "file_size": 431782101
+}
