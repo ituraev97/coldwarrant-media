@@ -190,3 +190,8 @@
 - Pool capacity: ~215 shots needed for 13.5 min; thin footage -> need=ceil(span/5.2) and many short DVIDS ICE flight/airport clips (773334 Houston airport CBP, 911054/910210/906697/910612 flights). Avoid family-flight clips (minors).
 - repeat_share 0.12 (limit 0.15) with that pool; the teal gradient card background gave cross_share 0.002.
 - LONG REJECTED by upload relay: weekly cap 3 longs/7 days, channel already had 4 (036-el-mayo-long2, cw035l, cw038-long3, mig-coldwarrant-446159847). Check upload cap BEFORE spending hours on a long. Shorts were re-requested without the "Full story: <long title>" line/long_run link and with a neutral CTA (deleted the pending req_ files from the UPLOAD RELAY Drive folder before the server picked them up; RUN ids ...-sA2/-sB2).
+
+## 2026-12-08 run (Wed 12-09 target)
+- Brief (3 longs/day) conflicts with the 12-01 owner rule + relay cap; plan: re-request the held 041 long for Wed 12:00 ET (`request ... --reuse-video vid_041-ms13-sent-back-long.mp4`, new RUN 041-ms13-sent-back-long-w; the vid file stays on Drive after a cap reject) + 2 Shorts (episodes/042-shorts: A Del Rio 21 indicted, B CBP AMO Puerto Rico chase).
+- Both relays (UPLOAD and TTS) sat on `pending` for 2+ h from 00:38 UTC; the TTS relay wrote an EMPTY done_cw042-shorts.json (size 0, breaks tts_client status/fetch) -> re-requested as cw042-shorts-r2. Shorts could not be built; scripts/metas/shortA|B.json committed in episodes/042-shorts, clips in /home/claude/work/s42/clips are lost with the container (DVIDS 1008245, 1030407, 965069 720p URLs in sources.md/this note: cloudfront .../DOD_<id>-1280x720-3000k.mp4).
+- DVIDS pool for cartel/drug footage is nearly exhausted (1008245/917814/994254 almost fully in used_clips.json).
