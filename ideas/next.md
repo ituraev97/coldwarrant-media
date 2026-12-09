@@ -1,45 +1,45 @@
-# Ideas for today — 2026-12-07
+# Ideas for today — 2026-12-09
 
-Written automatically by the analytics dashboard. Verdict: За 7 дней 3 лонга и 11 шортов дали 4 741 просмотр: шорты с числом и физической историей — zS4RxjLC_zs 1 084 (score 3.46), zwxN2mgVvaw 974 (3.11), а лонги 0–5 просмотров (gXmwOgVb-zI 5, 4haDQ1fYDzQ 0), хотя MS-13 в Trends ×8.72.
+Written automatically by the analytics dashboard. Verdict: Shorts держатся на 1 000–1 300 просмотрах (лучший uSP20LuHyKc — 1 319, score 3.6, удержание 69.5%), а лонги не получают показов (медиана лонга 5, 4haDQ1fYDzQ — 0 просмотров).
 
-## 20261207-coldwarrant-1 · P1 · short
-**21 Alleged Cartel Members Indicted: The Case From Texas to Mexico #shorts**
+## 20261209-coldwarrant-1 · P1 · short
+**Operation Hydra: 3 Million Kilos of Chemicals Headed to Cartel Labs Seized in Houston #shorts**
 
-Why: WOAI (19 ч): 21 предполагаемый участник картеля обвинён по делу, охватившему Техас и Мексику; формула 'число + действие' (uSP20LuHyKc 4.21, HHck4vi4Q5I 3.21).
-Evidence: https://youtu.be/uSP20LuHyKc, https://youtu.be/HHck4vi4Q5I
+Why: Новости ≤3 ч: NewsNation «3 million kilos of precursor drugs bound for cartels seized» и «Operation Hydra: record seizure of chemicals bound for Mexican cartel meth labs».
+Evidence: https://youtu.be/0haqf5JzQ_g
 
-## 20261206-coldwarrant-1 · P1 · short
-**Gunfire From the Air: The Video Behind the Coast Guard's $144M Cocaine Haul #shorts**
+## 20261209-coldwarrant-2 · P1 · short
+**Two Alleged Cartel Leaders Indicted After an East Tennessee Meth Seizure #shorts**
 
-Why: Новости: Coast Guard $144M / 19 000 фунтов (NewsNation 57 ч, LiveNOW 35 ч); наш zwxN2mgVvaw о том же изъятии — 974 (3.11), а 154-футовый катер dx1rXZJGNIM — 1 083 (3.46).
-Evidence: https://youtu.be/zwxN2mgVvaw, https://youtu.be/dx1rXZJGNIM
+Why: Новость 23 ч назад: «Cartel leaders hit with new charges in national investigation that began in East Tennessee» (WATE/DOJ); cartel spike 1.75.
+Evidence: https://youtu.be/cIIxYOuAMrc
+
+## 20261205-coldwarrant-3 · P1 · long
+**MS-13, Explained: What Federal Cases Say About How the Gang Is Run**
+
+Why: Google Trends «MS-13» spike 6.95 (пик 3 декабря); наш Short cIIxYOuAMrc по MS-13 — 926; поиск «ms 13» (6).
+Evidence: https://youtu.be/cIIxYOuAMrc, https://youtu.be/9Nof_7_p5oA
 
 ## 20261207-coldwarrant-3 · P2 · short
 **Aryan Brotherhood: What Federal Prosecutors Say the Gang Does From Inside Prison #shorts**
 
-Why: 'aryan brotherhood' и 'mexican mafia' — по 9 показов в поиске канала; HHck4vi4Q5I 'Mexican Mafia' дал 1 004 (3.21).
-Evidence: https://youtu.be/HHck4vi4Q5I, https://youtu.be/efzX7-okIng, https://youtu.be/SvsaPeEyFTc
+Why: Самый частый поисковый запрос аудитории «aryan brotherhood» (9), «mexican mafia» (9).
+Evidence: https://youtu.be/7LJwpMjuLmk
 
-## 20261205-coldwarrant-3 · P2 · long
-**MS-13, Explained: What Federal Cases Say About How the Gang Is Run**
+## 20261209-coldwarrant-5 · P3 · short
+**Mexican Mafia: What 99 Charged Defendants Allegedly Did in One Takedown #shorts**
 
-Why: 'MS-13' в Google Trends ×8.72 (пик 100 в день 3.12), 'ms 13' ищут (6); ближайший лонг-слот под NEVER SKIP.
-Evidence: https://youtu.be/HHck4vi4Q5I, https://youtu.be/9Nof_7_p5oA
-
-## 20261207-coldwarrant-5 · P3 · long
-**The Mexican Mafia Takedown: 99 Charged in One Operation**
-
-Why: Шорт HHck4vi4Q5I 'Mexican Mafia' — 1 004 просмотра, score 3.21; 'mexican mafia' в поиске (9); evergreen-резерв под правило NEVER SKIP.
-Evidence: https://youtu.be/HHck4vi4Q5I, https://youtu.be/QuNvWZA2hUI
+Why: Запрос «mexican mafia» (9) в поисках аудитории; прежняя идея 99 Charged не вышла, лонги канала не получают показов — перевожу в Short.
+Evidence: https://youtu.be/uSP20LuHyKc
 
 ## What works on this channel now
-- uSP20LuHyKc 'Captured in a Firefight: 4 Soldiers Killed, 8 Detained in Guasave' — 1 319 (4.21), удержание 70%: сцена + числа.
-- 0haqf5JzQ_g 'Cartel Tunnel Under a Store: 1,933 Feet, $45M of Cocaine' — 1 212 (3.87), удержание 73%: предмет + числа.
-- zwxN2mgVvaw '19,000 Lbs of Cocaine in 72 Hours: Coast Guard Cutter Mohawk' — 974 (3.11) за 36 ч и HHck4vi4Q5I '99 Charged in One Operation: Mexican Mafia' — 1 004 (3.21).
+- uSP20LuHyKc «Captured in a Firefight: 4 Soldiers Killed, 8 Detained» — 1 319, score 3.6; 0haqf5JzQ_g «Cartel Tunnel Under a Store: 1,933 Feet, $45M» — 1 212, удержание 73%.
+- zS4RxjLC_zs «El Mayo's Last Flight» — 1 085; cIIxYOuAMrc «Cesar Lopez Larios: Terror Charges» — 926 (2.53).
+- Паттерн: точные числа в заголовке + названное лицо/операция; поиски аудитории «el mayo», «el mencho», «ms 13», «aryan brotherhood».
 
 ## What does not work
-- zIlk-Tkx_5Y (61, 0.19), 9Nof_7_p5oA 'MS-13 Leader Faces Terrorism Charges' (44, 0.14), n0reBziQpbY 'Terror Label' (143, 0.46): громкая тема без числа и сцены не раздаётся.
-- 4haDQ1fYDzQ (0), gXmwOgVb-zI (5): лонги-пересказы дел не получают показов; LV7w0e45VcU (68), VUiWe8OAehQ (85): шорты о мелких изъятиях.
+- 9Nof_7_p5oA «FBI Ten Most Wanted MS-13 Leader» — 112 (0.31), n0reBziQpbY «22 Latin American Groups Terror Label» — 153 (0.42): абстрактные заголовки без числа/имени.
+- Лонги 4haDQ1fYDzQ «Chapo Isidro» (0), UpRrqST2F6E (11): не доходят до зрителей, при каденсе 1 лонг в 2 дня.
 
 ## Fix
-Остановить шорты формата 'X Gets N Years' без сцены (zIlk-Tkx_5Y 61, 9Nof_7_p5oA 44) — вернуть формат 'число + предмет/действие'.
+Остановить лонги без названного лица/числа в заголовке (4haDQ1fYDzQ — 0 просмотров); не отдавать место абстрактным Shorts «Terror Label».
