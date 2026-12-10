@@ -1,4 +1,4 @@
-# Ideas for today — 2026-12-10
+# Ideas for today — 2026-12-11
 
 Written automatically by the analytics dashboard. Verdict: 78 649 просм. и 4 110 подписчиков; шортсы по картельным делам и береговой охране дают 1 000–1 320 просм. (score ~2.8–3.6), а лонги за неделю — 0–9 просм.
 
