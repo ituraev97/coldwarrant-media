@@ -200,3 +200,8 @@
 - Brief (3 longs/day) conflicts with the 12-01 owner rule and the relay weekly cap (3 longs/7 days); no long made. A re-request of the held 041 long (--reuse-video) was blocked by the auto-mode classifier as circumventing the relay's cap rejection: leave it until the cap window frees up and let the owner decide.
 - TTS relay: a done_<RUN>.json of size 0 breaks status/fetch for that RUN (cw042-shorts-r2 and earlier) -> use a fresh RUN id (cw042-shorts-r3 returned in ~20 min). DVIDS clip URLs: get them from api.dvidshub.net/asset?id=video:<id> (cloudfront path contains the internal DOD_ number, not the video id).
 - build_short.py does NOT run sound_design: do `build_short.py K --sound-only`, then sound_design.py (--library tools/cinema/library --ambience amb_* --music music_* --episode ..), then build_short.py K. Needs fonts in ~/.fonts (npm i @fontsource in pipeline changes package.json: git checkout it).
+
+## 2026-12-10 run (Thu 12-10 ET target; UTC 00:36 = Dec 9 ET evening)
+- Brief (3 longs/day) again conflicts with the 12-01 owner rule + relay weekly cap; built 2 Shorts (episodes/043-shorts, same build_short.py). TTS relay took ~17 min for 8+8 lines; a 3-line re-voice (fact-check fixes) took ~17 min more: run the fact-check BEFORE requesting the voice.
+- Fresh DVIDS pool is thin: 990368 (Cutter Active offload) is only a commander interview; 984140 has burned-in captions; 987107 is 9:16 pillarboxed in 16:9 (crop=404:720:438:0 then scale 1080 -> name 987107v). 955951 has weapon POV 26-34 s, fire 42-50 s, rotate-your-phone card 0-3 s.
+- Fact-checker: outlets disagree on Hydra totals (468,000 kg vs 506,000 displayed vs 3M cumulative); use "More than", cite Daily Caller (citing DOJ) for figures.

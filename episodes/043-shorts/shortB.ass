@@ -1,0 +1,74 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Hook,Anton,104,&H00DCE7EC,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,1,0,1,0,6,8,60,60,60,1
+Style: Cap,Anton,88,&H00DCE7EC,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,1,0,1,5,0,5,60,60,0,1
+Style: Brand,Anton,46,&H00DCE7EC,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,1,0,1,0,0,2,60,60,36,1
+Style: CTA,Oswald,54,&H003DA3E8,&H00FFFFFF,&H00000000,&H00000000,1,0,0,0,100,100,4,0,1,3,0,5,60,60,0,1
+Style: Lab,IBM Plex Mono SemiBold,30,&H00F2F2F2,&H00FFFFFF,&H00000000,&H90000000,0,0,0,0,100,100,2,0,3,6,0,8,40,40,1,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 2,0:00:00.00,0:00:42.06,Hook,,0,0,0,,{\fad(120,0)}{\fs92}{\c&H2D21D3&}27,551 LB{\c&HDCE7EC&}\NOF COCAINE · $203.9M\N{\fs42}COAST GUARD CUTTER ACTIVE · SAN DIEGO
+Dialogue: 2,0:00:00.00,0:00:42.06,Brand,,0,0,0,,COLD {\3c&H2D21D3&\bord8}WARRANT
+Dialogue: 1,0:00:00.00,0:00:01.77,Cap,,0,0,0,,{\an5\pos(540,1740)}TWENTY-SEVEN THOUSAND POUNDS
+Dialogue: 1,0:00:01.78,0:00:02.72,Cap,,0,0,0,,{\an5\pos(540,1740)}OF COCAINE. TWO
+Dialogue: 1,0:00:02.73,0:00:03.98,Cap,,0,0,0,,{\an5\pos(540,1740)}HUNDRED FOUR MILLION
+Dialogue: 1,0:00:03.99,0:00:04.49,Cap,,0,0,0,,{\an5\pos(540,1740)}DOLLARS.
+Dialogue: 1,0:00:05.25,0:00:06.27,Cap,,0,0,0,,{\an5\pos(540,1740)}ON DECEMBER FIFTEENTH,
+Dialogue: 1,0:00:06.28,0:00:07.34,Cap,,0,0,0,,{\an5\pos(540,1740)}TWENTY TWENTY-FIVE, THE
+Dialogue: 1,0:00:07.35,0:00:07.85,Cap,,0,0,0,,{\an5\pos(540,1740)}CREW OF THE
+Dialogue: 1,0:00:07.86,0:00:08.69,Cap,,0,0,0,,{\an5\pos(540,1740)}COAST GUARD CUTTER
+Dialogue: 1,0:00:08.70,0:00:09.57,Cap,,0,0,0,,{\an5\pos(540,1740)}ACTIVE OFFLOADED IT
+Dialogue: 1,0:00:09.58,0:00:10.18,Cap,,0,0,0,,{\an5\pos(540,1740)}IN SAN DIEGO.
+Dialogue: 1,0:00:10.87,0:00:11.48,Cap,,0,0,0,,{\an5\pos(540,1740)}THE COAST GUARD
+Dialogue: 1,0:00:11.49,0:00:11.98,Cap,,0,0,0,,{\an5\pos(540,1740)}SAYS IT CAME
+Dialogue: 1,0:00:11.99,0:00:12.98,Cap,,0,0,0,,{\an5\pos(540,1740)}FROM THREE INTERDICTIONS
+Dialogue: 1,0:00:12.99,0:00:13.94,Cap,,0,0,0,,{\an5\pos(540,1740)}IN INTERNATIONAL WATERS
+Dialogue: 1,0:00:13.95,0:00:14.73,Cap,,0,0,0,,{\an5\pos(540,1740)}OFF MEXICO, CENTRAL
+Dialogue: 1,0:00:14.74,0:00:15.44,Cap,,0,0,0,,{\an5\pos(540,1740)}AMERICA AND SOUTH
+Dialogue: 1,0:00:15.45,0:00:15.77,Cap,,0,0,0,,{\an5\pos(540,1740)}AMERICA.
+Dialogue: 1,0:00:16.46,0:00:17.42,Cap,,0,0,0,,{\an5\pos(540,1740)}ACTIVE'S CREW MADE
+Dialogue: 1,0:00:17.43,0:00:18.07,Cap,,0,0,0,,{\an5\pos(540,1740)}TWO OF THEM.
+Dialogue: 1,0:00:18.08,0:00:18.93,Cap,,0,0,0,,{\an5\pos(540,1740)}THE CUTTER MUNRO
+Dialogue: 1,0:00:18.94,0:00:19.75,Cap,,0,0,0,,{\an5\pos(540,1740)}MADE THE THIRD.
+Dialogue: 1,0:00:20.44,0:00:21.24,Cap,,0,0,0,,{\an5\pos(540,1740)}THE RELEASE PUTS
+Dialogue: 1,0:00:21.25,0:00:21.85,Cap,,0,0,0,,{\an5\pos(540,1740)}THE TOTAL AT
+Dialogue: 1,0:00:21.86,0:00:23.22,Cap,,0,0,0,,{\an5\pos(540,1740)}ABOUT TWENTY-SEVEN THOUSAND
+Dialogue: 1,0:00:23.23,0:00:24.34,Cap,,0,0,0,,{\an5\pos(540,1740)}FIVE HUNDRED FIFTY-ONE
+Dialogue: 1,0:00:24.35,0:00:25.20,Cap,,0,0,0,,{\an5\pos(540,1740)}POUNDS, VALUED AT
+Dialogue: 1,0:00:25.21,0:00:26.06,Cap,,0,0,0,,{\an5\pos(540,1740)}TWO HUNDRED THREE
+Dialogue: 1,0:00:26.07,0:00:26.98,Cap,,0,0,0,,{\an5\pos(540,1740)}POINT NINE MILLION
+Dialogue: 1,0:00:26.99,0:00:27.38,Cap,,0,0,0,,{\an5\pos(540,1740)}DOLLARS.
+Dialogue: 1,0:00:28.07,0:00:28.74,Cap,,0,0,0,,{\an5\pos(540,1740)}IT WAS PART
+Dialogue: 1,0:00:28.75,0:00:29.98,Cap,,0,0,0,,{\an5\pos(540,1740)}OF OPERATION PACIFIC
+Dialogue: 1,0:00:29.99,0:00:30.84,Cap,,0,0,0,,{\an5\pos(540,1740)}VIPER, A COAST
+Dialogue: 1,0:00:30.85,0:00:31.95,Cap,,0,0,0,,{\an5\pos(540,1740)}GUARD SURGE EFFORT
+Dialogue: 1,0:00:31.96,0:00:32.38,Cap,,0,0,0,,{\an5\pos(540,1740)}AT SEA.
+Dialogue: 1,0:00:33.07,0:00:34.13,Cap,,0,0,0,,{\an5\pos(540,1740)}REAR ADMIRAL JEFFREY
+Dialogue: 1,0:00:34.14,0:00:34.88,Cap,,0,0,0,,{\an5\pos(540,1740)}NOVAK SAID THE
+Dialogue: 1,0:00:34.89,0:00:35.68,Cap,,0,0,0,,{\an5\pos(540,1740)}COAST GUARD IS,
+Dialogue: 1,0:00:35.69,0:00:36.81,Cap,,0,0,0,,{\an5\pos(540,1740)}QUOTE, ESCALATING THE
+Dialogue: 1,0:00:36.82,0:00:38.41,Cap,,0,0,0,,{\an5\pos(540,1740)}FIGHT AGAINST NARCO-TERRORISM.
+Dialogue: 3,0:00:39.12,0:00:42.06,CTA,,0,0,0,,{\an5\pos(540,1740)\fad(200,0)}FOLLOW FOR THE NEXT CASE FILE
+Dialogue: 4,0:00:00.00,0:00:02.63,Lab,,0,0,0,,{\an9\pos(1040,400)\fs30\bord3\3c&H000000&}FILE FOOTAGE · NOT FROM THIS OFFLOAD
+Dialogue: 4,0:00:02.63,0:00:05.25,Lab,,0,0,0,,{\an9\pos(1040,400)\fs30\bord3\3c&H000000&}FILE FOOTAGE · NOT FROM THIS OFFLOAD
+Dialogue: 4,0:00:05.25,0:00:08.06,Lab,,0,0,0,,{\an9\pos(1040,400)\fs30\bord3\3c&H000000&}FILE FOOTAGE · NOT FROM THIS OFFLOAD
+Dialogue: 4,0:00:08.06,0:00:10.87,Lab,,0,0,0,,{\an9\pos(1040,400)\fs30\bord3\3c&H000000&}FILE FOOTAGE · NOT FROM THIS OFFLOAD
+Dialogue: 4,0:00:10.87,0:00:13.66,Lab,,0,0,0,,{\an9\pos(1040,400)\fs30\bord3\3c&H000000&}FILE FOOTAGE · NOT FROM THIS OFFLOAD
+Dialogue: 4,0:00:13.66,0:00:16.46,Lab,,0,0,0,,{\an9\pos(1040,400)\fs30\bord3\3c&H000000&}FILE FOOTAGE · NOT FROM THIS OFFLOAD
+Dialogue: 4,0:00:16.46,0:00:18.45,Lab,,0,0,0,,{\an9\pos(1040,400)\fs30\bord3\3c&H000000&}FILE FOOTAGE · NOT FROM THIS OFFLOAD
+Dialogue: 4,0:00:18.45,0:00:20.44,Lab,,0,0,0,,{\an9\pos(1040,400)\fs30\bord3\3c&H000000&}FILE FOOTAGE · NOT FROM THIS OFFLOAD
+Dialogue: 4,0:00:20.44,0:00:24.25,Lab,,0,0,0,,{\an9\pos(1040,400)\fs30\bord3\3c&H000000&}FILE FOOTAGE · NOT FROM THIS OFFLOAD
+Dialogue: 4,0:00:24.25,0:00:28.07,Lab,,0,0,0,,{\an9\pos(1040,400)\fs30\bord3\3c&H000000&}FILE FOOTAGE · NOT FROM THIS OFFLOAD
+Dialogue: 4,0:00:28.07,0:00:30.57,Lab,,0,0,0,,{\an9\pos(1040,400)\fs30\bord3\3c&H000000&}FILE FOOTAGE · NOT FROM THIS OFFLOAD
+Dialogue: 4,0:00:30.57,0:00:33.07,Lab,,0,0,0,,{\an9\pos(1040,400)\fs30\bord3\3c&H000000&}FILE FOOTAGE · NOT FROM THIS OFFLOAD
+Dialogue: 4,0:00:33.07,0:00:36.15,Lab,,0,0,0,,{\an9\pos(1040,400)\fs30\bord3\3c&H000000&}FILE FOOTAGE · NOT FROM THIS OFFLOAD
+Dialogue: 4,0:00:36.15,0:00:39.22,Lab,,0,0,0,,{\an9\pos(1040,400)\fs30\bord3\3c&H000000&}FILE FOOTAGE · NOT FROM THIS OFFLOAD
+Dialogue: 4,0:00:39.22,0:00:40.64,Lab,,0,0,0,,{\an9\pos(1040,400)\fs30\bord3\3c&H000000&}FILE FOOTAGE · NOT FROM THIS OFFLOAD
+Dialogue: 4,0:00:40.64,0:00:42.06,Lab,,0,0,0,,{\an9\pos(1040,400)\fs30\bord3\3c&H000000&}FILE FOOTAGE · NOT FROM THIS OFFLOAD

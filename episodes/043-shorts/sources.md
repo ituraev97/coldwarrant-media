@@ -1,0 +1,13 @@
+# 043 Shorts (Thu 2026-12-10 ET) - sources
+Brief asked for 3 longs + 3 Shorts; RUNBOOK 12-01 owner rule (long Mon/Wed/Fri only, 3/week) and the relay weekly cap (4 longs already in 7 days; held 041 long) are newer -> Thursday = Shorts-only, 2 standalone Shorts (A 09:00 ET, B 15:00 ET). No dub (paused).
+
+## Short A - Operation Hydra record precursor seizure (announced Tue Dec 8, 2026; no arrests/charges reported)
+- Daily Caller (Mark Tanos), 2026-12-09: https://dailycaller.com/2026/12/09/trump-admin-doj-record-meth-precursor-seizure-china-mexican-cartels-blanche-mullin/ - >468,000 kg (glacial acetic acid 169,728; N-methylformamide 161,664; tartaric acid 109,072; citric 27,108; sodium borohydride 595); Feb-June 2026; removed by HSI from containers on commercial ships in international waters; origin Qingdao, China; destination Mexican cartels (Sinaloa, CJNG); potential yield nearly 202,000 kg meth, >$500M (per DOJ); prior record Sept 2025 >300,000 kg, new one exceeds by nearly 50%; four warrants, terrorism forfeiture; investigators probing possible narco-terrorism/money laundering; no arrests or charges reported.
+- Daily Signal, 2026-12-08: https://www.dailysignal.com/2026/12/08/trump-administration-record-drug-chemicals-seizure/ - press conference Tuesday in Houston area: Mullin (DHS), Blanche (AG), Pirro (US Attorney DC).
+- Spectrum News, 2026-12-09: https://spectrumlocalnews.com/tx/austin/news/2026/12/09/federal-agencies-announce-large-operation-hydra-drug-cartel-crackdown - Tuesday Dec 8, Pasadena, Texas; warrants executed on the high seas.
+- Not used: "3 million kg / 2.5 billion lethal doses / 47,000 lives" claims (officials' claims, different scope); 500,000 kg meth figure (outlets conflict).
+- Footage ALL FILE FOOTAGE labelled: DVIDS 1024939 (USCG MASFO, Port of Houston, Sept 17 2026), 1021384 (US Army SETAF-AF customs container-inspection training aid, Aug 2026).
+
+## Short B - USCGC Active offload, San Diego, Dec 15, 2025 (evergreen)
+- USCG release, 2025-12-15: https://www.news.uscg.mil/Press-Releases/Article/4360877/us-coast-guard-cutter-active-crew-offloads-203m-in-cocaine-in-san-diego/ - ~27,551 lb, $203.9M, three interdictions (Active two, Munro one) in international waters, Operation Pacific Viper; quote Rear Adm. Jeffrey Novak "escalating the fight against narco-terrorism". DVIDS 990368 (own footage is only a commander interview -> not used on screen).
+- Footage ALL FILE FOOTAGE labelled: DVIDS 955951 (USCG Eastern Pacific, Mar 2025), 1001155 (cutters Tampa/Forward, Eastern Pacific, Mar 2026), 987107 (Southeast District offload, Nov 2025, vertical, cropped). Sheets checked; 955951 ranges avoid people/faces, fire at 42-50 s and weapon POV 26-34 s.
