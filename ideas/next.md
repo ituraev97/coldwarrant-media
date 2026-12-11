@@ -1,45 +1,45 @@
 # Ideas for today — 2026-12-11
 
-Written automatically by the analytics dashboard. Verdict: 78 649 просм. и 4 110 подписчиков; шортсы по картельным делам и береговой охране дают 1 000–1 320 просм. (score ~2.8–3.6), а лонги за неделю — 0–9 просм.
+Written automatically by the analytics dashboard. Verdict: Shorts держат 800–1 200 просм. (score 2.5–3.8: 0haqf5JzQ_g 1 214, zS4RxjLC_zs 1 086), лонги CGT9P5U9KC8 / 4haDQ1fYDzQ — 0 просм. при 4 110 подписчиках.
 
 ## 20261205-coldwarrant-3 · P1 · long
 **MS-13, Explained: What Federal Cases Say About How the Gang Is Run**
 
-Why: Google Trends «MS-13» x6.56 (62.7 vs 9.6), «cartel» x1.72; поисковый запрос «ms 13» в аудитории канала; шорт cIIxYOuAMrc по MS-13 набрал 1 018 просм.
-Evidence: https://youtu.be/cIIxYOuAMrc, https://youtu.be/9Nof_7_p5oA, https://youtu.be/n0reBziQpbY
+Why: Google Trends «MS-13» spike 5.07× (7 дн. vs 3 мес.); наш Short cIIxYOuAMrc про Лопеса Ларьоса — 1 021 просм. (3.16); лонги вне темы не набирают.
+Evidence: https://youtu.be/cIIxYOuAMrc, https://youtu.be/rzYEaA97s8w
 
-## 20261209-coldwarrant-1 · P1 · short
-**Operation Hydra: 3 Million Kilos of Chemicals Headed to Cartel Labs Seized in Houston #shorts**
+## 20261211-coldwarrant-2 · P1 · short
+**Pink Cocaine “Tuci”: What Houston’s DEA Chief Says Is Really in It #shorts**
 
-Why: Новость ≤72 ч: Минюст «U.S. Seizes More than 468,000 Kilograms of Meth Precursor Chemicals...» (30 ч) и NewsNation «3 million kilos of precursor drugs bound for cartels seized» (27 ч); паттерн числа (score ~3).
-Evidence: https://youtu.be/0haqf5JzQ_g, https://youtu.be/uSP20LuHyKc
-
-## 20261209-coldwarrant-2 · P1 · short
-**Two Alleged Cartel Leaders Indicted After an East Tennessee Meth Seizure #shorts**
-
-Why: Новость ≤72 ч: «Two high-ranking cartel members indicted after East TN meth seizure» (WVLT, 45 ч), «Cartel leaders hit with new charges» (WATE, 47 ч).
-Evidence: https://youtu.be/iNqNkZ4MTZ8
-
-## 20261207-coldwarrant-3 · P2 · short
-**Aryan Brotherhood: What Federal Prosecutors Say the Gang Does From Inside Prison #shorts**
-
-Why: Поисковый запрос «aryan brotherhood» — топ в данных аудитории (9 раз) и в списке PROVEN из правил канала.
-Evidence: https://youtu.be/zIlk-Tkx_5Y
+Why: Новость KHOU ≤3 ч: глава DEA Хьюстона предупреждает о «tuci» перед праздниками; свежий DEA-повод.
+Evidence: —
 
 ## 20261210-coldwarrant-5 · P2 · short
 **Costa Rica's Record Cocaine Seizure Off the Pacific Coast: What the U.S. Help Looked Like #shorts**
 
-Why: Новость ≤72 ч: «Costa Rica makes record-breaking drug seizure off the Pacific coast with help from U.S.» (CBS News, 14 ч назад); береговые шорты dx1rXZJGNIM (2.96) и zwxN2mgVvaw (2.8).
+Why: Новость CBS ≤38 ч: рекордное изъятие кокаина у побережья Коста-Рики при поддержке США; наши Coast Guard-Shorts — 1 029–1 083 просм. (zwxN2mgVvaw, dx1rXZJGNIM).
 Evidence: https://youtu.be/dx1rXZJGNIM, https://youtu.be/zwxN2mgVvaw
 
+## 20261209-coldwarrant-2 · P2 · short
+**Two Alleged Cartel Leaders Indicted After an East Tennessee Meth Seizure #shorts**
+
+Why: Новость WATE/WVLT ≤71 ч: двое «high-ranking» картельных фигурантов обвинены после изъятия метамфетамина в Восточном Теннесси; похожий Short iNqNkZ4MTZ8 — 821 просм.
+Evidence: https://youtu.be/iNqNkZ4MTZ8
+
+## 20261207-coldwarrant-3 · P3 · short
+**Aryan Brotherhood: What Federal Prosecutors Say the Gang Does From Inside Prison #shorts**
+
+Why: Аудитория реагирует на «обвинённый + приговор»: Short zIlk-Tkx_5Y про брата Эль Менчо — 478 просм. (1.48).
+Evidence: https://youtu.be/zIlk-Tkx_5Y
+
 ## What works on this channel now
-- Шорты с числом и локацией в первых секундах: uSP20LuHyKc «4 Soldiers Killed, 8 Detained in Guasave» 1 319 просм. (3.6, удержание 69.5%), 0haqf5JzQ_g «Cartel Tunnel Under a Store: 1,933 Feet, $45M» 1 212 (3.31, 73.4%).
-- Береговая охрана: dx1rXZJGNIM «154-Foot Cutter Stops 2 Drug Boats» 1 083 (2.96), zwxN2mgVvaw «19,000 Lbs of Cocaine in 72 Hours» 1 025 (2.8).
-- Известные имена: zS4RxjLC_zs «El Mayo's Last Flight» 1 085 (2.96), cIIxYOuAMrc «Cesar Lopez Larios: Terror Charges» 1 018 (2.78, тема MS-13).
+- 0haqf5JzQ_g «Cartel Tunnel Under a Store: 1,933 Feet, $45M of Cocaine» — 1 214 просм., score 3.76, удержание 73%.
+- zS4RxjLC_zs «El Mayo’s Last Flight: Life in Prison and $15 Billion Forfeited» (1 086, 3.36) и cIIxYOuAMrc «Cesar Lopez Larios: Terror Charges, Then a Plane Home» (1 021, 3.16).
+- Паттерн: одна конкретная цифра/деталь дела + развязка (приговор, возврат) в заголовке, 28–36 с.
 
 ## What does not work
-- Лонги даже про известных фигурантов: hQ_Q4VKbZmU «El Mayo Zambada» 4 просм., H8GFD4J9yzA «Caro Quintero» 2, 4haDQ1fYDzQ «Chapo Isidro» 0, CGT9P5U9KC8 «Shrimp Boy» 0, gXmwOgVb-zI «El Chapo's Sons» 9 (рекорд недели).
-- Шорты про политику и мелкие дела: n0reBziQpbY «22 Latin American Groups Terror Label» 153 просм. (0.42), 9Nof_7_p5oA 115 (0.31), 2_KyonrYGDU 44 (за 6 ч).
+- Лонги: CGT9P5U9KC8 (0), 4haDQ1fYDzQ «Chapo Isidro» (0), испанский BVLpOi9lg6U (1) — 7-языковые копии отдельными загрузками разбавляют медиану лонгов (5.5).
+- Слабые Shorts: UpRrqST2F6E (11), AbKp6P3QoV0 (53), dXwDzceiJLY Operation Hydra (92) — общий хук без «сюжета».
 
 ## Fix
-Лонги: заменить заголовки «событие + число» на «имя + интрига» и делать лишь 3 в неделю; на остальные дни — шорты по шаблону с числом.
+Убрать с основного канала испанские викторины (psb74513Epk, 2KxjfdGiTiw) и дубли лонгов на других языках (BVLpOi9lg6U); держать только English true-crime.

@@ -278,18 +278,18 @@ approved BEFORE the script is recorded, and the video is built to deliver exactl
 
 ## PROVEN THIS MONTH — long videos of small channels that won in this niche (auto, YouTube API)
 views | minutes | channel (subs, channel age) | title | id
-- 1,065,535 | 67 min | DramaShine AI (23,000 subs, 6 mo) | One Night With a Mafia Boss Turned Me Into His Wife—He's My Bestie's Dad! | XL0d9SmAA1M
-- 830,549 | 12 min | Level Hidupmu (1,520 subs, 3 mo) | POV: Kamu Terjebak Lowongan Kerja Kartel CJNG #kartelnarkoba #edukasi | SNPZVqK_m0I
-- 793,553 | 30 min | MUVAN (4,340 subs, 2 mo) | Almanya'nın Konuştuğu Belgesel: Daltonlar Avrupa'yı Nasıl Ele Geçirdi? | oVu45nDmMQ4
-- 744,840 | 13 min | Titanes de  Ingenieria (2,600 subs, 2 mo) | La Cárcel de la que Nadie Escapa: Así Vive El Chapo 23 Horas al Día | iUvZsiseF2s
-- 687,371 | 16 min | The Marrow (31,500 subs, 5 mo) | Bukele's Invasion of Haiti Has Nothing to Do With Gangs | HLtuOOUuqSg
-- 624,859 | 10 min | California Reports (13,900 subs, 6 mo) | California's Secret $45M Cartel Tunnel INDICTED As FBI Charges Engineer With TERRORISM Charge | GkrN5v0cJ5g
-- 577,515 | 66 min | Crónicas del Chapo (7,520 subs, 16 mo) | Cayó el CAPO que DESAFIÓ al CHAPO: ¿QUIÉN se QUEDA con SINALOA? | Documental | xC1fSvu__rU
-- 563,022 | 23 min | 16BarsDeep (35,300 subs, 11 mo) | The Game Had Dr. Dre, 50 Cent and Millions. How Did It End Like This? | 9SBYjmwS-50
-- 512,452 | 57 min | La Huella (88,800 subs, 18 mo) | Cártel de Sinaloa: El Imperio del Narco por Dentro | Documental HD | TDo3GkCG-S0
-- 501,685 | 10 min | California Reports (13,900 subs, 6 mo) | California's Largest Mexican Mafia Raid Turns DEADLY As FBI Agents Are FIRED ON In San Diego | Q3QC6fY_xZQ
-- 401,266 | 14 min | Thiên Lý thiên (1,790 subs, 3 mo) | The Beautiful Heiress's Fishing Trip Turns into a Nightmare – A Gang of Thugs Appears | lpl3zVYmvac
-- 366,260 | 28 min | Mr K (4,430 subs, 2 mo) | What Mafia Bosses Did on the Last Day of Their Lives | pn1pRJgVZiw
-- 1,293,098 | 38 min | Mafia Secrets (13,100 subs, 120 mo) | The Real Reason the Mafia Never Controlled Chinatown — It Wasn’t the Triads | QKEuGsAUnVM
-- 1,290,536 | 118 min | rakontur (33,600 subs, 56 mo) | Cocaine Cowboys (2026) | FULL MOVIE | eH38LwwvvEY
-- 1,145,285 | 21 min | Adam Wienckowski (3,760 subs, 42 mo) | How a College Football Star Became FBI’s Most Wanted | Y36C82dkvKs
+- 1,079,128 | 67 min | DramaShine AI (23,300 subs, 6 mo) | One Night With a Mafia Boss Turned Me Into His Wife—He's My Bestie's Dad! | XL0d9SmAA1M
+- 840,035 | 12 min | Level Hidupmu (1,540 subs, 3 mo) | POV: Kamu Terjebak Lowongan Kerja Kartel CJNG #kartelnarkoba #edukasi | SNPZVqK_m0I
+- 751,987 | 13 min | Titanes de  Ingenieria (2,600 subs, 2 mo) | La Cárcel de la que Nadie Escapa: Así Vive El Chapo 23 Horas al Día | iUvZsiseF2s
+- 692,571 | 16 min | The Marrow (31,800 subs, 5 mo) | Bukele's Invasion of Haiti Has Nothing to Do With Gangs | HLtuOOUuqSg
+- 625,133 | 10 min | California Reports (14,000 subs, 6 mo) | California's Secret $45M Cartel Tunnel INDICTED As FBI Charges Engineer With TERRORISM Charge | GkrN5v0cJ5g
+- 581,991 | 23 min | 16BarsDeep (35,800 subs, 11 mo) | The Game Had Dr. Dre, 50 Cent and Millions. How Did It End Like This? | 9SBYjmwS-50
+- 579,058 | 66 min | Crónicas del Chapo (7,520 subs, 16 mo) | Cayó el CAPO que DESAFIÓ al CHAPO: ¿QUIÉN se QUEDA con SINALOA? | Documental | xC1fSvu__rU
+- 523,286 | 57 min | La Huella (88,900 subs, 18 mo) | Cártel de Sinaloa: El Imperio del Narco por Dentro | Documental HD | TDo3GkCG-S0
+- 501,906 | 10 min | California Reports (14,000 subs, 6 mo) | California's Largest Mexican Mafia Raid Turns DEADLY As FBI Agents Are FIRED ON In San Diego | Q3QC6fY_xZQ
+- 445,899 | 14 min | Thiên Lý thiên (1,830 subs, 3 mo) | The Beautiful Heiress's Fishing Trip Turns into a Nightmare – A Gang of Thugs Appears | lpl3zVYmvac
+- 366,681 | 28 min | Mr K (4,440 subs, 2 mo) | What Mafia Bosses Did on the Last Day of Their Lives | pn1pRJgVZiw
+- 349,020 | 53 min | Apellidos Malditos  (30,500 subs, 15 mo) | Así VIVE DON NETO, el Último FUNDADOR del CÁRTEL de GUADALAJARA: LIBRE Tras 40 AÑOS y en CAPTURA | pkbxTMXkLfo
+- 332,658 | 27 min | AU Crimes (5,190 subs, 2 mo) | These Australian Bikies Thought That They Were Going to Survive Their First Month Incarcerated | onJdC6XbMzw
+- 1,323,878 | 38 min | Mafia Secrets (13,300 subs, 120 mo) | The Real Reason the Mafia Never Controlled Chinatown — It Wasn’t the Triads | QKEuGsAUnVM
+- 1,315,183 | 118 min | rakontur (33,700 subs, 56 mo) | Cocaine Cowboys (2026) | FULL MOVIE | eH38LwwvvEY
