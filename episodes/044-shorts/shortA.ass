@@ -1,0 +1,71 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Hook,Anton,104,&H00DCE7EC,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,1,0,1,0,6,8,60,60,60,1
+Style: Cap,Anton,88,&H00DCE7EC,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,1,0,1,5,0,5,60,60,0,1
+Style: Brand,Anton,46,&H00DCE7EC,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,1,0,1,0,0,2,60,60,36,1
+Style: CTA,Oswald,54,&H003DA3E8,&H00FFFFFF,&H00000000,&H00000000,1,0,0,0,100,100,4,0,1,3,0,5,60,60,0,1
+Style: Lab,IBM Plex Mono SemiBold,30,&H00F2F2F2,&H00FFFFFF,&H00000000,&H90000000,0,0,0,0,100,100,2,0,3,6,0,8,40,40,1,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 2,0:00:00.00,0:00:41.31,Hook,,0,0,0,,{\fad(120,0)}{\fs92}{\c&H2D21D3&}ARMED DRONES{\c&HDCE7EC&}\NPROSECUTORS SAY GUARDED\NCARTEL TURF\N{\fs42}ALLEGED · UNITED CARTELS LEADERS INDICTED
+Dialogue: 2,0:00:00.00,0:00:41.31,Brand,,0,0,0,,COLD {\3c&H2D21D3&\bord8}WARRANT
+Dialogue: 1,0:00:00.00,0:00:01.05,Cap,,0,0,0,,{\an5\pos(540,1740)}ARMED DRONES, BOMBS
+Dialogue: 1,0:00:01.06,0:00:02.16,Cap,,0,0,0,,{\an5\pos(540,1740)}AND ASSAULT WEAPONS.
+Dialogue: 1,0:00:02.17,0:00:03.27,Cap,,0,0,0,,{\an5\pos(540,1740)}PROSECUTORS SAY THAT
+Dialogue: 1,0:00:03.28,0:00:03.82,Cap,,0,0,0,,{\an5\pos(540,1740)}IS HOW TWO
+Dialogue: 1,0:00:03.83,0:00:05.04,Cap,,0,0,0,,{\an5\pos(540,1740)}ALLEGED CARTEL LEADERS
+Dialogue: 1,0:00:05.05,0:00:06.38,Cap,,0,0,0,,{\an5\pos(540,1740)}GUARDED THEIR TERRITORY.
+Dialogue: 1,0:00:07.14,0:00:08.32,Cap,,0,0,0,,{\an5\pos(540,1740)}THE JUSTICE DEPARTMENT
+Dialogue: 1,0:00:08.33,0:00:09.46,Cap,,0,0,0,,{\an5\pos(540,1740)}ANNOUNCED THE CHARGES
+Dialogue: 1,0:00:09.47,0:00:10.44,Cap,,0,0,0,,{\an5\pos(540,1740)}ON MONDAY, AGAINST
+Dialogue: 1,0:00:10.45,0:00:11.47,Cap,,0,0,0,,{\an5\pos(540,1740)}TWO ALLEGED LEADERS
+Dialogue: 1,0:00:11.48,0:00:12.17,Cap,,0,0,0,,{\an5\pos(540,1740)}OF THE UNITED
+Dialogue: 1,0:00:12.18,0:00:13.58,Cap,,0,0,0,,{\an5\pos(540,1740)}CARTELS, ALFONSO FERNANDEZ
+Dialogue: 1,0:00:13.59,0:00:14.78,Cap,,0,0,0,,{\an5\pos(540,1740)}MAGALLON AND ALEJANDRO
+Dialogue: 1,0:00:14.79,0:00:15.59,Cap,,0,0,0,,{\an5\pos(540,1740)}VALENCIA OCHOA.
+Dialogue: 1,0:00:16.28,0:00:17.31,Cap,,0,0,0,,{\an5\pos(540,1740)}PROSECUTORS SAY THEY
+Dialogue: 1,0:00:17.32,0:00:17.83,Cap,,0,0,0,,{\an5\pos(540,1740)}RAN A DRUG
+Dialogue: 1,0:00:17.84,0:00:18.81,Cap,,0,0,0,,{\an5\pos(540,1740)}CONSPIRACY FOR MORE
+Dialogue: 1,0:00:18.82,0:00:19.59,Cap,,0,0,0,,{\an5\pos(540,1740)}THAN TEN YEARS,
+Dialogue: 1,0:00:19.60,0:00:20.57,Cap,,0,0,0,,{\an5\pos(540,1740)}SENDING COCAINE AND
+Dialogue: 1,0:00:20.58,0:00:21.81,Cap,,0,0,0,,{\an5\pos(540,1740)}METHAMPHETAMINE INTO THE
+Dialogue: 1,0:00:21.82,0:00:22.54,Cap,,0,0,0,,{\an5\pos(540,1740)}UNITED STATES.
+Dialogue: 1,0:00:23.23,0:00:23.77,Cap,,0,0,0,,{\an5\pos(540,1740)}IT BEGAN WITH
+Dialogue: 1,0:00:23.78,0:00:24.36,Cap,,0,0,0,,{\an5\pos(540,1740)}A METH SEIZURE
+Dialogue: 1,0:00:24.37,0:00:24.78,Cap,,0,0,0,,{\an5\pos(540,1740)}IN A SMALL
+Dialogue: 1,0:00:24.79,0:00:25.75,Cap,,0,0,0,,{\an5\pos(540,1740)}TOWN OUTSIDE KNOXVILLE,
+Dialogue: 1,0:00:25.76,0:00:26.17,Cap,,0,0,0,,{\an5\pos(540,1740)}TENNESSEE.
+Dialogue: 1,0:00:26.86,0:00:27.90,Cap,,0,0,0,,{\an5\pos(540,1740)}LATER, AGENTS STOPPED
+Dialogue: 1,0:00:27.91,0:00:28.60,Cap,,0,0,0,,{\an5\pos(540,1740)}MORE THAN NINE
+Dialogue: 1,0:00:28.61,0:00:29.75,Cap,,0,0,0,,{\an5\pos(540,1740)}HUNDRED FIFTY KILOGRAMS
+Dialogue: 1,0:00:29.76,0:00:30.31,Cap,,0,0,0,,{\an5\pos(540,1740)}OF METH AND
+Dialogue: 1,0:00:30.32,0:00:31.56,Cap,,0,0,0,,{\an5\pos(540,1740)}FENTANYL OUTSIDE ATLANTA.
+Dialogue: 1,0:00:32.25,0:00:32.96,Cap,,0,0,0,,{\an5\pos(540,1740)}EACH MAN FACES
+Dialogue: 1,0:00:32.97,0:00:33.47,Cap,,0,0,0,,{\an5\pos(540,1740)}UP TO LIFE
+Dialogue: 1,0:00:33.48,0:00:34.09,Cap,,0,0,0,,{\an5\pos(540,1740)}IN PRISON IF
+Dialogue: 1,0:00:34.10,0:00:35.22,Cap,,0,0,0,,{\an5\pos(540,1740)}CONVICTED. THE CHARGES
+Dialogue: 1,0:00:35.23,0:00:36.25,Cap,,0,0,0,,{\an5\pos(540,1740)}ARE ALLEGATIONS, AND
+Dialogue: 1,0:00:36.26,0:00:37.12,Cap,,0,0,0,,{\an5\pos(540,1740)}BOTH ARE PRESUMED
+Dialogue: 1,0:00:37.13,0:00:37.58,Cap,,0,0,0,,{\an5\pos(540,1740)}INNOCENT.
+Dialogue: 3,0:00:38.17,0:00:41.31,CTA,,0,0,0,,{\an5\pos(540,1740)\fad(200,0)}FOLLOW FOR THE NEXT CASE FILE
+Dialogue: 4,0:00:00.00,0:00:03.57,Lab,,0,0,0,,{\an9\pos(1040,400)\fs30\bord3\3c&H000000&}FILE FOOTAGE · NOT FROM THIS CASE
+Dialogue: 4,0:00:03.57,0:00:07.14,Lab,,0,0,0,,{\an9\pos(1040,400)\fs30\bord3\3c&H000000&}FILE FOOTAGE · NOT FROM THIS CASE
+Dialogue: 4,0:00:07.14,0:00:11.71,Lab,,0,0,0,,{\an9\pos(1040,400)\fs30\bord3\3c&H000000&}FILE FOOTAGE · NOT FROM THIS CASE
+Dialogue: 4,0:00:11.71,0:00:16.28,Lab,,0,0,0,,{\an9\pos(1040,400)\fs30\bord3\3c&H000000&}FILE FOOTAGE · NOT FROM THIS CASE
+Dialogue: 4,0:00:16.28,0:00:19.76,Lab,,0,0,0,,{\an9\pos(1040,400)\fs30\bord3\3c&H000000&}FILE FOOTAGE · NOT FROM THIS CASE
+Dialogue: 4,0:00:19.76,0:00:23.23,Lab,,0,0,0,,{\an9\pos(1040,400)\fs30\bord3\3c&H000000&}FILE FOOTAGE · NOT FROM THIS CASE
+Dialogue: 4,0:00:23.23,0:00:25.04,Lab,,0,0,0,,{\an9\pos(1040,400)\fs30\bord3\3c&H000000&}FILE FOOTAGE · NOT FROM THIS CASE
+Dialogue: 4,0:00:25.04,0:00:26.86,Lab,,0,0,0,,{\an9\pos(1040,400)\fs30\bord3\3c&H000000&}FILE FOOTAGE · NOT FROM THIS CASE
+Dialogue: 4,0:00:26.86,0:00:29.55,Lab,,0,0,0,,{\an9\pos(1040,400)\fs30\bord3\3c&H000000&}FILE FOOTAGE · NOT FROM THIS CASE
+Dialogue: 4,0:00:29.55,0:00:32.25,Lab,,0,0,0,,{\an9\pos(1040,400)\fs30\bord3\3c&H000000&}FILE FOOTAGE · NOT FROM THIS CASE
+Dialogue: 4,0:00:32.25,0:00:35.26,Lab,,0,0,0,,{\an9\pos(1040,400)\fs30\bord3\3c&H000000&}FILE FOOTAGE · NOT FROM THIS CASE
+Dialogue: 4,0:00:35.26,0:00:38.27,Lab,,0,0,0,,{\an9\pos(1040,400)\fs30\bord3\3c&H000000&}FILE FOOTAGE · NOT FROM THIS CASE
+Dialogue: 4,0:00:38.27,0:00:39.79,Lab,,0,0,0,,{\an9\pos(1040,400)\fs30\bord3\3c&H000000&}FILE FOOTAGE · NOT FROM THIS CASE
+Dialogue: 4,0:00:39.79,0:00:41.31,Lab,,0,0,0,,{\an9\pos(1040,400)\fs30\bord3\3c&H000000&}FILE FOOTAGE · NOT FROM THIS CASE

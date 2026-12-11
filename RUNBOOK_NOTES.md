@@ -205,3 +205,10 @@
 - Brief (3 longs/day) again conflicts with the 12-01 owner rule + relay weekly cap; built 2 Shorts (episodes/043-shorts, same build_short.py). TTS relay took ~17 min for 8+8 lines; a 3-line re-voice (fact-check fixes) took ~17 min more: run the fact-check BEFORE requesting the voice.
 - Fresh DVIDS pool is thin: 990368 (Cutter Active offload) is only a commander interview; 984140 has burned-in captions; 987107 is 9:16 pillarboxed in 16:9 (crop=404:720:438:0 then scale 1080 -> name 987107v). 955951 has weapon POV 26-34 s, fire 42-50 s, rotate-your-phone card 0-3 s.
 - Fact-checker: outlets disagree on Hydra totals (468,000 kg vs 506,000 displayed vs 3M cumulative); use "More than", cite Daily Caller (citing DOJ) for figures.
+
+## 2026-12-11 run (Fri 12-11 ET target; UTC 00:36 = Dec 10 ET evening)
+- Brief (3 longs/day) again conflicts with the 12-01 owner rule + the relay weekly cap (message of 12-08: "do not re-request this week"); Friday is a long day but the held 041 long was NOT re-requested (earlier classifier block + relay message) — the owner decides. Built 2 Shorts (episodes/044-shorts, build_short.py copied from 043 with s44 paths).
+- sound_design.py --out is a DIRECTORY (writes <out>/mix.wav); passing sdA/mix.wav makes build_short fail with "Is a directory". Use --out sdA.
+- `tts_client.py wait` dies if the shell tool call is killed (2-min cap): launch with setsid nohup and poll the log; if the log stalls check `status` and run `fetch`.
+- Fact-check agent caught: machine guns tied to "guarding territory" (sources: assault weapons, IEDs, armed drones only), missing "alleged" in narration/hook, overstated custody in the pinned comment -> re-voiced just those 2 lines in a small second request (cw044-shorts-fix, ~8 min).
+- DVIDS: 959889 (San Diego offload), 996271 (Seneca offload), 1008573 (cocaine bricks), 987085 (night boat; fire from ~12 s — avoid) were unused file footage; most cartel/CBP b-roll is exhausted in used_clips.json.

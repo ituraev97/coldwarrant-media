@@ -1,0 +1,64 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Hook,Anton,104,&H00DCE7EC,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,1,0,1,0,6,8,60,60,60,1
+Style: Cap,Anton,88,&H00DCE7EC,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,1,0,1,5,0,5,60,60,0,1
+Style: Brand,Anton,46,&H00DCE7EC,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,1,0,1,0,0,2,60,60,36,1
+Style: CTA,Oswald,54,&H003DA3E8,&H00FFFFFF,&H00000000,&H00000000,1,0,0,0,100,100,4,0,1,3,0,5,60,60,0,1
+Style: Lab,IBM Plex Mono SemiBold,30,&H00F2F2F2,&H00FFFFFF,&H00000000,&H90000000,0,0,0,0,100,100,2,0,3,6,0,8,40,40,1,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 2,0:00:00.00,0:00:35.72,Hook,,0,0,0,,{\fad(120,0)}{\fs92}{\c&H2D21D3&}14.5 TONS{\c&HDCE7EC&}\NOF DRUGS IN ONE DAY\N{\fs42}COSTA RICA · PACIFIC COAST · 11 ARRESTED
+Dialogue: 2,0:00:00.00,0:00:35.72,Brand,,0,0,0,,COLD {\3c&H2D21D3&\bord8}WARRANT
+Dialogue: 1,0:00:00.00,0:00:00.76,Cap,,0,0,0,,{\an5\pos(540,1740)}FOURTEEN AND A
+Dialogue: 1,0:00:00.77,0:00:01.43,Cap,,0,0,0,,{\an5\pos(540,1740)}HALF TONS OF
+Dialogue: 1,0:00:01.44,0:00:02.15,Cap,,0,0,0,,{\an5\pos(540,1740)}DRUGS, IN ONE
+Dialogue: 1,0:00:02.16,0:00:02.81,Cap,,0,0,0,,{\an5\pos(540,1740)}DAY, OFF ONE
+Dialogue: 1,0:00:02.82,0:00:03.14,Cap,,0,0,0,,{\an5\pos(540,1740)}COAST.
+Dialogue: 1,0:00:03.90,0:00:04.78,Cap,,0,0,0,,{\an5\pos(540,1740)}COSTA RICA SAYS
+Dialogue: 1,0:00:04.79,0:00:05.31,Cap,,0,0,0,,{\an5\pos(540,1740)}IT IS THE
+Dialogue: 1,0:00:05.32,0:00:07.43,Cap,,0,0,0,,{\an5\pos(540,1740)}BIGGEST SINGLE-DAY, SINGLE-OPERATION
+Dialogue: 1,0:00:07.44,0:00:08.25,Cap,,0,0,0,,{\an5\pos(540,1740)}SEIZURE IN THE
+Dialogue: 1,0:00:08.26,0:00:09.32,Cap,,0,0,0,,{\an5\pos(540,1740)}COUNTRY'S HISTORY.
+Dialogue: 1,0:00:10.01,0:00:10.80,Cap,,0,0,0,,{\an5\pos(540,1740)}ITS COAST GUARD
+Dialogue: 1,0:00:10.81,0:00:12.09,Cap,,0,0,0,,{\an5\pos(540,1740)}STOPPED THREE SPEEDBOATS
+Dialogue: 1,0:00:12.10,0:00:12.85,Cap,,0,0,0,,{\an5\pos(540,1740)}IN THE PACIFIC
+Dialogue: 1,0:00:12.86,0:00:13.65,Cap,,0,0,0,,{\an5\pos(540,1740)}ON SUNDAY, WITH
+Dialogue: 1,0:00:13.66,0:00:14.35,Cap,,0,0,0,,{\an5\pos(540,1740)}HELP FROM THE
+Dialogue: 1,0:00:14.36,0:00:15.32,Cap,,0,0,0,,{\an5\pos(540,1740)}COLOMBIAN NAVY AND
+Dialogue: 1,0:00:15.33,0:00:16.02,Cap,,0,0,0,,{\an5\pos(540,1740)}THE U.S. DRUG
+Dialogue: 1,0:00:16.03,0:00:17.47,Cap,,0,0,0,,{\an5\pos(540,1740)}ENFORCEMENT ADMINISTRATION.
+Dialogue: 1,0:00:18.16,0:00:18.71,Cap,,0,0,0,,{\an5\pos(540,1740)}MOST OF IT
+Dialogue: 1,0:00:18.72,0:00:19.82,Cap,,0,0,0,,{\an5\pos(540,1740)}WAS MARIJUANA. ABOUT
+Dialogue: 1,0:00:19.83,0:00:21.05,Cap,,0,0,0,,{\an5\pos(540,1740)}FIVE HUNDRED KILOGRAMS
+Dialogue: 1,0:00:21.06,0:00:21.72,Cap,,0,0,0,,{\an5\pos(540,1740)}WAS COCAINE.
+Dialogue: 1,0:00:22.41,0:00:23.39,Cap,,0,0,0,,{\an5\pos(540,1740)}ELEVEN PEOPLE WERE
+Dialogue: 1,0:00:23.40,0:00:24.76,Cap,,0,0,0,,{\an5\pos(540,1740)}ARRESTED: SIX COLOMBIANS,
+Dialogue: 1,0:00:24.77,0:00:25.91,Cap,,0,0,0,,{\an5\pos(540,1740)}THREE NICARAGUANS AND
+Dialogue: 1,0:00:25.92,0:00:26.84,Cap,,0,0,0,,{\an5\pos(540,1740)}TWO COSTA RICANS.
+Dialogue: 1,0:00:27.53,0:00:28.25,Cap,,0,0,0,,{\an5\pos(540,1740)}COSTA RICA HAS
+Dialogue: 1,0:00:28.26,0:00:29.50,Cap,,0,0,0,,{\an5\pos(540,1740)}NOW SEIZED SEVENTY-EIGHT
+Dialogue: 1,0:00:29.51,0:00:30.34,Cap,,0,0,0,,{\an5\pos(540,1740)}POINT EIGHT TONS
+Dialogue: 1,0:00:30.35,0:00:31.01,Cap,,0,0,0,,{\an5\pos(540,1740)}OF DRUGS THIS
+Dialogue: 1,0:00:31.02,0:00:32.16,Cap,,0,0,0,,{\an5\pos(540,1740)}YEAR, AUTHORITIES SAY.
+Dialogue: 3,0:00:32.75,0:00:35.72,CTA,,0,0,0,,{\an5\pos(540,1740)\fad(200,0)}FOLLOW FOR THE NEXT CASE FILE
+Dialogue: 4,0:00:00.00,0:00:01.95,Lab,,0,0,0,,{\an9\pos(1040,400)\fs30\bord3\3c&H000000&}FILE FOOTAGE · NOT FROM THIS OPERATION
+Dialogue: 4,0:00:01.95,0:00:03.90,Lab,,0,0,0,,{\an9\pos(1040,400)\fs30\bord3\3c&H000000&}FILE FOOTAGE · NOT FROM THIS OPERATION
+Dialogue: 4,0:00:03.90,0:00:06.95,Lab,,0,0,0,,{\an9\pos(1040,400)\fs30\bord3\3c&H000000&}FILE FOOTAGE · NOT FROM THIS OPERATION
+Dialogue: 4,0:00:06.95,0:00:10.01,Lab,,0,0,0,,{\an9\pos(1040,400)\fs30\bord3\3c&H000000&}FILE FOOTAGE · NOT FROM THIS OPERATION
+Dialogue: 4,0:00:10.01,0:00:14.08,Lab,,0,0,0,,{\an9\pos(1040,400)\fs30\bord3\3c&H000000&}FILE FOOTAGE · NOT FROM THIS OPERATION
+Dialogue: 4,0:00:14.08,0:00:18.16,Lab,,0,0,0,,{\an9\pos(1040,400)\fs30\bord3\3c&H000000&}FILE FOOTAGE · NOT FROM THIS OPERATION
+Dialogue: 4,0:00:18.16,0:00:20.29,Lab,,0,0,0,,{\an9\pos(1040,400)\fs30\bord3\3c&H000000&}FILE FOOTAGE · NOT FROM THIS OPERATION
+Dialogue: 4,0:00:20.29,0:00:22.41,Lab,,0,0,0,,{\an9\pos(1040,400)\fs30\bord3\3c&H000000&}FILE FOOTAGE · NOT FROM THIS OPERATION
+Dialogue: 4,0:00:22.41,0:00:24.97,Lab,,0,0,0,,{\an9\pos(1040,400)\fs30\bord3\3c&H000000&}FILE FOOTAGE · NOT FROM THIS OPERATION
+Dialogue: 4,0:00:24.97,0:00:27.53,Lab,,0,0,0,,{\an9\pos(1040,400)\fs30\bord3\3c&H000000&}FILE FOOTAGE · NOT FROM THIS OPERATION
+Dialogue: 4,0:00:27.53,0:00:30.19,Lab,,0,0,0,,{\an9\pos(1040,400)\fs30\bord3\3c&H000000&}FILE FOOTAGE · NOT FROM THIS OPERATION
+Dialogue: 4,0:00:30.19,0:00:32.85,Lab,,0,0,0,,{\an9\pos(1040,400)\fs30\bord3\3c&H000000&}FILE FOOTAGE · NOT FROM THIS OPERATION
+Dialogue: 4,0:00:32.85,0:00:34.29,Lab,,0,0,0,,{\an9\pos(1040,400)\fs30\bord3\3c&H000000&}FILE FOOTAGE · NOT FROM THIS OPERATION
+Dialogue: 4,0:00:34.29,0:00:35.72,Lab,,0,0,0,,{\an9\pos(1040,400)\fs30\bord3\3c&H000000&}FILE FOOTAGE · NOT FROM THIS OPERATION
