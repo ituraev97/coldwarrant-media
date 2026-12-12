@@ -212,3 +212,11 @@
 - `tts_client.py wait` dies if the shell tool call is killed (2-min cap): launch with setsid nohup and poll the log; if the log stalls check `status` and run `fetch`.
 - Fact-check agent caught: machine guns tied to "guarding territory" (sources: assault weapons, IEDs, armed drones only), missing "alleged" in narration/hook, overstated custody in the pinned comment -> re-voiced just those 2 lines in a small second request (cw044-shorts-fix, ~8 min).
 - DVIDS: 959889 (San Diego offload), 996271 (Seneca offload), 1008573 (cocaine bricks), 987085 (night boat; fire from ~12 s — avoid) were unused file footage; most cartel/CBP b-roll is exhausted in used_clips.json.
+
+## 2026-12-12 run (Sat 12-12 ET target; UTC 00:36 = Dec 11 ET evening)
+- Brief (3 longs/day) again conflicts with the 12-01 owner rule (Saturday = Shorts-only); built 2 Shorts (episodes/045-shorts). Voice relay ~13 min for 7+7 lines.
+- NEVER run two build_short.py in parallel: both write /tmp/_w.wav (atempo temp) and corrupt each other's voice.wav/events.json (mix then differs from voice). Run A then B sequentially; if you did, rerun --sound-only + sound_design + build.
+- build_short.py needs VO=<dir with l_NN.wav> (tts_client fetch puts them in <workdir>/A, /B). Shot validation: get scene cuts with ffmpeg select gt(scene,0.3) (run detached, ~1 min/clip) and keep ss+d+0.1 < next cut.
+- Contact-sheet drawtext with fps=1/8 shows t*8 if you use t*8: use plain %{pts} — labels were 8x too big this run (real sec = label/8).
+- DOJ release text for a fresh sentencing can be read via forth.news DOJ feed (WebFetch https://www.forth.news/lists/doj/...) when justice.gov is blocked; local news aggregators mixed up who drove which car — always prefer the DOJ text.
+- Avoid ICE b-roll tattoo close-ups (847039 ~160 s) under gang lines.
