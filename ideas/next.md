@@ -1,45 +1,46 @@
-# Ideas for today — 2026-12-12
+# Ideas for today — 2026-12-13
 
-Written automatically by the analytics dashboard. Verdict: Английские Shorts держатся на 1 000–1 090 просм. (score 3,2–3,4) на историях «персона/цифра», но три последних новостных Shorts (qRK-FWUqYic 151, oectYNC2tLY 108, dXwDzceiJLY 214) ниже медианы 323; лонги — 0–10 просм.
+Written automatically by the analytics dashboard. Verdict: Shorts держатся (медиана 435, лучшие El Mayo 1 087 / 2,5 и Coast Guard 1 041 / 2,39), лонги мертвы: 2 / 0 / 0 просмотров при медиане 5; в выдаче внезапно испанские квиз-Shorts (6 605 просмотров) — не наша ниша.
 
-## 20261212-coldwarrant-1 · P1 · short
-**Cartel Ties, Four Life Sentences: How One Man Got There #shorts**
+## 20261213-coldwarrant-1 · P1 · short
+**$4.2 Million in Stolen Goods: What Investigators Say Links SoCal Train Thefts to the Sinaloa Cartel #shorts**
 
-Why: Новость 8 ч (Express-News: человек со связями с картелем получил четыре пожизненных); формат «личность + число» (zS4RxjLC_zs 1 087).
+Why: Новость 2,1 ч (KTLA): $4,2 млн украденных товаров вернули по делу о кражах с поездов, связанных с Sinaloa; gtrends cartel 1,58.
+Evidence: https://youtu.be/zwxN2mgVvaw, https://youtu.be/zS4RxjLC_zs
+
+## 20261213-coldwarrant-2 · P1 · short
+**1,000+ Fentanyl Packages in the Mail: What a Bellevue Man Got Sentenced To #shorts**
+
+Why: Новость 6,5 ч (KIRO 7): приговор — 7 лет за отправку более 1 000 пакетов; формат «число + приговор» = El Mayo 1 087 (2,5).
 Evidence: https://youtu.be/zS4RxjLC_zs, https://youtu.be/cIIxYOuAMrc
 
-## 20261211-coldwarrant-2 · P1 · short
-**Pink Cocaine “Tuci”: What Houston’s DEA Chief Says Is Really in It #shorts**
+## 20261213-coldwarrant-3 · P2 · short
+**El Mayo Zambada's $15 Billion Forfeiture: What the Plea Documents Say It Covers #shorts**
 
-Why: Новость 26,9 ч (KHOU: розовый кокаин изъят в Хьюстоне, DEA); идея с прошлого прогона, ещё не снята.
-Evidence: https://youtu.be/zwxN2mgVvaw
+Why: Топ-видео канала zS4RxjLC_zs (1 087, 2,5); поиск «el mayo» 9 запросов.
+Evidence: https://youtu.be/zS4RxjLC_zs, https://youtu.be/lx38Q70IO4Y
 
-## 20261205-coldwarrant-3 · P2 · long
-**MS-13, Explained: What Federal Cases Say About How the Gang Is Run**
+## 20261213-coldwarrant-4 · P2 · short
+**Cesar Lopez Larios: What the Court Record Says About the Flight Home #shorts**
 
-Why: Google Trends: «MS-13» 4,9× (44,3 против 9,0 за 90 дн., пик 12-03); Shorts cIIxYOuAMrc 1 023 по теме; единственный лонг в приоритете (последние три лонга 0–10).
-Evidence: https://youtu.be/cIIxYOuAMrc, https://youtu.be/rzYEaA97s8w
+Why: Прошлое видео cIIxYOuAMrc набрало 1 025 (2,36); gtrends MS-13 spike 2,95 — единственная MS-13 идея (остальные ниже медианы).
+Evidence: https://youtu.be/cIIxYOuAMrc, https://youtu.be/9Nof_7_p5oA
 
-## 20261207-coldwarrant-3 · P2 · short
-**Aryan Brotherhood: What Federal Prosecutors Say the Gang Does From Inside Prison #shorts**
+## 20261213-coldwarrant-5 · P3 · long
+**Aryan Brotherhood: What Federal Indictments Say About Running a Gang From Inside Prison**
 
-Why: Топ-запрос YouTube «aryan brotherhood» (9); тематический успех zIlk-Tkx_5Y 481.
-Evidence: https://youtu.be/zIlk-Tkx_5Y
-
-## 20261212-coldwarrant-5 · P3 · short
-**Mexican Mafia: What a Federal Indictment Says It Taxes From Behind Bars #shorts**
-
-Why: Запрос «mexican mafia» (9) и «san pedro california» (7) в поисковых терминах аудитории.
-Evidence: https://youtu.be/zIlk-Tkx_5Y
+Why: Единственный лонг (последние три: 2 / 0 / 0): evergreen-резерв по правилу NEVER SKIP; поиск «aryan brotherhood» 9, «mexican mafia» 9.
+Evidence: https://youtu.be/zIlk-Tkx_5Y, https://youtu.be/gXmwOgVb-zI
 
 ## What works on this channel now
-- zS4RxjLC_zs «El Mayo's Last Flight…» 1 087 (3,4); zwxN2mgVvaw «19,000 Lbs of Cocaine in 72 Hours: Cutter Mohawk» 1 032 (3,2); cIIxYOuAMrc «Cesar Lopez Larios: Terror Charges, Then a Plane Home» 1 023 (3,2).
-- Паттерн: конкретная личность или число + поворот («Then a Plane Home»).
-- Запросы YouTube: aryan brotherhood 9, el mayo 9, mexican mafia 9, ms 13 6 — именно эти темы уже приводят зрителей.
+- zS4RxjLC_zs «El Mayo's Last Flight: Life in Prison and $15 Billion Forfeited» — 1 087 просмотров, score 2,5; удержание avg 66,7% (в аналитике).
+- zwxN2mgVvaw «19,000 Lbs of Cocaine in 72 Hours: Coast Guard Cutter Mohawk» — 1 041 (2,39); cIIxYOuAMrc «Cesar Lopez Larios: Terror Charges, Then a Plane Home» — 1 025 (2,36): крупное число или «обвинение → поворот».
+- gtrends: MS-13 spike 2,95 (last7 40,4 vs base90 13,7), cartel 1,58; поиск «el mayo» 9, «aryan brotherhood» 9, «mexican mafia» 9.
 
 ## What does not work
-- Новостные сводки изъятий без личности: qRK-FWUqYic (151), oectYNC2tLY (108), dXwDzceiJLY (214).
-- Испанские викторины 2KxjfdGiTiw (5 536 просм.) и psb74513Epk (853) — вне ниши, портят аудиторию; лонги BVLpOi9lg6U (испанский дубль) и CGT9P5U9KC8 — 0–1 просм.
+- Лонги BVLpOi9lg6U (2), CGT9P5U9KC8 (0), 4haDQ1fYDzQ (0), hQ_Q4VKbZmU (4) — медиана long 5; трафик идёт только из Shorts (26 655 просмотров) и поиска (1 948).
+- Рутинные seizure-Shorts: ftVi9gc2dBs 203 (0,47), c5LDaJHY7m4 279 (0,64), xe0Ls1nBlgo 71 (0,16) — мелкие числа без героя.
+- MS-13 Shorts: 9Nof_7_p5oA 118 (0,27), rzYEaA97s8w 179 (0,41) — несмотря на spike, последние три MS-13 ниже медианы.
 
 ## Fix
-Убрать испанские викторины (2KxjfdGiTiw, psb74513Epk) и дубль-лонги на других языках с основного канала; держать English true-crime.
+Не публиковать испанские квиз-Shorts и испанские лонги на этом канале: 2KxjfdGiTiw (6 605 просмотров) и psb74513Epk привлекают не ту аудиторию.
