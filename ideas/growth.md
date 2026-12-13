@@ -252,9 +252,9 @@ approved BEFORE the script is recorded, and the video is built to deliver exactl
 - `ideas/growth.md` may start with "FIX FIRST": those lines come from the dashboard health check and go before any new work.
 - MIX CHECK FIXED (2026-12-06): `tools/cinema/mixcheck.py` used to read 10-13 dB even on a voice-only track (dense narration has no gaps long enough for its old 400 ms window), so many "music too loud: voice only 10-12 dB" rejections were false. It now measures 50 ms frames. If a video was rejected ONLY for mix at 9-12 dB, do not lengthen pauses or rebuild the mix: run the new `qa_gate.py` on the same master and, on PASS, re-request it with a new run id. Music that is really loud (voice less than ~12 dB over it) still fails.
 
-## Last video — measured automatically (2026-12-06)
-"El Chapo's Sons: Two Pleaded Guilty. Two Are Still Free": FIX in the next episode:
-- flat sound: loudness range 2.6 LU (need 4+)
+## Last video — measured automatically (2026-12-13)
+"El FBI protegió a Whitey Bulger durante 15 años: la historia real de Black Mass": FIX in the next episode:
+- served at 1080p max (1116 kbit/s) — upload the 1440p master (deliver.py)
 
 ## This channel
 - 2026-12-04: HARD CAP — the upload relay refuses more than 3 LONG videos per 7 days (11 longs last week got 0–6 views each). Spend the 3 slots on big names from the PROVEN list; everything else becomes Shorts.
