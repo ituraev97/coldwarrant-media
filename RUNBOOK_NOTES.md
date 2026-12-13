@@ -220,3 +220,9 @@
 - Contact-sheet drawtext with fps=1/8 shows t*8 if you use t*8: use plain %{pts} — labels were 8x too big this run (real sec = label/8).
 - DOJ release text for a fresh sentencing can be read via forth.news DOJ feed (WebFetch https://www.forth.news/lists/doj/...) when justice.gov is blocked; local news aggregators mixed up who drove which car — always prefer the DOJ text.
 - Avoid ICE b-roll tattoo close-ups (847039 ~160 s) under gang lines.
+
+## 2026-12-13 run (Sun 12-13 ET target; UTC 00:36 = Dec 12 ET evening)
+- Brief (3 longs/day) again conflicts with the 12-01 owner rule (Sunday = Shorts-only) + relay cap (3 longs/7 days) + held 041 long; built 2 Shorts (episodes/046-shorts, build_short.py copied from 045 with s46 paths). add_repo tool absent but repo was already cloned/pushable; fonts need `pip install brotli` before the woff2->ttf step.
+- `tts_client.py wait` exits at once under setsid (printed pending, waited_s 0): poll `status` in a loop (30 s) instead; Shorts voice came back in ~12 min.
+- Footage: DVIDS 1027829 (USBP b-roll Tecate, slate 0-10 s) fits Short A; 1025132 (FBI NOLA/LSP storefront search) has a shop sign and poster faces — kept only vehicle/agent/drone moments. 910407 and 1022910 show migrants/a baby: skip. FBI Summer Heat clips (1025243, 1018364) already used 21x.
+- Sources: justice.gov/usao-mn readable via WebFetch; Santoyo-Guzman only via News4 + Fox4 (DOJ release not reachable).
