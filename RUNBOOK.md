@@ -1,3 +1,9 @@
+# STOP — CHANNEL SWITCHED (owner 2026-12-14)
+
+> **COLD WARRANT is now a Spanish quiz-Shorts channel produced by a server script (/opt/ytdash/quiz, no cloud run).**
+> **Every run of this repo must do NOTHING: no research, no script, no voice order, no render, no upload, no Metricool post.**
+> Write one line "stopped by owner 2026-12-14" in the run report and exit. Everything below is kept only as an archive.
+
 # COLD WARRANT — daily production runbook
 
 > - **YOUTUBE VIA UPLOAD RELAY (owner 2026-11-29) — overrides every "schedule the YouTube post in Metricool" step below:** every YouTube video of this channel (long and Shorts) is published with `python3 tools/cinema/upload_client.py request <RUN> --creds /tmp/drive_creds.json --meta meta.json --video <full-quality master> --thumb <thumb> [--captions en.srt]` then `... wait <RUN>` (meta.json `"channel": "coldwarrant"`, title, description, tags, publishAt UTC, type long|short, optional playlist/comment — full spec in `ideas/growth.md` → "YouTube publishing"). Do NOT create YouTube posts in Metricool any more (double publication). Metricool stays for TikTok / Instagram / other networks only. Put the returned videoId and step results in the run report.
