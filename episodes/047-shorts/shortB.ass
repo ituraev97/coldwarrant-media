@@ -1,0 +1,62 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Hook,Anton,104,&H00DCE7EC,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,1,0,1,0,6,8,60,60,60,1
+Style: Cap,Anton,88,&H00DCE7EC,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,1,0,1,5,0,5,60,60,0,1
+Style: Brand,Anton,46,&H00DCE7EC,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,1,0,1,0,0,2,60,60,36,1
+Style: CTA,Oswald,54,&H003DA3E8,&H00FFFFFF,&H00000000,&H00000000,1,0,0,0,100,100,4,0,1,3,0,5,60,60,0,1
+Style: Lab,IBM Plex Mono SemiBold,30,&H00F2F2F2,&H00FFFFFF,&H00000000,&H90000000,0,0,0,0,100,100,2,0,3,6,0,8,40,40,1,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 2,0:00:00.00,0:00:33.90,Hook,,0,0,0,,{\fad(120,0)}{\fs92}{\c&H2D21D3&}25 GUARDSMEN{\c&HDCE7EC&}\NKILLED AFTER ONE RAID\N{\fs42}EL MENCHO · JALISCO · FEB. 2026
+Dialogue: 2,0:00:00.00,0:00:33.90,Brand,,0,0,0,,COLD {\3c&H2D21D3&\bord8}WARRANT
+Dialogue: 1,0:00:00.00,0:00:01.17,Cap,,0,0,0,,{\an5\pos(540,1740)}MEXICAN SOLDIERS RAIDED
+Dialogue: 1,0:00:01.18,0:00:01.89,Cap,,0,0,0,,{\an5\pos(540,1740)}A HIDEOUT NEAR
+Dialogue: 1,0:00:01.90,0:00:03.13,Cap,,0,0,0,,{\an5\pos(540,1740)}TAPALPA, JALISCO. WITHIN
+Dialogue: 1,0:00:03.14,0:00:04.21,Cap,,0,0,0,,{\an5\pos(540,1740)}HOURS, OFFICIALS SAY,
+Dialogue: 1,0:00:04.22,0:00:05.29,Cap,,0,0,0,,{\an5\pos(540,1740)}HIGHWAYS WERE BLOCKED
+Dialogue: 1,0:00:05.30,0:00:06.16,Cap,,0,0,0,,{\an5\pos(540,1740)}IN ELEVEN STATES.
+Dialogue: 1,0:00:06.97,0:00:08.26,Cap,,0,0,0,,{\an5\pos(540,1740)}MEXICO'S SECURITY SECRETARY
+Dialogue: 1,0:00:08.27,0:00:09.65,Cap,,0,0,0,,{\an5\pos(540,1740)}COUNTED EIGHTY-FIVE BLOCKADES
+Dialogue: 1,0:00:09.66,0:00:10.61,Cap,,0,0,0,,{\an5\pos(540,1740)}ON FEDERAL HIGHWAYS.
+Dialogue: 1,0:00:11.30,0:00:11.90,Cap,,0,0,0,,{\an5\pos(540,1740)}THE NEXT DAY
+Dialogue: 1,0:00:11.91,0:00:12.71,Cap,,0,0,0,,{\an5\pos(540,1740)}HE REPORTED THAT
+Dialogue: 1,0:00:12.72,0:00:14.02,Cap,,0,0,0,,{\an5\pos(540,1740)}TWENTY-FIVE NATIONAL GUARD
+Dialogue: 1,0:00:14.03,0:00:14.83,Cap,,0,0,0,,{\an5\pos(540,1740)}MEMBERS HAD BEEN
+Dialogue: 1,0:00:14.84,0:00:15.49,Cap,,0,0,0,,{\an5\pos(540,1740)}KILLED IN SIX
+Dialogue: 1,0:00:15.50,0:00:16.35,Cap,,0,0,0,,{\an5\pos(540,1740)}SEPARATE ATTACKS.
+Dialogue: 1,0:00:17.04,0:00:18.08,Cap,,0,0,0,,{\an5\pos(540,1740)}THE DEFENSE SECRETARY
+Dialogue: 1,0:00:18.09,0:00:18.69,Cap,,0,0,0,,{\an5\pos(540,1740)}SAID THE MAN
+Dialogue: 1,0:00:18.70,0:00:19.59,Cap,,0,0,0,,{\an5\pos(540,1740)}THEY WERE HUNTING,
+Dialogue: 1,0:00:19.60,0:00:20.34,Cap,,0,0,0,,{\an5\pos(540,1740)}EL MENCHO, DIED
+Dialogue: 1,0:00:20.35,0:00:20.85,Cap,,0,0,0,,{\an5\pos(540,1740)}ON THE WAY
+Dialogue: 1,0:00:20.86,0:00:21.60,Cap,,0,0,0,,{\an5\pos(540,1740)}TO MEXICO CITY.
+Dialogue: 1,0:00:22.29,0:00:23.37,Cap,,0,0,0,,{\an5\pos(540,1740)}WASHINGTON HAD OFFERED
+Dialogue: 1,0:00:23.38,0:00:24.52,Cap,,0,0,0,,{\an5\pos(540,1740)}FIFTEEN MILLION DOLLARS
+Dialogue: 1,0:00:24.53,0:00:24.92,Cap,,0,0,0,,{\an5\pos(540,1740)}FOR HIM.
+Dialogue: 1,0:00:25.61,0:00:26.20,Cap,,0,0,0,,{\an5\pos(540,1740)}BUT DID HIS
+Dialogue: 1,0:00:26.21,0:00:26.92,Cap,,0,0,0,,{\an5\pos(540,1740)}DEATH END THE
+Dialogue: 1,0:00:26.93,0:00:27.97,Cap,,0,0,0,,{\an5\pos(540,1740)}CARTEL? THE JUSTICE
+Dialogue: 1,0:00:27.98,0:00:28.90,Cap,,0,0,0,,{\an5\pos(540,1740)}DEPARTMENT SAYS A
+Dialogue: 1,0:00:28.91,0:00:29.73,Cap,,0,0,0,,{\an5\pos(540,1740)}NEW LEADER TOOK
+Dialogue: 1,0:00:29.74,0:00:30.01,Cap,,0,0,0,,{\an5\pos(540,1740)}OVER.
+Dialogue: 3,0:00:30.62,0:00:33.90,CTA,,0,0,0,,{\an5\pos(540,1740)\fad(200,0)}FOLLOW FOR THE NEXT CASE FILE
+Dialogue: 4,0:00:00.00,0:00:03.49,Lab,,0,0,0,,{\an9\pos(1040,400)\fs30\bord3\3c&H000000&}NEWS FOOTAGE · FEB. 2026
+Dialogue: 4,0:00:03.49,0:00:06.97,Lab,,0,0,0,,{\an9\pos(1040,400)\fs30\bord3\3c&H000000&}NEWS FOOTAGE · FEB. 2026
+Dialogue: 4,0:00:06.97,0:00:09.14,Lab,,0,0,0,,{\an9\pos(1040,400)\fs30\bord3\3c&H000000&}NEWS FOOTAGE · FEB. 2026
+Dialogue: 4,0:00:09.14,0:00:11.30,Lab,,0,0,0,,{\an9\pos(1040,400)\fs30\bord3\3c&H000000&}NEWS FOOTAGE · FEB. 2026
+Dialogue: 4,0:00:11.30,0:00:14.17,Lab,,0,0,0,,{\an9\pos(1040,400)\fs30\bord3\3c&H000000&}NEWS FOOTAGE · FEB. 2026
+Dialogue: 4,0:00:14.17,0:00:17.04,Lab,,0,0,0,,{\an9\pos(1040,400)\fs30\bord3\3c&H000000&}NEWS FOOTAGE · FEB. 2026
+Dialogue: 4,0:00:17.04,0:00:19.66,Lab,,0,0,0,,{\an9\pos(1040,400)\fs30\bord3\3c&H000000&}NEWS FOOTAGE · FEB. 2026
+Dialogue: 4,0:00:19.66,0:00:22.29,Lab,,0,0,0,,{\an9\pos(1040,400)\fs30\bord3\3c&H000000&}NEWS FOOTAGE · FEB. 2026
+Dialogue: 4,0:00:22.29,0:00:23.95,Lab,,0,0,0,,{\an9\pos(1040,400)\fs30\bord3\3c&H000000&}NEWS FOOTAGE · FEB. 2026
+Dialogue: 4,0:00:23.95,0:00:25.61,Lab,,0,0,0,,{\an9\pos(1040,400)\fs30\bord3\3c&H000000&}NEWS FOOTAGE · FEB. 2026
+Dialogue: 4,0:00:25.61,0:00:28.16,Lab,,0,0,0,,{\an9\pos(1040,400)\fs30\bord3\3c&H000000&}DOJ PRESS CONFERENCE · AUG. 2026
+Dialogue: 4,0:00:28.16,0:00:30.72,Lab,,0,0,0,,{\an9\pos(1040,400)\fs30\bord3\3c&H000000&}DOJ PRESS CONFERENCE · AUG. 2026
+Dialogue: 4,0:00:30.72,0:00:33.90,Lab,,0,0,0,,{\an9\pos(1040,400)\fs30\bord3\3c&H000000&}NEWS FOOTAGE · FEB. 2026

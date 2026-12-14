@@ -1,0 +1,95 @@
+{
+ "cta": "FOLLOW FOR THE NEXT CASE FILE",
+ "file_label": "FILE FOOTAGE \u00b7 NEWS BROADCASTS, NOT FROM THE SENTENCING",
+ "real_label": "",
+ "gaps": [
+  0.8,
+  0.55,
+  0.55,
+  0.6,
+  0.7,
+  0.6,
+  0.8
+ ],
+ "events": {
+  "0": "number",
+  "4": "reveal"
+ },
+ "hook": "{\\fs92}[LIFE + 30 YEARS]<br>EL MENCHO'S SON<br>{\\fs42}$6 BILLION FORFEITED \u00b7 SENTENCED",
+ "shots": [
+  [
+   [
+    "milenio_menchito2",
+    40,
+    0
+   ],
+   [
+    "milenio_menchito1",
+    10,
+    0
+   ]
+  ],
+  [
+   [
+    "nplus_menchito",
+    35,
+    0
+   ],
+   [
+    "milenio_menchito1",
+    5,
+    0
+   ]
+  ],
+  [
+   [
+    "cgtn_heli2",
+    20,
+    0
+   ],
+   [
+    "cgtn_heli1",
+    20,
+    0
+   ]
+  ],
+  [
+   [
+    "cgtn_heli1",
+    80,
+    0
+   ]
+  ],
+  [
+   [
+    "nplus_menchito",
+    65,
+    0
+   ],
+   [
+    "milenio_menchito2",
+    55,
+    0
+   ]
+  ],
+  [
+   [
+    "razon_bloqueos",
+    0,
+    0
+   ],
+   [
+    "formula_raid",
+    32,
+    0
+   ]
+  ],
+  [
+   [
+    "bbc_raid",
+    15,
+    0
+   ]
+  ]
+ ]
+}

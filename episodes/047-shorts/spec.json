@@ -1,0 +1,62 @@
+{
+ "A": {
+  "lines": [
+   "El Mencho's son got life in prison plus thirty years, in a Washington courtroom.",
+   "Ruben Oseguera Gonzalez, known as El Menchito, was convicted by a jury in September twenty twenty-four.",
+   "The Justice Department said he was second in command, and his order led to a helicopter shootdown in twenty fifteen.",
+   "At least nine people aboard that helicopter died.",
+   "In March twenty twenty-five he was sentenced, and the court ordered more than six billion dollars forfeited.",
+   "His father, El Mencho, was killed by the Mexican army in February twenty twenty-six.",
+   "Full story on the channel."
+  ],
+  "names": [
+   "l_00.wav",
+   "l_01.wav",
+   "l_02.wav",
+   "l_03.wav",
+   "l_04.wav",
+   "l_05.wav",
+   "l_06.wav"
+  ],
+  "tones": [
+   "hype",
+   "normal",
+   "normal",
+   "calm",
+   "hype",
+   "normal",
+   "calm"
+  ],
+  "tempo": 1.0
+ },
+ "B": {
+  "lines": [
+   "Mexican soldiers raided a hideout near Tapalpa, Jalisco. Within hours, officials say, highways were blocked in eleven states.",
+   "Mexico's security secretary counted eighty-five blockades on federal highways.",
+   "The next day he reported that twenty-five National Guard members had been killed in six separate attacks.",
+   "The defense secretary said the man they were hunting, El Mencho, died on the way to Mexico City.",
+   "Washington had offered fifteen million dollars for him.",
+   "But did his death end the cartel? The Justice Department says a new leader took over.",
+   "Full story on the channel."
+  ],
+  "names": [
+   "l_00.wav",
+   "l_01.wav",
+   "l_02.wav",
+   "l_03.wav",
+   "l_04.wav",
+   "l_05.wav",
+   "l_06.wav"
+  ],
+  "tones": [
+   "hype",
+   "normal",
+   "normal",
+   "normal",
+   "normal",
+   "calm",
+   "calm"
+  ],
+  "tempo": 1.0
+ }
+}

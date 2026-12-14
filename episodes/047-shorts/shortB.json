@@ -1,0 +1,100 @@
+{
+ "cta": "FOLLOW FOR THE NEXT CASE FILE",
+ "file_label": "DOJ PRESS CONFERENCE \u00b7 AUG. 2026",
+ "real_label": "NEWS FOOTAGE \u00b7 FEB. 2026",
+ "gaps": [
+  0.8,
+  0.55,
+  0.55,
+  0.6,
+  0.55,
+  0.7,
+  0.8
+ ],
+ "events": {
+  "0": "number",
+  "2": "reveal"
+ },
+ "hook": "{\\fs92}[25 GUARDSMEN]<br>KILLED AFTER ONE RAID<br>{\\fs42}EL MENCHO \u00b7 JALISCO \u00b7 FEB. 2026",
+ "shots": [
+  [
+   [
+    "telediario_gdl",
+    8,
+    1
+   ],
+   [
+    "milenio_76veh",
+    36,
+    1
+   ]
+  ],
+  [
+   [
+    "heraldo_252",
+    20,
+    1
+   ],
+   [
+    "razon_bloqueos",
+    61,
+    1
+   ]
+  ],
+  [
+   [
+    "imagen_bloqueos",
+    20,
+    1
+   ],
+   [
+    "unotv_bloqueos",
+    45,
+    1
+   ]
+  ],
+  [
+   [
+    "formula_raid",
+    32,
+    1
+   ],
+   [
+    "formula_raid",
+    50,
+    1
+   ]
+  ],
+  [
+   [
+    "bbc_raid",
+    10,
+    1
+   ],
+   [
+    "bbc_raid",
+    72,
+    1
+   ]
+  ],
+  [
+   [
+    "dws_presser",
+    30,
+    0
+   ],
+   [
+    "fox_presser",
+    40,
+    0
+   ]
+  ],
+  [
+   [
+    "bbc_raid",
+    15,
+    1
+   ]
+  ]
+ ]
+}
