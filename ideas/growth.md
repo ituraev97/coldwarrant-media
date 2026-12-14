@@ -257,24 +257,10 @@ approved BEFORE the script is recorded, and the video is built to deliver exactl
 - served at 1080p max (1116 kbit/s) — upload the 1440p master (deliver.py)
 
 ## This channel
-- 2026-12-04: HARD CAP — the upload relay refuses more than 3 LONG videos per 7 days (11 longs last week got 0–6 views each). Spend the 3 slots on big names from the PROVEN list; everything else becomes Shorts.
-- OWNER 2026-12-01: 3 long videos a week only (Mon/Wed/Fri 12:00 ET) and ONLY big names/organizations viewers already know (Chapo, Mencho/CJNG, Caro Quintero, Zambada, Sinaloa, Zetas, Griselda, Escobar, MS-13, Mexican Mafia, Aryan Brotherhood, Hells Angels, mafia families, Bulger, Big Meech…). A fresh DOJ case is only the news hook inside such a story; small cases = Shorts only. Titles = name + curiosity gap, not press-release numbers. Why: 28 d longs got 48 browse + 4 suggested views (HOTFIX 11k+5k).
-- QA 2026-11-29 (4 videos HELD): Shorts = 16:9 strip in blurred fill (make the picture fill ≥60% of the 9:16 frame); no title repeated as an inner card; NO local-TV footage with station logos/headlines/burned subtitles (KSAT, KXAN, KPRC, NBC…) — crop them out or use other sources; no tiny 4:3 archive windows over blurred copies (scale/crop to fill); no generic unrelated B-roll (Ohio flags, sports pennants); no clip shown 3+ times; music ≥12 dB under voice.
-- MEASURED 2026-11-29 on your latest long video: 46% of the runtime was a frozen picture (89 pieces, up to 18 s), 15 of 24 sampled frames were dark text cards, frame 0 was black, captions too small, a caption said "an empty cell" over a gym. Next episode: cards ≤ 20% of runtime and always over moving footage, real footage/maps/document pushes instead, first frame = strongest shot, captions ≥ 48 px at 1080p.
-- VARIETY FIX (audit 2026-11-28): 027 Colonel = one CBP aircraft clip 49% of the video in 65 slices, the DOJ photo 12×; 025 showed only other tunnels; 026 title promised gunfire with no gunfire shot; 024 took 6 of 14 clips from ep 003; 7 of 8 scripts open "<Date>, twenty twenty-six."; thumbnails 024–027 identical layout, no face. Code to change in this repo: the allocator (alloc.py cursor walking each clip in order + fallback pool MP) → cap any source at 15% of runtime, rotate the fallback across ALL sources, random unused moments, fail under 8 distinct sources; used_clips.json must block a whole clip id for 10 episodes (delete "different moments are fine" from RUNBOOK §2); pipeline/finish_ep.py music (synth drone, rng(1)) → tools/cinema library track + used_music.json.
-- MONETIZATION PUSH (owner 2026-11-28): subscribers are done (4,110 ≥ 1,000); the ONLY missing YPP requirement is 4,000 public long-form watch hours in 12 months — we have 6. Shorts watch time does NOT count. Every decision now optimises LONG-FORM watch time.
-- Every long: cut 3–4 Shorts from it the SAME day, each Short is a teaser that ends on an open question the long answers, and the Short title names the case. The owner's Claude links each Short to its long (Studio 'Related video'); list the Short↔long pairs in shorts_link.json as before.
-- Long cadence: 1 long per day when a PROVEN topic exists (radar breakout ≤72 h in ideas/next.md, or one of our Shorts > 500 views without a long yet); otherwise 1 every 2 days. Proven topics first, always.
-- Series: give every long a series label in the description first line (CARTELS · COAST GUARD · GANGS · MONEY · TUNNELS) so playlists/end screens chain episodes; end the long on a one-line teaser of the next case in the same series.
-- Auto-dubbing is ON for this channel (20 languages) — non-English viewers now count toward watch hours; keep titles/thumbnails localised (dub text + thumb_loc per RUNBOOK 'Dubbing v2').
-- Thumbnails: put a PERSON on every long thumbnail (the defendant's DOJ/agency photo, agents in action from DVIDS, or a gang's known emblem/name) — our dark empty scenery plates lose to competitors who show a face or a named gang (Hells Angels, Mexican Mafia).
-- Name the gang/cartel/agency the audience knows in title + thumbnail (≤3 words).
-- Longs only on stories where a competitor breakout or our Short already proved the topic (see ideas/next.md).
-- IN-SCENE HANDLE: this channel's YouTube handle is @coldwarrantcases — use exactly this text for in-scene signage (see Variety & promise).
+- 2026-12-14 OWNER: channel fully switched to SPANISH QUIZ SHORTS made on the server (/opt/ytdash/quiz). English DOJ longs/Shorts are STOPPED — do not produce, voice or upload anything English for this channel.
 
 ## Voice
-- This channel's voice: Chatterbox Turbo, relay voice "cw" (=cw_a). Kokoro is retired (2026-11-29): if the relay is late, move the post, never voice with Kokoro.
-- Voice audit 2026-11-28: lively (pitch 6.9–7.3, 157–169 wpm) — keep the current narrator.
+- Quiz voice: edge-tts es-MX-JorgeNeural (male, passes the Shorts voice gate).
 
 ## PROVEN THIS MONTH — long videos of small channels that won in this niche (auto, YouTube API)
 views | minutes | channel (subs, channel age) | title | id
