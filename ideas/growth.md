@@ -1,4 +1,4 @@
-# FIX FIRST — automatic health check of this channel (2026-12-13)
+# FIX FIRST — automatic health check of this channel (2026-12-14)
 Do these BEFORE anything else in this run; say in the run report what you fixed.
 - Shorts keep stacking 3+ text blocks (title + subtitles + caption). Keep ONE caption line + at most a small title.
 - Packaging keeps scoring <= 5/10. Before rendering, write 5 titles (known name or concrete stake first, <= 60 chars) and pick by the niche outliers in ideas/next.md; thumbnail = one subject + 2-4 huge words.
@@ -278,18 +278,18 @@ approved BEFORE the script is recorded, and the video is built to deliver exactl
 
 ## PROVEN THIS MONTH — long videos of small channels that won in this niche (auto, YouTube API)
 views | minutes | channel (subs, channel age) | title | id
-- 1,106,198 | 67 min | DramaShine AI (23,800 subs, 6 mo) | One Night With a Mafia Boss Turned Me Into His Wife—He's My Bestie's Dad! | XL0d9SmAA1M
-- 857,460 | 12 min | Level Hidupmu (1,570 subs, 3 mo) | POV: Kamu Terjebak Lowongan Kerja Kartel CJNG #kartelnarkoba #edukasi | SNPZVqK_m0I
-- 841,362 | 30 min | MUVAN (4,490 subs, 2 mo) | Almanya'nın Konuştuğu Belgesel: Daltonlar Avrupa'yı Nasıl Ele Geçirdi? | oVu45nDmMQ4
-- 763,551 | 13 min | Titanes de  Ingenieria (2,620 subs, 2 mo) | La Cárcel de la que Nadie Escapa: Así Vive El Chapo 23 Horas al Día | iUvZsiseF2s
-- 699,986 | 16 min | The Marrow (32,200 subs, 5 mo) | Bukele's Invasion of Haiti Has Nothing to Do With Gangs | HLtuOOUuqSg
-- 625,597 | 10 min | California Reports (14,000 subs, 6 mo) | California's Secret $45M Cartel Tunnel INDICTED As FBI Charges Engineer With TERRORISM Charge | GkrN5v0cJ5g
-- 618,597 | 23 min | 16BarsDeep (36,900 subs, 11 mo) | The Game Had Dr. Dre, 50 Cent and Millions. How Did It End Like This? | 9SBYjmwS-50
-- 581,446 | 66 min | Crónicas del Chapo (7,520 subs, 16 mo) | Cayó el CAPO que DESAFIÓ al CHAPO: ¿QUIÉN se QUEDA con SINALOA? | Documental | xC1fSvu__rU
-- 538,226 | 57 min | La Huella (89,000 subs, 18 mo) | Cártel de Sinaloa: El Imperio del Narco por Dentro | Documental HD | TDo3GkCG-S0
-- 502,339 | 10 min | California Reports (14,000 subs, 6 mo) | California's Largest Mexican Mafia Raid Turns DEADLY As FBI Agents Are FIRED ON In San Diego | Q3QC6fY_xZQ
-- 480,250 | 16 min | Myth Decode (1,620 subs, 4 mo) | What Do Mobsters Actually Do All Day, At Every Level | xbKidFx_DjQ
-- 374,026 | 22 min | Fourth & Felony (1,460 subs, 0 mo) | How an Olympic Snowboarder Became the FBI's Most Wanted Man | HaZqa31hR6I
-- 356,578 | 53 min | Apellidos Malditos  (30,700 subs, 15 mo) | Así VIVE DON NETO, el Último FUNDADOR del CÁRTEL de GUADALAJARA: LIBRE Tras 40 AÑOS y en CAPTURA | pkbxTMXkLfo
-- 1,381,937 | 38 min | Mafia Secrets (13,700 subs, 120 mo) | The Real Reason the Mafia Never Controlled Chinatown — It Wasn’t the Triads | QKEuGsAUnVM
-- 1,372,457 | 118 min | rakontur (33,800 subs, 56 mo) | Cocaine Cowboys (2026) | FULL MOVIE | eH38LwwvvEY
+- 1,119,187 | 67 min | DramaShine AI (24,100 subs, 6 mo) | One Night With a Mafia Boss Turned Me Into His Wife—He's My Bestie's Dad! | XL0d9SmAA1M
+- 853,258 | 30 min | MUVAN (4,560 subs, 3 mo) | Almanya'nın Konuştuğu Belgesel: Daltonlar Avrupa'yı Nasıl Ele Geçirdi? | oVu45nDmMQ4
+- 771,728 | 13 min | Titanes de  Ingenieria (2,630 subs, 2 mo) | La Cárcel de la que Nadie Escapa: Así Vive El Chapo 23 Horas al Día | iUvZsiseF2s
+- 635,456 | 23 min | 16BarsDeep (37,300 subs, 11 mo) | The Game Had Dr. Dre, 50 Cent and Millions. How Did It End Like This? | 9SBYjmwS-50
+- 625,707 | 10 min | California Reports (14,100 subs, 6 mo) | California's Secret $45M Cartel Tunnel INDICTED As FBI Charges Engineer With TERRORISM Charge | GkrN5v0cJ5g
+- 582,340 | 66 min | Crónicas del Chapo (7,530 subs, 16 mo) | Cayó el CAPO que DESAFIÓ al CHAPO: ¿QUIÉN se QUEDA con SINALOA? | Documental | xC1fSvu__rU
+- 546,977 | 57 min | La Huella (89,000 subs, 18 mo) | Cártel de Sinaloa: El Imperio del Narco por Dentro | Documental HD | TDo3GkCG-S0
+- 502,573 | 10 min | California Reports (14,100 subs, 6 mo) | California's Largest Mexican Mafia Raid Turns DEADLY As FBI Agents Are FIRED ON In San Diego | Q3QC6fY_xZQ
+- 486,192 | 16 min | Myth Decode (1,670 subs, 4 mo) | What Do Mobsters Actually Do All Day, At Every Level | xbKidFx_DjQ
+- 398,795 | 22 min | Fourth & Felony (1,590 subs, 1 mo) | How an Olympic Snowboarder Became the FBI's Most Wanted Man | HaZqa31hR6I
+- 388,308 | 14 min | World Files Global (470 subs, 2 mo) | How One Wedding Photo Exposed a $20B Cartel | tLdAYmV7hFU
+- 1,409,170 | 118 min | rakontur (33,900 subs, 56 mo) | Cocaine Cowboys (2026) | FULL MOVIE | eH38LwwvvEY
+- 1,407,698 | 38 min | Mafia Secrets (13,900 subs, 120 mo) | The Real Reason the Mafia Never Controlled Chinatown — It Wasn’t the Triads | QKEuGsAUnVM
+- 1,275,218 | 21 min | Adam Wienckowski (4,060 subs, 42 mo) | How a College Football Star Became FBI’s Most Wanted | Y36C82dkvKs
+- 1,121,350 | 35 min | Film Lab (86,400 subs, 134 mo) | The Mafia Boss's Baby Cried For Hours On His Yacht - Then A Poor Cleaner Walked Up To Him | Q6NbwzprMjA
