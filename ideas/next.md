@@ -1,46 +1,46 @@
-# Ideas for today — 2026-12-14
+# Ideas for today — 2026-12-15
 
-Written automatically by the analytics dashboard. Verdict: Shorts 457 медиана, а лонги 0–13 просмотров (медиана 5); спрос растёт на MS-13 (gtrends 2,73), но три последних ролика о MS-13 набрали 119 / 179 / 159 при медиане 457.
+Written automatically by the analytics dashboard. Verdict: С 12-14 канал на испанских квиз-Shorts: флаги 7 321 просмотр (score 15,2), марки 1 032 / 924 при медиане 483; английские крим-Shorts последних дней 224 / 167 / 472 (все ниже медианы).
 
-## 20261213-coldwarrant-1 · P1 · short
-**$4.2 Million in Stolen Goods: What Investigators Say Links SoCal Train Thefts to the Sinaloa Cartel #shorts**
+## 20261215-coldwarrant-1 · P1 · short
+**¿Reconoces estas 10 banderas de Europa? Solo un genio acierta todas #quiz #banderas #trivia**
 
-Why: Новость 26 ч назад (KTLA): $4,2 млн украденных товаров из ограблений поездов, связь с Sinaloa; формат «цифра + кто» (8B4jCKgyuqY 1 179 просмотров). Только «investigators say».
-Evidence: https://youtu.be/8B4jCKgyuqY
+Why: Свой выброс 2KxjfdGiTiw — 7 321 просмотр, score 15,2, avg view 76,6%: тот же шаблон на новой подборке флагов.
+Evidence: https://youtu.be/2KxjfdGiTiw
 
-## 20261213-coldwarrant-2 · P1 · short
-**1,000+ Fentanyl Packages in the Mail: What a Bellevue Man Got Sentenced To #shorts**
+## 20261215-coldwarrant-2 · P1 · short
+**Adivina la película por los emojis: ¿aciertas las 10? #quiz #emojis #peliculas**
 
-Why: Новость 30 ч назад (KIRO 7): мужчина из Bellevue приговорён к 7 годам за >1 000 посылок с фентанилом; приговорные ролики с числом дают 1 000+ (8B4jCKgyuqY).
-Evidence: https://youtu.be/8B4jCKgyuqY, https://youtu.be/zS4RxjLC_zs
+Why: Конкуренты по эмодзи-квизам: BI Quiz (VTXZkfl6gxA) 1 282 399 просмотров, Super Quiz «Adivina la PELÍCULA por los EMOJIS» (11AHsDLOnZM) 359 551.
+Evidence: https://youtu.be/VTXZkfl6gxA, https://youtu.be/11AHsDLOnZM
 
-## 20261214-coldwarrant-3 · P2 · short
-**Largest Cash Seizure in Montana History: A Great Falls Man Is Arrested on a Federal Drug Charge #shorts**
+## 20261215-coldwarrant-3 · P2 · short
+**¿Cuál es el logo REAL? Solo 1 de 4 es el verdadero #quiz #logos #marcas**
 
-Why: Новость 43 ч назад (The Electric): крупнейшее изъятие наличных в истории Монтаны, арест по федеральному делу; число + «рекорд» как у Costa Rica (qRK-FWUqYic 471) и Mohawk (1 042).
-Evidence: https://youtu.be/zwxN2mgVvaw, https://youtu.be/qRK-FWUqYic
+Why: Конкурент El Baúl De German «cual es el logo REAL??» (ahgwqB3NB6g) — 619 027 просмотров; наши «marcas con medio logo» 1 032 / 924.
+Evidence: https://youtu.be/ahgwqB3NB6g, https://youtu.be/l0KCeg83PKk
 
-## 20261214-coldwarrant-4 · P3 · short
-**MS-13 Searches Are Up 2.7x: What the Federal Indictments Say About How the Gang Is Run #shorts**
+## 20261215-coldwarrant-4 · P2 · short
+**¿Reconoces estas 10 capitales del mundo? Solo un genio acierta todas #quiz #geografia #trivia**
 
-Why: gtrends: «MS-13» 37,1 против 13,6 за 90 дней (spike 2,73); но три последних MS-13-ролика 119 / 179 / 159 < медианы 457 — поэтому только одна идея этого типа и с новым углом (структура по обвинениям).
-Evidence: https://youtu.be/9Nof_7_p5oA, https://youtu.be/rzYEaA97s8w, https://youtu.be/n0reBziQpbY
+Why: География — тема канала по решению владельца; рабочий шаблон флагов 2KxjfdGiTiw (15,2x).
+Evidence: https://youtu.be/2KxjfdGiTiw
 
-## 20261213-coldwarrant-5 · P3 · long
-**Aryan Brotherhood: What Federal Indictments Say About Running a Gang From Inside Prison**
+## 20261215-coldwarrant-5 · P3 · short
+**¿Puedes encontrar la falta de ortografía? 10 frases, solo un genio acierta todas #quiz #ortografia**
 
-Why: Единственный лонг (правило NEVER SKIP): запросы «aryan brotherhood» 9, «mexican mafia» 9; evergreen из backlog; пример рабочей темы — 8B4jCKgyuqY (контроль из тюрьмы).
-Evidence: https://youtu.be/8B4jCKgyuqY
+Why: Орфография — тема канала по решению владельца; заголовок повторяет шаблон «10 … solo un genio acierta todas» из 2KxjfdGiTiw; данных по теме пока нет.
+Evidence: https://youtu.be/2KxjfdGiTiw
 
 ## What works on this channel now
-- 8B4jCKgyuqY «4 Life Sentences: He Ran a Smuggling Ring From a State Prison» — 1 179 просмотров, score 2,58, vph_now 24 (приговор + число); zS4RxjLC_zs «El Mayo's Last Flight…» — 1 087, score 2,38.
-- zwxN2mgVvaw «19,000 Lbs of Cocaine in 72 Hours: Coast Guard Cutter Mohawk» — 1 042 (score 2,28); cIIxYOuAMrc «Cesar Lopez Larios: Terror Charges, Then a Plane Home» — 1 027.
-- Паттерн: цифра приговора или объёма + «кто» в 27–37 с; удержание 62–112% (HHck4vi4Q5I 111,8%); трафик 28 дней: Shorts 30 221, поиск 2 164.
+- 2KxjfdGiTiw «¿Reconoces estas 10 banderas? Solo un genio acierta todas» — 7 321 просмотр, score 15,2, avg view 76,6%, +23 подписчика.
+- l0KCeg83PKk и psb74513Epk «¿Reconoces estas 10 marcas con medio logo?» — 1 032 (2,14) и 924 (1,91).
+- Закономерность: шаблон «¿Reconoces estas 10 X? Solo un genio/una experta acierta todas», 56–60 с, удержание 70–77%; трафик 29 566 из Shorts.
 
 ## What does not work
-- MS-13: 9Nof_7_p5oA 119, rzYEaA97s8w 179, n0reBziQpbY 159 — последние три ниже медианы 457, несмотря на gtrends 2,73.
-- Лонги: gXmwOgVb-zI («El Chapo's Sons») 13, QuNvWZA2hUI 13, CGT9P5U9KC8 0, BVLpOi9lg6U (испанский, 2) — эфир не работает, трафик лонгов близок к нулю.
-- Мелкие региональные приговоры: xe0Ls1nBlgo 227, tQuo11K86X0 233 (score 0,5).
+- Английские крим-Shorts после пересмотра ниши: _FWMmgLhT3k 224 (0,46), 04NguEvn_lU 167 (0,35), 9Nof_7_p5oA 119 (0,25).
+- Английские лонги: BVLpOi9lg6U 2 (0,4), CGT9P5U9KC8 1 (0,2).
+- Серии про MS-13 при spike 2,12 («MS-13» 29,7 против 14,0): 9Nof_7_p5oA 119, rzYEaA97s8w 179 — спрос есть, но ниша закрыта.
 
 ## Fix
-Не публиковать испанские квиз-Shorts и испанские лонги на этом канале (2KxjfdGiTiw 7 167 просмотров, psb74513Epk, BVLpOi9lg6U) и MS-13 — не более одного ролика в 3 дня.
+Выключить облачную задачу coldwarrant-media: английские Shorts _FWMmgLhT3k и 04NguEvn_lU вышли 12-14 уже после перехода на квизы.
