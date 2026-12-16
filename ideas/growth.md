@@ -1,4 +1,4 @@
-# FIX FIRST — automatic health check of this channel (2026-12-15)
+# FIX FIRST — automatic health check of this channel (2026-12-16)
 Do these BEFORE anything else in this run; say in the run report what you fixed.
 - Shorts keep stacking 3+ text blocks (title + subtitles + caption). Keep ONE caption line + at most a small title.
 - Packaging keeps scoring <= 5/10. Before rendering, write 5 titles (known name or concrete stake first, <= 60 chars) and pick by the niche outliers in ideas/next.md; thumbnail = one subject + 2-4 huge words.
@@ -264,18 +264,18 @@ approved BEFORE the script is recorded, and the video is built to deliver exactl
 
 ## PROVEN THIS MONTH — long videos of small channels that won in this niche (auto, YouTube API)
 views | minutes | channel (subs, channel age) | title | id
-- 1,131,712 | 67 min | DramaShine AI (24,500 subs, 6 mo) | One Night With a Mafia Boss Turned Me Into His Wife—He's My Bestie's Dad! | XL0d9SmAA1M
-- 864,768 | 30 min | MUVAN (4,600 subs, 3 mo) | Almanya'nın Konuştuğu Belgesel: Daltonlar Avrupa'yı Nasıl Ele Geçirdi? | oVu45nDmMQ4
-- 778,804 | 13 min | Titanes de  Ingenieria (2,630 subs, 2 mo) | La Cárcel de la que Nadie Escapa: Así Vive El Chapo 23 Horas al Día | iUvZsiseF2s
-- 653,333 | 23 min | 16BarsDeep (37,900 subs, 11 mo) | The Game Had Dr. Dre, 50 Cent and Millions. How Did It End Like This? | 9SBYjmwS-50
-- 583,280 | 66 min | Crónicas del Chapo (7,530 subs, 16 mo) | Cayó el CAPO que DESAFIÓ al CHAPO: ¿QUIÉN se QUEDA con SINALOA? | Documental | xC1fSvu__rU
-- 555,257 | 57 min | La Huella (89,100 subs, 18 mo) | Cártel de Sinaloa: El Imperio del Narco por Dentro | Documental HD | TDo3GkCG-S0
-- 502,811 | 10 min | California Reports (14,100 subs, 6 mo) | California's Largest Mexican Mafia Raid Turns DEADLY As FBI Agents Are FIRED ON In San Diego | Q3QC6fY_xZQ
-- 491,802 | 16 min | Myth Decode (1,710 subs, 4 mo) | What Do Mobsters Actually Do All Day, At Every Level | xbKidFx_DjQ
-- 426,128 | 22 min | Fourth & Felony (1,680 subs, 1 mo) | How an Olympic Snowboarder Became the FBI's Most Wanted Man | HaZqa31hR6I
-- 422,291 | 14 min | World Files Global (517 subs, 2 mo) | How One Wedding Photo Exposed a $20B Cartel | tLdAYmV7hFU
-- 402,547 | 16 min | Dinastía Narco (1,280 subs, 1 mo) | Así es la Lujosa Vida de Don Neto - El último fundador del Cártel de Guadalajara | G_mSeEM2NGM
-- 362,937 | 53 min | Apellidos Malditos  (30,800 subs, 15 mo) | Así VIVE DON NETO, el Último FUNDADOR del CÁRTEL de GUADALAJARA: LIBRE Tras 40 AÑOS y en CAPTURA | pkbxTMXkLfo
-- 349,099 | 27 min | AU Crimes (5,700 subs, 2 mo) | These Australian Bikies Thought That They Were Going to Survive Their First Month Incarcerated | onJdC6XbMzw
-- 1,429,549 | 38 min | Mafia Secrets (14,000 subs, 120 mo) | The Real Reason the Mafia Never Controlled Chinatown — It Wasn’t the Triads | QKEuGsAUnVM
-- 1,302,997 | 21 min | Adam Wienckowski (4,120 subs, 42 mo) | How a College Football Star Became FBI’s Most Wanted | Y36C82dkvKs
+- 1,144,386 | 67 min | DramaShine AI (24,800 subs, 6 mo) | One Night With a Mafia Boss Turned Me Into His Wife—He's My Bestie's Dad! | XL0d9SmAA1M
+- 874,557 | 30 min | MUVAN (4,630 subs, 3 mo) | Almanya'nın Konuştuğu Belgesel: Daltonlar Avrupa'yı Nasıl Ele Geçirdi? | oVu45nDmMQ4
+- 783,724 | 13 min | Titanes de  Ingenieria (2,640 subs, 2 mo) | La Cárcel de la que Nadie Escapa: Así Vive El Chapo 23 Horas al Día | iUvZsiseF2s
+- 669,438 | 23 min | 16BarsDeep (38,500 subs, 11 mo) | The Game Had Dr. Dre, 50 Cent and Millions. How Did It End Like This? | 9SBYjmwS-50
+- 584,456 | 66 min | Crónicas del Chapo (7,530 subs, 16 mo) | Cayó el CAPO que DESAFIÓ al CHAPO: ¿QUIÉN se QUEDA con SINALOA? | Documental | xC1fSvu__rU
+- 564,879 | 57 min | La Huella (89,100 subs, 18 mo) | Cártel de Sinaloa: El Imperio del Narco por Dentro | Documental HD | TDo3GkCG-S0
+- 540,752 | 32 min | Sweet Stories (12,200 subs, 2 mo) | ✨Her Ex Called Her Barren and Dumped Her—Now She's Pregnant With a Mafia King's Quadruplets!！🔥 | G3YkO016W88
+- 503,023 | 10 min | California Reports (14,200 subs, 6 mo) | California's Largest Mexican Mafia Raid Turns DEADLY As FBI Agents Are FIRED ON In San Diego | Q3QC6fY_xZQ
+- 496,041 | 16 min | Myth Decode (1,730 subs, 4 mo) | What Do Mobsters Actually Do All Day, At Every Level | xbKidFx_DjQ
+- 493,585 | 63 min | Secret of Soul Love (9,690 subs, 1 mo) | "Find Her. She's Mine!" - A Waitress Saved the Mafia King, Now He Owns Her | 6Yqzxwy5GAM
+- 459,188 | 14 min | World Files Global (577 subs, 2 mo) | How One Wedding Photo Exposed a $20B Cartel | tLdAYmV7hFU
+- 452,909 | 22 min | Fourth & Felony (1,780 subs, 1 mo) | How an Olympic Snowboarder Became the FBI's Most Wanted Man | HaZqa31hR6I
+- 415,179 | 16 min | Dinastía Narco (1,330 subs, 1 mo) | Así es la Lujosa Vida de Don Neto - El último fundador del Cártel de Guadalajara | G_mSeEM2NGM
+- 366,020 | 53 min | Apellidos Malditos  (30,900 subs, 15 mo) | Así VIVE DON NETO, el Último FUNDADOR del CÁRTEL de GUADALAJARA: LIBRE Tras 40 AÑOS y en CAPTURA | pkbxTMXkLfo
+- 1,451,785 | 38 min | Mafia Secrets (14,200 subs, 120 mo) | The Real Reason the Mafia Never Controlled Chinatown — It Wasn’t the Triads | QKEuGsAUnVM
