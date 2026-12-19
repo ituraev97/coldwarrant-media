@@ -1,45 +1,46 @@
-# Ideas for today — 2026-12-18
+# Ideas for today — 2026-12-19
 
-Written automatically by the analytics dashboard. Verdict: С 12-14 канал на испанских квиз-Shorts: 6 свежих квизов 727–1 305 просмотров (score 1,14–2,05), флаги 2KxjfdGiTiw — 7 474 (11,76) при медиане 636; 13 053 просмотра за 7 дней, 4 140 подписчиков.
+Written automatically by the analytics dashboard. Verdict: Испанские квиз-Shorts: 16 за 7 дней, 14 959 просмотров, медиана Short 720, 4 140 подписчиков; флаги дали 7 482 (2KxjfdGiTiw, score 10.4, удержание 76%).
 
 ## 20261215-coldwarrant-1 · P1 · short
 **¿Reconoces estas 10 banderas de Europa? Solo un genio acierta todas #quiz #banderas #trivia**
 
-Why: Флаги — единственный выброс (2KxjfdGiTiw 7 474, 76% удержание, +26 подписчиков); новая региональная подборка того же типа.
+Why: Флаги дали 7 482 (10.4×) — единственный выброс; после 10 декабря новых квизов с флагами не выходило.
 Evidence: https://youtu.be/2KxjfdGiTiw
 
 ## 20261218-coldwarrant-2 · P1 · short
 **¿Reconoces estas 10 banderas de Latinoamérica? Solo un genio acierta todas #quiz #banderas #trivia**
 
-Why: Тот же тип, что 2KxjfdGiTiw (7 474), для испаноязычной аудитории Латинской Америки — более близкая тема к языку канала.
+Why: Тот же формат на испаноязычной аудитории (Latinoamérica): выше личная связь зрителя.
 Evidence: https://youtu.be/2KxjfdGiTiw
 
-## 20261216-coldwarrant-2 · P2 · short
-**Adivina el personaje de dibujos animados con emojis: ¿aciertas los 10? #quiz #emojis #personajes**
+## 20261218-coldwarrant-5 · P2 · short
+**¿Reconoces estos 10 logos de coches a medias? Solo los expertos aciertan #quiz #coches #logos**
 
-Why: Эмодзи-квизы: XLSwPFozOQ8 — 1 305 (2,05); у испаноязычных конкурентов 0,4–1,3 млн просмотров (VTXZkfl6gxA, vcwJ87mDrrQ, OVPj4hVM2_8).
-Evidence: https://youtu.be/XLSwPFozOQ8, https://youtu.be/VTXZkfl6gxA, https://youtu.be/vcwJ87mDrrQ, https://youtu.be/OVPj4hVM2_8
+Why: «Полулого» (l0KCeg83PKk) — 1 202; автомобильные эмблемы — смежный тип.
+Evidence: https://youtu.be/l0KCeg83PKk
 
 ## 20261218-coldwarrant-4 · P2 · short
 **Adivina la serie de Netflix con emojis: ¿aciertas las 10? #quiz #series #emojis**
 
-Why: Эмодзи + кино/сериалы — лучший формат после флагов: XLSwPFozOQ8 — 1 305; WhizQuizz «Guess the MOVIE by Emoji» — 1,19 млн (vcwJ87mDrrQ).
-Evidence: https://youtu.be/XLSwPFozOQ8, https://youtu.be/vcwJ87mDrrQ
+Why: Эмодзи-фильмы — 1 321 (XLSwPFozOQ8); эмодзи-квизы массово идут у конкурентов (Fede Vigevani, «Adivina por los emojis»).
+Evidence: https://youtu.be/XLSwPFozOQ8
 
-## 20261218-coldwarrant-5 · P3 · short
-**¿Reconoces estos 10 logos de coches a medias? Solo los expertos aciertan #quiz #coches #logos**
+## 20261216-coldwarrant-2 · P3 · short
+**Adivina el personaje de dibujos animados con emojis: ¿aciertas los 10? #quiz #emojis #personajes**
 
-Why: l0KCeg83PKk (логотипы наполовину) — 1 197 (1,88), удержание 57%; смена категории с брендов на автомобили.
-Evidence: https://youtu.be/l0KCeg83PKk
+Why: Эмодзи-квиз «принцесса» — 888 (1.23): тип стабилен, но слабее флагов; берём как P3.
+Evidence: https://youtu.be/a2_KaxDzsLI
 
 ## What works on this channel now
-- 2KxjfdGiTiw «¿Reconoces estas 10 banderas?» — 7 474, удержание 76%, +26 подписчиков; XLSwPFozOQ8 «Adivina la película con emojis» — 1 305 (2,05, 63%).
-- l0KCeg83PKk «¿Reconoces estas 10 marcas con medio logo?» — 1 197 (1,88), 4nCiGyDwBrA «eslogan» — 1 044: шаблон «10 уровней + только эксперт угадает» держит 56–76%.
-- Трафик 34 159 из ~37 000 просмотров — Shorts-лента; конкуренты по эмодзи-квизам набирают 0,4–1,3 млн (vcwJ87mDrrQ, OVPj4hVM2_8).
+- 2KxjfdGiTiw «¿Reconoces estas 10 banderas?» — 7 482 (10.38), 26 подписчиков, ср. просмотр 45 с (76%).
+- XLSwPFozOQ8 эмодзи-фильмы — 1 321 (1.83); l0KCeg83PKk «марки с половиной логотипа» — 1 202 (1.67); 2EPu1yJ_8uw «refranes» — 1 067 (1.48).
+- Паттерн: визуальная угадайка из 10 пунктов с «Solo un genio/experta acierta».
 
 ## What does not work
-- Квизы последних дней идут вниз: bDGYPs1NzZw «capitales» — 781, HECpYS3cSNs «maquillaje» — 727 (оба около медианы 636, без роста).
-- Остатки криминальных Shorts без аудитории квизов (xe0Ls1nBlgo — 470, 04NguEvn_lU — 636); английские лонги 0–14 просмотров остановлены.
+- shhpWOh9q3s «¿De qué país es cada plato?» — 410 (0.57): текстовое «блюдо→страна» слабее визуальных квизов.
+- Тема «слоганы/духи» держится у 1 000, но не растёт — без выбросов.
+- Английские Short про картели (_FWMmgLhT3k 983, 04NguEvn_lU 644) — остановлены решением владельца 14 декабря.
 
 ## Fix
-Обновить описание канала и закреплённые плейлисты под испанские квизы; криминальные Shorts не возобновлять.
+Флаги — следующий слот: тема дала 10.4× и не повторялась.
