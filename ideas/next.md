@@ -1,46 +1,45 @@
-# Ideas for today — 2026-12-19
+# Ideas for today — 2026-12-20
 
-Written automatically by the analytics dashboard. Verdict: Испанские квиз-Shorts: 16 за 7 дней, 14 959 просмотров, медиана Short 720, 4 140 подписчиков; флаги дали 7 482 (2KxjfdGiTiw, score 10.4, удержание 76%).
+Written automatically by the analytics dashboard. Verdict: Испанские квиз-Shorts: 17 за 7 дней, обычно 650–1 380 просм. при медиане 916; рекорд — флаги 2KxjfdGiTiw 7 483 (10.4×, удержание 76%).
 
 ## 20261215-coldwarrant-1 · P1 · short
 **¿Reconoces estas 10 banderas de Europa? Solo un genio acierta todas #quiz #banderas #trivia**
 
-Why: Флаги дали 7 482 (10.4×) — единственный выброс; после 10 декабря новых квизов с флагами не выходило.
+Why: Флаги — рекорд канала 2KxjfdGiTiw 7 483 (10.4×); за последние 7 дней флагов в выдаче не было.
 Evidence: https://youtu.be/2KxjfdGiTiw
 
 ## 20261218-coldwarrant-2 · P1 · short
-**¿Reconoces estas 10 banderas de Latinoamérica? Solo un genio acierta todas #quiz #banderas #trivia**
+**¿Reconoces estas 10 banderas de Latinoamérica? Solo un genio acierta todas #quiz #banderas**
 
-Why: Тот же формат на испаноязычной аудитории (Latinoamérica): выше личная связь зрителя.
+Why: Тот же формат флагов для аудитории es-MX (2KxjfdGiTiw).
 Evidence: https://youtu.be/2KxjfdGiTiw
+
+## 20261215-coldwarrant-2 · P2 · short
+**Adivina la película por los emojis: ¿aciertas las 10? #quiz #peliculas #emojis**
+
+Why: XLSwPFozOQ8 (эмодзи-фильмы) 1 325 (1.45) — лучший не-флаговый за неделю.
+Evidence: https://youtu.be/XLSwPFozOQ8, https://youtu.be/a2_KaxDzsLI
 
 ## 20261218-coldwarrant-5 · P2 · short
 **¿Reconoces estos 10 logos de coches a medias? Solo los expertos aciertan #quiz #coches #logos**
 
-Why: «Полулого» (l0KCeg83PKk) — 1 202; автомобильные эмблемы — смежный тип.
-Evidence: https://youtu.be/l0KCeg83PKk
+Why: Логотипы «a medias» l0KCeg83PKk 1 203 (1.31), 4nCiGyDwBrA 1 078 (1.18) — тип выше медианы.
+Evidence: https://youtu.be/l0KCeg83PKk, https://youtu.be/4nCiGyDwBrA
 
-## 20261218-coldwarrant-4 · P2 · short
-**Adivina la serie de Netflix con emojis: ¿aciertas las 10? #quiz #series #emojis**
+## 20261220-coldwarrant-5 · P3 · short
+**¿Sabes la capital de estos 10 países de Latinoamérica? Casi nadie acierta las últimas #quiz #capitales**
 
-Why: Эмодзи-фильмы — 1 321 (XLSwPFozOQ8); эмодзи-квизы массово идут у конкурентов (Fede Vigevani, «Adivina por los emojis»).
-Evidence: https://youtu.be/XLSwPFozOQ8
-
-## 20261216-coldwarrant-2 · P3 · short
-**Adivina el personaje de dibujos animados con emojis: ¿aciertas los 10? #quiz #emojis #personajes**
-
-Why: Эмодзи-квиз «принцесса» — 888 (1.23): тип стабилен, но слабее флагов; берём как P3.
-Evidence: https://youtu.be/a2_KaxDzsLI
+Why: География: bDGYPs1NzZw «capital de 10 países» 1 040 (1.14); регион Latinoamérica связывает с флагами.
+Evidence: https://youtu.be/bDGYPs1NzZw
 
 ## What works on this channel now
-- 2KxjfdGiTiw «¿Reconoces estas 10 banderas?» — 7 482 (10.38), 26 подписчиков, ср. просмотр 45 с (76%).
-- XLSwPFozOQ8 эмодзи-фильмы — 1 321 (1.83); l0KCeg83PKk «марки с половиной логотипа» — 1 202 (1.67); 2EPu1yJ_8uw «refranes» — 1 067 (1.48).
-- Паттерн: визуальная угадайка из 10 пунктов с «Solo un genio/experta acierta».
+- 2KxjfdGiTiw (флаги) 7 483 просм., удержание 76%, +26 подписчиков — выброс типа «10 флагов».
+- XLSwPFozOQ8 «Adivina la película con emojis» 1 325 (1.45), 2EPu1yJ_8uw «Completa el refrán» 1 206 (1.32).
+- Паттерн: «10 из 10, почти никто не угадывает» + визуальный ряд (флаги/эмодзи/логотипы).
 
 ## What does not work
-- shhpWOh9q3s «¿De qué país es cada plato?» — 410 (0.57): текстовое «блюдо→страна» слабее визуальных квизов.
-- Тема «слоганы/духи» держится у 1 000, но не растёт — без выбросов.
-- Английские Short про картели (_FWMmgLhT3k 983, 04NguEvn_lU 644) — остановлены решением владельца 14 декабря.
+- Монеты/страны: iKKYxweiyfY «¿De qué país es cada moneda?» 692 (0.76); музыка nrKyCWum-tk 727 (0.79) — ниже медианы.
+- Старые английские лонги (BVLpOi9lg6U 3, CGT9P5U9KC8 7) — остановлены 2026-12-14.
 
 ## Fix
-Флаги — следующий слот: тема дала 10.4× и не повторялась.
+Сменить название/описание/ключевые слова канала на испанский quiz (убрать true-crime позиционирование) — решение владельца.
