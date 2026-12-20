@@ -3,26 +3,26 @@
 Written by the analytics dashboard from the best competitor and own videos (hooks, titles, thumbnails, retention). Follow it unless it conflicts with this channel's rules.
 
 ## Length
-Shorts — двигатель канала: 28–43 s (наш топ 0haqf5JzQ_g 28 s — 1 215 просм., 73.28% досмотра; медиана Shorts 435, досмотр 63.4% по 27 шт.; за 28 дн. Shorts дали 26 655 просмотров против 1 948 из поиска). Long: регламент 15–20 мин; наши long 492–1310 s почти не набирают (QuNvWZA2hUI 1310 s — 13 просм., gXmwOgVb-zI 539 s — 12; медиана 5). Победители конкурентов: DsItXRUqAyk 3138 s (4 090 884), -lwYUqNVHaQ 470 s (2 349 645, новостной сюжет), _6JqpMBP6PM и Banijay — 8–19 тыс. Вывод: для long доказательств «длиннее — лучше» нет, держать 15 мин и работать над упаковкой.
+Канал с 2026-12-14 — только испанские квиз-Shorts (long остановлены решением владельца). Наш лучший 2KxjfdGiTiw: 60 с, 7 484 просм., средний просмотр 45 с (76,3% досмотра) при медиане канала 916; остальные топ-Shorts 18–38 с средних просмотров, 53–70% досмотра (8B4jCKgyuqY, uSP20LuHyKc, XLSwPFozOQ8). Рекомендация: 45–60 с квиз с 10 пунктами. Конкуренты-квизы длинные (WhizQuizz vcwJ87mDrrQ 554 с, 1,26 млн; Adivina Chika JQg6ujpo2yY 768 с, 772 тыс.) — как справка, long не планируется.
 
 ## Pacing
-Конкурент: сцена со временем и местом → персонажи → ставка в первые 15–30 s; у нас Shorts 28–43 s: число-крючок → 2–3 факта → дата приговора/статус; long — дело ≥7 по скорингу, иначе evergreen из backlog (NEVER SKIP).
+Правила за 2–3 с → пункты 3–4 с каждый с обратным отсчётом (7 с у JQg6ujpo2yY) → ответ раскрывается следом → в конце счёт («solo un genio…»); 10 пунктов в 60 с.
 
 ## Hooks (first 10 s)
-- ВХОД В СЦЕНУ С ВРЕМЕНЕМ И ЦЕЛЬЮ (_6JqpMBP6PM): «A train from Arkansas is due at a quarter past seven. It is carrying a prisoner.» Пример: «A boat leaves port at 3 a.m. Coast Guard has been tracking it for 11 days.»
-- ЧИСЛО + ДЕНЬГИ СРАЗУ (наш лучший Short): «1,933 feet. $45 million of cocaine.» — как заголовок 0haqf5JzQ_g. Пример: «14.5 tons in one day — the biggest Pacific drug bust Costa Rica has recorded.»
-- ДИАЛОГ/ЦЕНА ОШИБКИ (DsItXRUqAyk): «How much money is made? Five million euros… if you make a mistake, you pay with your life.» Пример (с «alleged»): «Prosecutors say the group moved five million euros a month — and punished mistakes.»
+- ЧЕЛЛЕНДЖ С ЛИМИТОМ (конкурент Adivina Chika JQg6ujpo2yY: «Tienes 7 segundos…»; hook = правила: «Can you guess… using only emojis? You will have 7 seconds»). Пример: «¿Reconoces estas 10 banderas en 7 segundos cada una? Solo un genio acierta todas.»
+- ПРЕТЕНЗИЯ НА ИСКЛЮЧИТЕЛЬНОСТЬ (наш 2KxjfdGiTiw: «Solo un genio acierta todas»). Пример: «[N]% falla en la número 7. ¿Y tú? — процент брать из реальной статистики канала.» — процент подтверждать данными канала, не выдумывать.
+- ПЕРВЫЙ ПУНКТ СРАЗУ БЕЗ ПРИВЕТСТВИЯ (WhizQuizz: «Can you guess the most famous movies of 2026… Number one…»). Пример: «Número uno: 🎅💰🎄. ¿Qué película es?»
 
 ## Title formulas
-- ЧИСЛА В ЗАГОЛОВКЕ: «Cartel Tunnel Under a Store: 1,933 Feet, $45M of Cocaine» (0haqf5JzQ_g). Пример: «Alleged Cartel Sub: 4 Tons, 3 Arrested, 1 Coast Guard Boat»
-- «The [X] [Agency] Failed to Stop» / «Who Really Fired the Shots?» — провал или загадка (UQh8jOs8aKQ 18 784; _6JqpMBP6PM 12 528). Пример: «The Charged Smuggler the Border Patrol Missed Three Times»
-- «Inside Europe's Most Ruthless Cartel» — «Inside» + суперлатив (DsItXRUqAyk, 4.09M); у нас только «alleged/charged» и без вины до приговора. Пример: «Inside the Alleged Network Behind $89M of Cocaine»
+- ЧИСЛО + «ТОЛЬКО ГЕНИЙ» (наш лучший 2KxjfdGiTiw): «¿Reconoces estas 10 banderas? Solo un genio acierta todas #quiz». Пример: «¿Reconoces estas 10 marcas de maquillaje? Solo un experto acierta todas».
+- ЭМОДЗИ-ЗАГАДКА (оба конкурента с миллионом/770 тыс.: «Guess The MOVIE by Emoji?», «ADIVINA EL PAYASO POR LOS EMOJIS»). Пример: «Adivina la película por los emojis 🎅💰🎄 | Quiz 2026».
+- ГОД + ЖАНР (WhizQuizz «Movie Quiz 2026»). Пример: «Quiz de marcas 2026: ¿cuántas reconoces sin ver el logo?»
 
 ## Thumbnails
-- Широкий кинематографичный кадр локации без текста: тёмное заброшенное помещение, фигуры в масках и с оружием по краям, стол в центре (DsItXRUqAyk, 4.09M). Нам: реконструкция/реальный кадр без узнаваемых лиц обвиняемых.
-- Предмет «в прицеле/окуляре»: круглая виньетка вокруг одной сцены с логотипом канала внизу слева (CBS -lwYUqNVHaQ, 2.35M). Нам: круглый кадр бинокля/ночной оптики/перископа вокруг лодки или туннеля.
-- EMOTION FIRST по владельцу + юридическая подпись: красный ярлык «CHARGED / ALLEGED» в углу (как «FEDS SAY · CHARGED» у SWORN) и не более 3–4 слов цифр: «1,933 FT · $45M». Никакого обвинения как факта.
+- Верхняя красная полоса с 2–3 словами капсом, одно слово жёлтым («GUESS THE MOVIE», «ADIVINA EL PAYASO») + 3 крупных эмодзи/объекта в ряд на синем/фиолетовом градиенте — самая стабильная схема 1,26 млн и 772 тыс. просмотров.
+- Число и сложность прямо в кадре (наш 2KxjfdGiTiw: список «Fácil / Medio / Difícil», флаг Канады, «QUIZ DE BANDERAS»): флаг/объект один крупный в центре вместо мелкого списка.
+- Не использовать лица людей и разрушительную эстетику: в этой нише выигрывают мультяшные эмодзи/предметы, текст крупнее объектов; английские обложки true-crime (Cosby, Cleveland) к квизам не относятся.
 
 ## Avoid
-- Не-нишевые Shorts: флаг-квиз 2KxjfdGiTiw (6 605 просм., испанский) вне темы федеральных дел; победители в нише — реальные дела, а не викторины.
-- Long 1310 s без крючка в первых 60 s (QuNvWZA2hUI — 13 просм.): победители открываются сценой/ставкой, а не пересказом биографии.
+- Мелкий список уровней на горизонтально-вертикальной обложке: наш 2KxjfdGiTiw держит 76% досмотра, но обложка с «Fácil/Medio/Difícil» читается хуже, чем 3 крупных эмодзи у конкурентов.
+- Старые English true-crime Shorts: 8B4jCKgyuqY (1 375 просм.), gXmwOgVb-zI (16 просм.) — после решения 2026-12-14 канал не должен смешивать форматы. Если true-crime всё же вернётся — только рамка «обвиняется/alleged» и без вывода вины до приговора.
