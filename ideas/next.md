@@ -1,45 +1,45 @@
-# Ideas for today — 2026-12-20
+# Ideas for today — 2026-12-21
 
-Written automatically by the analytics dashboard. Verdict: Испанские квиз-Shorts: 17 за 7 дней, обычно 650–1 380 просм. при медиане 916; рекорд — флаги 2KxjfdGiTiw 7 483 (10.4×, удержание 76%).
+Written automatically by the analytics dashboard. Verdict: С 14.12 канал — испанские квиз-Shorts: стабильно 0.8–1.5× медианы 928 (≈1 000–1 400 просм. на ролик), единственный выброс — флаги 2KxjfdGiTiw 7 484 просм. (score 8.06, удержание 76%).
 
 ## 20261215-coldwarrant-1 · P1 · short
 **¿Reconoces estas 10 banderas de Europa? Solo un genio acierta todas #quiz #banderas #trivia**
 
-Why: Флаги — рекорд канала 2KxjfdGiTiw 7 483 (10.4×); за последние 7 дней флагов в выдаче не было.
+Why: Единственный флаг-квиз 2KxjfdGiTiw дал 7 484 просм. (8.06×) — следующий выпуск серии; идея сохранена со вчера.
 Evidence: https://youtu.be/2KxjfdGiTiw
 
 ## 20261218-coldwarrant-2 · P1 · short
 **¿Reconoces estas 10 banderas de Latinoamérica? Solo un genio acierta todas #quiz #banderas**
 
-Why: Тот же формат флагов для аудитории es-MX (2KxjfdGiTiw).
+Why: Та же серия флагов (2KxjfdGiTiw 7 484 просм.), аудитория на испанском — латиноамериканские флаги ближе зрителю; идея сохранена.
 Evidence: https://youtu.be/2KxjfdGiTiw
 
-## 20261215-coldwarrant-2 · P2 · short
-**Adivina la película por los emojis: ¿aciertas las 10? #quiz #peliculas #emojis**
+## 20261221-coldwarrant-3 · P2 · short
+**¿Reconoces estas 10 banderas con la mitad tapada? Solo un experto acierta #quiz #banderas #trivia**
 
-Why: XLSwPFozOQ8 (эмодзи-фильмы) 1 325 (1.45) — лучший не-флаговый за неделю.
-Evidence: https://youtu.be/XLSwPFozOQ8, https://youtu.be/a2_KaxDzsLI
+Why: Склейка двух рабочих механик: флаги (2KxjfdGiTiw 7 484) + «marcas con medio logo» (l0KCeg83PKk 1 203, 1.30).
+Evidence: https://youtu.be/2KxjfdGiTiw, https://youtu.be/l0KCeg83PKk
 
-## 20261218-coldwarrant-5 · P2 · short
-**¿Reconoces estos 10 logos de coches a medias? Solo los expertos aciertan #quiz #coches #logos**
+## 20261221-coldwarrant-4 · P2 · short
+**Adivina el personaje de dibujos animados con emojis: ¿aciertas los 10? #quiz #dibujos #emojis**
 
-Why: Логотипы «a medias» l0KCeg83PKk 1 203 (1.31), 4nCiGyDwBrA 1 078 (1.18) — тип выше медианы.
-Evidence: https://youtu.be/l0KCeg83PKk, https://youtu.be/4nCiGyDwBrA
+Why: Конкуренты: «Adivina el PERSONAJE DE LA PELÍCULA con EMOJIS» 422 тыс. (VwRIrSmTETo), «15 PERSONAJES por EMOJIS» 690 тыс. (OVPj4hVM2_8); наши эмодзи-квизы 1 025–1 329.
+Evidence: https://youtu.be/VwRIrSmTETo, https://youtu.be/OVPj4hVM2_8, https://youtu.be/XLSwPFozOQ8
 
-## 20261220-coldwarrant-5 · P3 · short
-**¿Sabes la capital de estos 10 países de Latinoamérica? Casi nadie acierta las últimas #quiz #capitales**
+## 20261221-coldwarrant-5 · P3 · short
+**Adivina la película por los emojis (nivel difícil): ¿aciertas las 10? #quiz #peliculas #emojis**
 
-Why: География: bDGYPs1NzZw «capital de 10 países» 1 040 (1.14); регион Latinoamérica связывает с флагами.
-Evidence: https://youtu.be/bDGYPs1NzZw
+Why: Лучший конкурентный формат — фильмы по эмодзи: vcwJ87mDrrQ 1.29 млн, 11AHsDLOnZM 460 тыс.; наш XLSwPFozOQ8 1 329 (1.43).
+Evidence: https://youtu.be/vcwJ87mDrrQ, https://youtu.be/11AHsDLOnZM, https://youtu.be/XLSwPFozOQ8
 
 ## What works on this channel now
-- 2KxjfdGiTiw (флаги) 7 483 просм., удержание 76%, +26 подписчиков — выброс типа «10 флагов».
-- XLSwPFozOQ8 «Adivina la película con emojis» 1 325 (1.45), 2EPu1yJ_8uw «Completa el refrán» 1 206 (1.32).
-- Паттерн: «10 из 10, почти никто не угадывает» + визуальный ряд (флаги/эмодзи/логотипы).
+- Флаги: 2KxjfdGiTiw «¿Reconoces estas 10 banderas?» — 7 484 просм., 8.06× медианы, 45 с среднего просмотра при 76% удержания; других флаг-квизов ещё нет.
+- Эмодзи/орфография: xHt7uI_5tSA «¿Lleva tilde o no?» 1 407 (1.52), XLSwPFozOQ8 фильмы по эмодзи 1 329 (1.43), a2_KaxDzsLI принцессы 1 249, 2EPu1yJ_8uw refranes 1 233.
+- Паттерн: «10 вопросов, последняя почти никому не даётся» + визуальная загадка; у конкурентов эмодзи-квизы по фильмам собирают 330 тыс.–1.3 млн (vcwJ87mDrrQ).
 
 ## What does not work
-- Монеты/страны: iKKYxweiyfY «¿De qué país es cada moneda?» 692 (0.76); музыка nrKyCWum-tk 727 (0.79) — ниже медианы.
-- Старые английские лонги (BVLpOi9lg6U 3, CGT9P5U9KC8 7) — остановлены 2026-12-14.
+- Лингвистические/кулинарные квизы ниже медианы: BZptnphCQpE «femenino de estas palabras» 727 (0.78), shhpWOh9q3s «platos» 767 (0.83), iKKYxweiyfY «monedas» 965 (1.04).
+- Английские лонги по делам ФБР остановлены владельцем 14.12 — последние (BVLpOi9lg6U 3 просм., 4haDQ1fYDzQ 0) подтверждают решение.
 
 ## Fix
-Сменить название/описание/ключевые слова канала на испанский quiz (убрать true-crime позиционирование) — решение владельца.
+Продолжать серию флагов (одна точка роста с 8× медианы) и убрать из ротации лингвистические квизы «femenino» и «platos» (0.78–0.83).
