@@ -1,4 +1,4 @@
-# FIX FIRST — automatic health check of this channel (2026-12-21)
+# FIX FIRST — automatic health check of this channel (2026-12-22)
 Do these BEFORE anything else in this run; say in the run report what you fixed.
 - Shorts keep stacking 3+ text blocks (title + subtitles + caption). Keep ONE caption line + at most a small title.
 - Packaging keeps scoring <= 5/10. Before rendering, write 5 titles (known name or concrete stake first, <= 60 chars) and pick by the niche outliers in ideas/next.md; thumbnail = one subject + 2-4 huge words.
@@ -264,18 +264,18 @@ approved BEFORE the script is recorded, and the video is built to deliver exactl
 
 ## PROVEN THIS MONTH — long videos of small channels that won in this niche (auto, YouTube API)
 views | minutes | channel (subs, channel age) | title | id
-- 1,146,396 | 118 min | Tommy G Top Videos (76,000 subs, 17 mo) | Meeting the Most Notorious Criminals in America | Tommy G | cHsYq59f4Qc
-- 904,431 | 30 min | MUVAN (5,000 subs, 3 mo) | Almanya'nın Konuştuğu Belgesel: Daltonlar Avrupa'yı Nasıl Ele Geçirdi? | oVu45nDmMQ4
-- 779,929 | 23 min | 16BarsDeep (40,800 subs, 11 mo) | The Game Had Dr. Dre, 50 Cent and Millions. How Did It End Like This? | 9SBYjmwS-50
-- 678,002 | 63 min | Secret of Soul Love (12,200 subs, 2 mo) | "Find Her. She's Mine!" - A Waitress Saved the Mafia King, Now He Owns Her | 6Yqzxwy5GAM
-- 658,182 | 14 min | World Files Global (921 subs, 2 mo) | How One Wedding Photo Exposed a $20B Cartel | tLdAYmV7hFU
-- 589,564 | 66 min | Crónicas del Chapo (7,540 subs, 16 mo) | Cayó el CAPO que DESAFIÓ al CHAPO: ¿QUIÉN se QUEDA con SINALOA? | Documental | xC1fSvu__rU
-- 508,645 | 22 min | Fourth & Felony (1,960 subs, 1 mo) | How an Olympic Snowboarder Became the FBI's Most Wanted Man | HaZqa31hR6I
-- 506,894 | 16 min | Myth Decode (1,880 subs, 5 mo) | What Do Mobsters Actually Do All Day, At Every Level | xbKidFx_DjQ
-- 495,046 | 42 min | Ink & Ash (2,350 subs, 16 mo) | Baby Face Nelson (1934): The Bloodiest FBI Gunfight in History | JmAjLnSmA7w
-- 379,818 | 53 min | Apellidos Malditos  (31,400 subs, 16 mo) | Así VIVE DON NETO, el Último FUNDADOR del CÁRTEL de GUADALAJARA: LIBRE Tras 40 AÑOS y en CAPTURA | pkbxTMXkLfo
-- 365,128 | 27 min | AU Crimes (5,950 subs, 2 mo) | These Australian Bikies Thought That They Were Going to Survive Their First Month Incarcerated | onJdC6XbMzw
-- 364,589 | 13 min | DOCUMENTALES DEL NARCO (546 subs, 1 mo) | IVÁN ARCHIVALDO: el ÚLTIMO CHAPITO que sigue libre | Cómo se fue quedando SOLO | I2uUCgKpJGk
-- 361,307 | 12 min | Wolfsight (605 subs, 1 mo) | The Gang That Blew Up a German ATM Every Day | iG91vxoyhBc
-- 331,563 | 19 min | Narco Dossier 🅥 (8,040 subs, 11 mo) | When a Biker Club That Refused to Pay Got Green-Lit by the Mexican Mafia: The Mongols | 5l0wRimWfeg
-- 1,360,040 | 21 min | Adam Wienckowski (4,260 subs, 42 mo) | How a College Football Star Became FBI’s Most Wanted | Y36C82dkvKs
+- 1,203,365 | 118 min | Tommy G Top Videos (76,300 subs, 17 mo) | Meeting the Most Notorious Criminals in America | Tommy G | cHsYq59f4Qc
+- 909,766 | 30 min | MUVAN (5,090 subs, 3 mo) | Almanya'nın Konuştuğu Belgesel: Daltonlar Avrupa'yı Nasıl Ele Geçirdi? | oVu45nDmMQ4
+- 718,559 | 14 min | World Files Global (1,030 subs, 2 mo) | How One Wedding Photo Exposed a $20B Cartel | tLdAYmV7hFU
+- 698,400 | 63 min | Secret of Soul Love (12,500 subs, 2 mo) | "Find Her. She's Mine!" - A Waitress Saved the Mafia King, Now He Owns Her | 6Yqzxwy5GAM
+- 663,087 | 26 min | Gunsmoke & Gin (3,470 subs, 3 mo) | The Real Death of Bonnie and Clyde Was Worse Than the Movie | Uz315vww3zI
+- 590,415 | 66 min | Crónicas del Chapo (7,540 subs, 17 mo) | Cayó el CAPO que DESAFIÓ al CHAPO: ¿QUIÉN se QUEDA con SINALOA? | Documental | xC1fSvu__rU
+- 540,693 | 42 min | Ink & Ash (2,580 subs, 16 mo) | Baby Face Nelson (1934): The Bloodiest FBI Gunfight in History | JmAjLnSmA7w
+- 513,822 | 22 min | Fourth & Felony (1,980 subs, 1 mo) | How an Olympic Snowboarder Became the FBI's Most Wanted Man | HaZqa31hR6I
+- 508,578 | 16 min | Myth Decode (1,920 subs, 5 mo) | What Do Mobsters Actually Do All Day, At Every Level | xbKidFx_DjQ
+- 437,122 | 17 min | Scene Zero Comms (3,300 subs, 1 mo) | The Galante Hit at Joe and Mary's (Reconstructed in 3D): How the Bonanno Boss Died at Lunch | 6N7AK5UHQ7s
+- 382,772 | 53 min | Apellidos Malditos  (31,500 subs, 16 mo) | Así VIVE DON NETO, el Último FUNDADOR del CÁRTEL de GUADALAJARA: LIBRE Tras 40 AÑOS y en CAPTURA | pkbxTMXkLfo
+- 368,895 | 27 min | AU Crimes (6,000 subs, 2 mo) | These Australian Bikies Thought That They Were Going to Survive Their First Month Incarcerated | onJdC6XbMzw
+- 366,293 | 13 min | DOCUMENTALES DEL NARCO (560 subs, 1 mo) | IVÁN ARCHIVALDO: el ÚLTIMO CHAPITO que sigue libre | Cómo se fue quedando SOLO | I2uUCgKpJGk
+- 291,615 | 72 min | Filmi Mission (76,000 subs, 14 mo) | Is Admi Ne Apni Gang Bna Kr Sabhi Gangster Ko Khtm kr Dya ( Tulsa King Explanation In Hindi/Urdu ) | TYZhx2JAouA
+- 862,800 | 27 min | Rogue Fugitive (67,200 subs, 25 mo) | Cartel Escorts Ram Cops To Protect $600k Meth Shipment | DcVNJDQSsaU

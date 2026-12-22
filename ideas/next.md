@@ -1,4 +1,4 @@
-# Ideas for today — 2026-12-21
+# Ideas for today — 2026-12-22
 
 Written automatically by the analytics dashboard. Verdict: С 14.12 канал — испанские квиз-Shorts: стабильно 0.8–1.5× медианы 928 (≈1 000–1 400 просм. на ролик), единственный выброс — флаги 2KxjfdGiTiw 7 484 просм. (score 8.06, удержание 76%).
 
