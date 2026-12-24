@@ -1,45 +1,45 @@
-# Ideas for today — 2026-12-23
+# Ideas for today — 2026-12-24
 
-Written automatically by the analytics dashboard. Verdict: С 14.12 канал — испанские квиз-Shorts: стабильно 0.8–1.5× медианы 928 (≈1 000–1 400 просм. на ролик), единственный выброс — флаги 2KxjfdGiTiw 7 484 просм. (score 8.06, удержание 76%).
+Written automatically by the analytics dashboard. Verdict: Испанские квиз-Shorts после перехода 14.12 держатся около медианы 990 (диапазон 701–1 784), единственный всплеск — флаги 2KxjfdGiTiw 7 493 (score 7.57); Shorts дают 47 768 просм. за 28 дн.
 
-## 20261215-coldwarrant-1 · P1 · short
-**¿Reconoces estas 10 banderas de Europa? Solo un genio acierta todas #quiz #banderas #trivia**
+## 20261224-coldwarrant-1 · P1 · short
+**Adivina la canción navideña por emojis: ¿aciertas las 10? #quiz #navidad #emojis**
 
-Why: Единственный флаг-квиз 2KxjfdGiTiw дал 7 484 просм. (8.06×) — следующий выпуск серии; идея сохранена со вчера.
-Evidence: https://youtu.be/2KxjfdGiTiw
+Why: Конкуренты в сезоне: Mr. Quiz «Adivina 16 canciones navideñas» kVrWIvvsZdc 70 675, Chiko Quiz «canción navideña por emojis» wuEJT9HHXsw 66 758; сегодня 24.12 — окно закрывается за 1–2 дня.
+Evidence: https://youtu.be/kVrWIvvsZdc, https://youtu.be/wuEJT9HHXsw, https://youtu.be/XLSwPFozOQ8
 
-## 20261218-coldwarrant-2 · P1 · short
-**¿Reconoces estas 10 banderas de Latinoamérica? Solo un genio acierta todas #quiz #banderas**
-
-Why: Та же серия флагов (2KxjfdGiTiw 7 484 просм.), аудитория на испанском — латиноамериканские флаги ближе зрителю; идея сохранена.
-Evidence: https://youtu.be/2KxjfdGiTiw
-
-## 20261221-coldwarrant-3 · P2 · short
+## 20261221-coldwarrant-3 · P1 · short
 **¿Reconoces estas 10 banderas con la mitad tapada? Solo un experto acierta #quiz #banderas #trivia**
 
-Why: Склейка двух рабочих механик: флаги (2KxjfdGiTiw 7 484) + «marcas con medio logo» (l0KCeg83PKk 1 203, 1.30).
+Why: Флаги — лучший формат канала (2KxjfdGiTiw 7 493, score 7.57); полу-закрытые флаги — новая вариация без повтора.
 Evidence: https://youtu.be/2KxjfdGiTiw, https://youtu.be/l0KCeg83PKk
+
+## 20261221-coldwarrant-5 · P2 · short
+**Adivina la película por los emojis (nivel difícil): ¿aciertas las 10? #quiz #peliculas #emojis**
+
+Why: Эмодзи-фильмы стабильно ~1 400 (XLSwPFozOQ8); у конкурентов Maco Quiz «Adivina la película por los emojis» m9ZvwETjWqk 361 002, VwRIrSmTETo 461 510.
+Evidence: https://youtu.be/XLSwPFozOQ8
 
 ## 20261221-coldwarrant-4 · P2 · short
 **Adivina el personaje de dibujos animados con emojis: ¿aciertas los 10? #quiz #dibujos #emojis**
 
-Why: Конкуренты: «Adivina el PERSONAJE DE LA PELÍCULA con EMOJIS» 422 тыс. (VwRIrSmTETo), «15 PERSONAJES por EMOJIS» 690 тыс. (OVPj4hVM2_8); наши эмодзи-квизы 1 025–1 329.
+Why: Конкурент RastroQuiz «15 personajes por emojis» OVPj4hVM2_8 — 702 815 просм.; наши princesas a2_KaxDzsLI 1 276.
 Evidence: https://youtu.be/VwRIrSmTETo, https://youtu.be/OVPj4hVM2_8, https://youtu.be/XLSwPFozOQ8
 
-## 20261221-coldwarrant-5 · P3 · short
-**Adivina la película por los emojis (nivel difícil): ¿aciertas las 10? #quiz #peliculas #emojis**
+## 20261224-coldwarrant-5 · P3 · short
+**«Feliz Navidad» en 10 idiomas: ¿reconoces todos? #quiz #idiomas #navidad**
 
-Why: Лучший конкурентный формат — фильмы по эмодзи: vcwJ87mDrrQ 1.29 млн, 11AHsDLOnZM 460 тыс.; наш XLSwPFozOQ8 1 329 (1.43).
-Evidence: https://youtu.be/vcwJ87mDrrQ, https://youtu.be/11AHsDLOnZM, https://youtu.be/XLSwPFozOQ8
+Why: Iu3zu5UB0rs «Gracias en 10 idiomas» — 1 784 просм. (1.8), второй результат канала после флагов; сезонная версия.
+Evidence: https://youtu.be/Iu3zu5UB0rs
 
 ## What works on this channel now
-- Флаги: 2KxjfdGiTiw «¿Reconoces estas 10 banderas?» — 7 484 просм., 8.06× медианы, 45 с среднего просмотра при 76% удержания; других флаг-квизов ещё нет.
-- Эмодзи/орфография: xHt7uI_5tSA «¿Lleva tilde o no?» 1 407 (1.52), XLSwPFozOQ8 фильмы по эмодзи 1 329 (1.43), a2_KaxDzsLI принцессы 1 249, 2EPu1yJ_8uw refranes 1 233.
-- Паттерн: «10 вопросов, последняя почти никому не даётся» + визуальная загадка; у конкурентов эмодзи-квизы по фильмам собирают 330 тыс.–1.3 млн (vcwJ87mDrrQ).
+- Флаги: 2KxjfdGiTiw «¿Reconoces estas 10 banderas?» 7 493 (7.57, удержание 76%).
+- Эмодзи-квизы: XLSwPFozOQ8 (películas) 1 382, a2_KaxDzsLI (princesas) 1 276, XfLlHrFRw38 (series) 1 040; языки Iu3zu5UB0rs «Gracias en 10 idiomas» 1 784 (1.8); ortografía xHt7uI_5tSA 1 457.
+- Паттерн: ровно 10 вопросов + «Solo un genio/experto acierta» в заголовке; 54–60 с.
 
 ## What does not work
-- Лингвистические/кулинарные квизы ниже медианы: BZptnphCQpE «femenino de estas palabras» 727 (0.78), shhpWOh9q3s «platos» 767 (0.83), iKKYxweiyfY «monedas» 965 (1.04).
-- Английские лонги по делам ФБР остановлены владельцем 14.12 — последние (BVLpOi9lg6U 3 просм., 4haDQ1fYDzQ 0) подтверждают решение.
+- Квизы про еду: shhpWOh9q3s 780, yKHUyqMbUTw 701 — нижние в серии (последние три «comida/платos»: 780, 701 — ниже медианы).
+- Старые английские crime-Shorts: 20+ роликов в диапазоне 121–1 045, среднее ниже квиза; производство остановлено 14.12.
 
 ## Fix
-Продолжать серию флагов (одна точка роста с 8× медианы) и убрать из ротации лингвистические квизы «femenino» и «platos» (0.78–0.83).
+Убрать еду из ротации (701–780) и повторять флаги/эмодзи/языки; закрепить в профиле испанское описание квиза.
