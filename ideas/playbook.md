@@ -3,26 +3,26 @@
 Written by the analytics dashboard from the best competitor and own videos (hooks, titles, thumbnails, retention). Follow it unless it conflicts with this channel's rules.
 
 ## Length
-Канал с 2026-12-14 — только испанские квиз-Shorts (long остановлены решением владельца). Наш лучший 2KxjfdGiTiw: 60 с, 7 484 просм., средний просмотр 45 с (76,3% досмотра) при медиане канала 916; остальные топ-Shorts 18–38 с средних просмотров, 53–70% досмотра (8B4jCKgyuqY, uSP20LuHyKc, XLSwPFozOQ8). Рекомендация: 45–60 с квиз с 10 пунктами. Конкуренты-квизы длинные (WhizQuizz vcwJ87mDrrQ 554 с, 1,26 млн; Adivina Chika JQg6ujpo2yY 768 с, 772 тыс.) — как справка, long не планируется.
+Канал теперь — только испанские квиз-Shorts (с 2026-12-14), long нет. Лучший свой — ровно 60 с (2KxjfdGiTiw: 7 494 просм., удержание 76%), остальные 54 с — 1 879–2 354 просм.; медиана short 1 006. Конкуренты — эмодзи-квизы 7–20 мин (421–1225 с, 439k–725k) для справки, но формата long у нас нет. Бренд-правило про обвинения (allegation framing) относится к прежним английским делам и к квизам не применяется.
 
 ## Pacing
-Правила за 2–3 с → пункты 3–4 с каждый с обратным отсчётом (7 с у JQg6ujpo2yY) → ответ раскрывается следом → в конце счёт («solo un genio…»); 10 пунктов в 60 с.
+Конкуренты: вопрос → пауза на ответ → ответ → следующий, без вступления; у нас 10 вопросов за 54–60 с, три уровня сложности — самый длинный (60 с) выигрывает за счёт высокого удержания.
 
 ## Hooks (first 10 s)
-- ЧЕЛЛЕНДЖ С ЛИМИТОМ (конкурент Adivina Chika JQg6ujpo2yY: «Tienes 7 segundos…»; hook = правила: «Can you guess… using only emojis? You will have 7 seconds»). Пример: «¿Reconoces estas 10 banderas en 7 segundos cada una? Solo un genio acierta todas.»
-- ПРЕТЕНЗИЯ НА ИСКЛЮЧИТЕЛЬНОСТЬ (наш 2KxjfdGiTiw: «Solo un genio acierta todas»). Пример: «[N]% falla en la número 7. ¿Y tú? — процент брать из реальной статистики канала.» — процент подтверждать данными канала, не выдумывать.
-- ПЕРВЫЙ ПУНКТ СРАЗУ БЕЗ ПРИВЕТСТВИЯ (WhizQuizz: «Can you guess the most famous movies of 2026… Number one…»). Пример: «Número uno: 🎅💰🎄. ¿Qué película es?»
+- Вызов с порогом (победитель «Solo un genio acierta todas»). Пример: «Solo el 1% adivina las 10 banderas. ¿Tú puedes?»
+- Первый вопрос сразу с таймером/уровнем: «Nivel fácil… 3, 2, 1». Пример: «Fácil: ¿qué país es este? Tienes 3 segundos.»
+- Тайна эмодзи: показать 2–3 эмодзи и спросить, кто это (формат конкурентов: «Adivina el personaje con emojis»). Пример: «🎩 + 🕷️ ¿Quién es? Si lo sabes en 2 segundos, eres de nivel experto.»
 
 ## Title formulas
-- ЧИСЛО + «ТОЛЬКО ГЕНИЙ» (наш лучший 2KxjfdGiTiw): «¿Reconoces estas 10 banderas? Solo un genio acierta todas #quiz». Пример: «¿Reconoces estas 10 marcas de maquillaje? Solo un experto acierta todas».
-- ЭМОДЗИ-ЗАГАДКА (оба конкурента с миллионом/770 тыс.: «Guess The MOVIE by Emoji?», «ADIVINA EL PAYASO POR LOS EMOJIS»). Пример: «Adivina la película por los emojis 🎅💰🎄 | Quiz 2026».
-- ГОД + ЖАНР (WhizQuizz «Movie Quiz 2026»). Пример: «Quiz de marcas 2026: ¿cuántas reconoces sin ver el logo?»
+- «¿Reconoces estas 10 [X]? Solo un genio acierta todas #quiz» (7 494). Пример: «¿Reconoces estas 10 marcas de maquillaje? Solo un genio acierta todas».
+- «Adivina [объект] por EMOJIS» + имена/цифры (718 656, 725 417). Пример: «Adivina 10 MARCAS por emojis 😱».
+- «¿Sabes el [правильный] …? El nivel experto confunde a todos» (2 354). Пример: «¿Sabes el plural correcto? El nivel experto confunde a todos».
 
 ## Thumbnails
-- Верхняя красная полоса с 2–3 словами капсом, одно слово жёлтым («GUESS THE MOVIE», «ADIVINA EL PAYASO») + 3 крупных эмодзи/объекта в ряд на синем/фиолетовом градиенте — самая стабильная схема 1,26 млн и 772 тыс. просмотров.
-- Число и сложность прямо в кадре (наш 2KxjfdGiTiw: список «Fácil / Medio / Difícil», флаг Канады, «QUIZ DE BANDERAS»): флаг/объект один крупный в центре вместо мелкого списка.
-- Не использовать лица людей и разрушительную эстетику: в этой нише выигрывают мультяшные эмодзи/предметы, текст крупнее объектов; английские обложки true-crime (Cosby, Cleveland) к квизам не относятся.
+- Красная полоса сверху с белым/жёлтым капсом «ADIVINA EL PERSONAJE» — у всех трёх топ-обложек конкурентов.
+- Под ней 2–3 крупных чётких иконки/эмодзи на фиолетово-синем фоне с лучами, между ними «+» или стрелка; без мелкого текста.
+- Сетка 3×5 с подписями или персонаж крупным планом у лидеров; у нас — маленькая карточка по центру на размытом фоне, большой пустой участок (избегать).
 
 ## Avoid
-- Мелкий список уровней на горизонтально-вертикальной обложке: наш 2KxjfdGiTiw держит 76% досмотра, но обложка с «Fácil/Medio/Difícil» читается хуже, чем 3 крупных эмодзи у конкурентов.
-- Старые English true-crime Shorts: 8B4jCKgyuqY (1 375 просм.), gXmwOgVb-zI (16 просм.) — после решения 2026-12-14 канал не должен смешивать форматы. Если true-crime всё же вернётся — только рамка «обвиняется/alleged» и без вывода вины до приговора.
+- Центральная маленькая карточка на размытом фоне вместо крупных эмодзи/флага — контент занимает ~30% кадра.
+- Нет голосового хука (hook = None во всех трёх) — победители озвучивают вызов в первой секунде.
