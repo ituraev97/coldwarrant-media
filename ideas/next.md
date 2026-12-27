@@ -1,45 +1,45 @@
-# Ideas for today — 2026-12-26
+# Ideas for today — 2026-12-27
 
-Written automatically by the analytics dashboard. Verdict: Испанские квиз-Shorts после смены ниши: 21 Short за 7 дней = 19 838 просм., медиана 1 006; три последних орфографических квиза (xHt7uI_5tSA 1 457, BZptnphCQpE 1 260, wy9zIG9uee8 1 078) все выше медианы, выброс 2KxjfdGiTiw «10 banderas» — 7 494 (7.45×, удержание 76%).
-
-## 20261226-coldwarrant-1 · P1 · short
-**¿Junto o separado? 10 casos de ortografía que confunden a todos #quiz #ortografia #español**
-
-Why: Орфография — 3 из 3 последних выше медианы 1 006: xHt7uI_5tSA 1 457, BZptnphCQpE 1 260, wy9zIG9uee8 1 078; ортография (B/V, tilde, femenino) уже сделана — берём новый подтип.
-Evidence: https://youtu.be/xHt7uI_5tSA, https://youtu.be/BZptnphCQpE, https://youtu.be/wy9zIG9uee8
+Written automatically by the analytics dashboard. Verdict: 4 150 подписчиков, медиана Shorts 1 006 (испанские квизы): язык/орфография и «в N языках» держатся на 1 000–2 241, выброс 2KxjfdGiTiw (флаги) — 7 493, но три квиза за неделю провалились (5, 28, 54 просм.).
 
 ## 20261225-coldwarrant-1 · P1 · short
 **«Feliz Año Nuevo» en 10 idiomas: ¿reconoces todos? #quiz #idiomas #añonuevo**
 
-Why: На 31.12 «Feliz Año Nuevo» в 10 языках — сезонный вариант формата «слово на N языках»: Iu3zu5UB0rs «Gracias en 10 idiomas» 1 878 (60.7% удержания); публиковать 28–31.12.
-Evidence: https://youtu.be/Iu3zu5UB0rs, https://youtu.be/BZptnphCQpE
+Why: Формат «Gracias» en 10 идиомах — Iu3zu5UB0rs 1 879; выход к 31.12.
+Evidence: https://youtu.be/Iu3zu5UB0rs
+
+## 20261227-coldwarrant-2 · P1 · short
+**¿Masculino o femenino? 10 palabras que confunden a todos #quiz #gramatica #español**
+
+Why: Языковые квизы лидируют: plural mji8Logg5GY 2 241 и femenino BZptnphCQpE 1 263.
+Evidence: https://youtu.be/mji8Logg5GY, https://youtu.be/BZptnphCQpE
 
 ## 20261221-coldwarrant-3 · P1 · short
 **¿Reconoces estas 10 banderas con la mitad tapada? Solo un experto acierta #quiz #banderas**
 
-Why: 2KxjfdGiTiw «10 banderas» — 7 494 просм. (7.45×, 76% удержания); единственный образец типа — повторить с вариацией (половина закрыта), но не более 1 флаговой серии в 3 дня.
+Why: Флаги — главный выброс канала: 2KxjfdGiTiw 7 493 просм. (удержание 76%, +26 подписчиков).
 Evidence: https://youtu.be/2KxjfdGiTiw
 
-## 20261226-coldwarrant-4 · P2 · short
-**Adivina el videojuego con emojis: ¿aciertas las 10? #quiz #videojuegos #emojis**
+## 20261226-coldwarrant-1 · P2 · short
+**¿Junto o separado? 10 casos de ortografía que confunden a todos #quiz #ortografia #español**
 
-Why: Конкуренты: Super Quiz «Adivina el VIDEOJUEGO por los Emojis» 236 527 просм. (05.12), Maco Quiz «PELÍCULA con EMOJIS» 482 448; у нас emoji-квизы: XLSwPFozOQ8 1 382, XfLlHrFRw38 1 041.
-Evidence: https://youtu.be/pglN6Ixkt3I, https://youtu.be/VwRIrSmTETo, https://youtu.be/XLSwPFozOQ8
+Why: Орфография: xHt7uI_5tSA 1 457, BZptnphCQpE 1 263.
+Evidence: https://youtu.be/xHt7uI_5tSA
 
-## 20261225-coldwarrant-4 · P2 · short
+## 20261225-coldwarrant-4 · P3 · short
 **¿Qué signo del zodiaco es cada famoso? ¿Aciertas las 10? #quiz #zodiaco**
 
-Why: 3uayeqFyMXg «¿Qué signo del zodiaco es cada fecha?» 1 438 (1.43) — выше медианы; новогодний пик интереса к гороскопам, вариант с famosos.
+Why: Зодиак по датам — 3uayeqFyMXg 1 438 (1.43).
 Evidence: https://youtu.be/3uayeqFyMXg
 
 ## What works on this channel now
-- Флаги: 2KxjfdGiTiw 7 494 (score 7.45, 45 с, +26 подписчиков); XL5k94CA2z8 «país de cada marca de coches» 1 137.
-- Орфография/язык: xHt7uI_5tSA 1 457, BZptnphCQpE 1 260, Iu3zu5UB0rs «Gracias en 10 idiomas» 1 878 (удержание 60.7%).
-- Эмодзи-квизы по фильмам/сериалам: XLSwPFozOQ8 1 382 (64% удержания), XfLlHrFRw38 1 041.
+- mji8Logg5GY «¿Sabes el plural correcto?» — 2 241 просм., score 2.23, hot 2.23; BZptnphCQpE «femenino de estas palabras» 1 263; xHt7uI_5tSA «¿Lleva tilde o no?» 1 457.
+- Iu3zu5UB0rs «Gracias» en 10 idiomas — 1 879 (1.87); iKKYxweiyfY монеты 1 266; 2KxjfdGiTiw флаги 7 493 (удержание 76%, +26 подписчиков).
+- 3uayeqFyMXg зодиак по датам — 1 438 (1.43). Паттерн: короткие проверяемые вопросы про язык/символы, «последняя почти никто не знает».
 
 ## What does not work
-- Тело/животные/космос: JYo_5K3DphM «cuerpo humano» 26 (0.03), fX1L2kEjAx4 животные 708 (0.7), MEiFjxBXsK4 космос 594 (0.59 за 2 ч).
-- yimSj2PYjXw «cantantes de cada país» — 3 просм. за 12 ч; тип «география/страны» без знакомых символов (KA-6wts-epw столицы 635, 0.63).
+- yimSj2PYjXw «¿De qué país es cada cantante?» — 5 просм.; JYo_5K3DphM «cuerpo humano» — 28; 94GPT3kUXsw «¿Quién inventó cada cosa?» — 54.
+- Квизы про места/марки: MTGGkn3MQHY 1 057, yKHUyqMbUTw 895, tp-BlZOhf5U Disney-emoji 770 — около или ниже медианы.
 
 ## Fix
-Выкинуть из банка «cuerpo humano» и «cantantes de cada país»; удвоить долю орфографии и флагов; обновить competitor_keywords (всё ещё cartel/mafia/crime).
+Остановить темы «певцы/изобретатели/тело человека» (5–54 просм.).
