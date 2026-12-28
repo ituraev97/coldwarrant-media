@@ -1,4 +1,4 @@
-# FIX FIRST — automatic health check of this channel (2026-12-27)
+# FIX FIRST — automatic health check of this channel (2026-12-28)
 Do these BEFORE anything else in this run; say in the run report what you fixed.
 - Shorts keep stacking 3+ text blocks (title + subtitles + caption). Keep ONE caption line + at most a small title.
 - Packaging keeps scoring <= 5/10. Before rendering, write 5 titles (known name or concrete stake first, <= 60 chars) and pick by the niche outliers in ideas/next.md; thumbnail = one subject + 2-4 huge words.
@@ -264,18 +264,18 @@ approved BEFORE the script is recorded, and the video is built to deliver exactl
 
 ## PROVEN THIS MONTH — long videos of small channels that won in this niche (auto, YouTube API)
 views | minutes | channel (subs, channel age) | title | id
-- 1,322,223 | 118 min | Tommy G Top Videos (76,900 subs, 17 mo) | Meeting the Most Notorious Criminals in America | Tommy G | cHsYq59f4Qc
-- 926,877 | 16 min | Fin Films (1,000 subs, 2 mo) | Why El Chapo Can Never Escape This Prison | llWJEPIFckM
-- 905,765 | 14 min | World Files Global (1,410 subs, 2 mo) | How One Wedding Photo Exposed a $20B Cartel | tLdAYmV7hFU
-- 894,408 | 96 min | GoreHound Cinema (41,100 subs, 10 mo) | This $12M Inheritance Sparked Capturing Mexican Cartel Boss! Can They Live?! | jWoHNq7nTSI
-- 809,003 | 42 min | Ink & Ash (3,880 subs, 17 mo) | Baby Face Nelson (1934): The Bloodiest FBI Gunfight in History | JmAjLnSmA7w
-- 804,748 | 26 min | Gunsmoke & Gin (4,290 subs, 3 mo) | The Real Death of Bonnie and Clyde Was Worse Than the Movie | Uz315vww3zI
-- 534,126 | 22 min | Fourth & Felony (2,090 subs, 1 mo) | How an Olympic Snowboarder Became the FBI's Most Wanted Man | HaZqa31hR6I
-- 507,511 | 10 min | ArcVox (834 subs, 4 mo) | How Bhai Thakur Became An Underworld Mafia? | True Crime Documentry | 2D Animation  | tCmbj4d_Dqw
-- 506,205 | 16 min | Madson Brief (19,200 subs, 9 mo) | Nigerian Bandits Kidnapped an American — SEAL Team 6 MASSACRED Them | LlOgsPrwuVo
-- 447,830 | 17 min | Scene Zero Comms (3,940 subs, 2 mo) | The Galante Hit at Joe and Mary's (Reconstructed in 3D): How the Bonanno Boss Died at Lunch? | 6N7AK5UHQ7s
-- 445,497 | 31 min | The Mob Files (2,010 subs, 7 mo) | 10 Mafia Bodies Found Where No One Expected | O8s5QduzExw
-- 401,341 | 12 min | Wolfsight (731 subs, 1 mo) | The Gang That Blew Up a German ATM Every Day | iG91vxoyhBc
-- 372,102 | 13 min | DOCUMENTALES DEL NARCO (590 subs, 1 mo) | IVÁN ARCHIVALDO: el ÚLTIMO CHAPITO que sigue libre | Cómo se fue quedando SOLO | I2uUCgKpJGk
-- 327,912 | 16 min | Turf Maps (2,000 subs, 1 mo) | The Mexican Mafia VS Nuestra Familia Prison War (Mapped) | bQ6n4FC43DU
-- 2,126,172 | 69 min | ASK Verse (63,600 subs, 38 mo) | 【FULL Movie】Isabella | I Saved the Mafia King, Now He's Mine | rjQ7Qx1sz7Q
+- 1,339,211 | 118 min | Tommy G Top Videos (77,200 subs, 17 mo) | Meeting the Most Notorious Criminals in America | Tommy G | cHsYq59f4Qc
+- 948,108 | 14 min | World Files Global (1,480 subs, 2 mo) | How One Wedding Photo Exposed a $20B Cartel | tLdAYmV7hFU
+- 931,259 | 16 min | Fin Films (1,010 subs, 2 mo) | Why El Chapo Can Never Escape This Prison | llWJEPIFckM
+- 931,136 | 96 min | GoreHound Cinema (41,300 subs, 10 mo) | This $12M Inheritance Sparked Capturing Mexican Cartel Boss! Can They Live?! | jWoHNq7nTSI
+- 851,934 | 42 min | Ink & Ash (4,070 subs, 17 mo) | Baby Face Nelson (1934): The Bloodiest FBI Gunfight in History | JmAjLnSmA7w
+- 836,835 | 26 min | Gunsmoke & Gin (4,440 subs, 3 mo) | The Real Death of Bonnie and Clyde Was Worse Than the Movie | Uz315vww3zI
+- 537,575 | 22 min | Fourth & Felony (2,110 subs, 1 mo) | How an Olympic Snowboarder Became the FBI's Most Wanted Man | HaZqa31hR6I
+- 536,721 | 10 min | ArcVox (866 subs, 4 mo) | How Bhai Thakur Became An Underworld Mafia? | True Crime Documentry | 2D Animation  | tCmbj4d_Dqw
+- 510,052 | 16 min | Madson Brief (19,300 subs, 9 mo) | Nigerian Bandits Kidnapped an American — SEAL Team 6 MASSACRED Them | LlOgsPrwuVo
+- 451,452 | 31 min | The Mob Files (2,020 subs, 7 mo) | 10 Mafia Bodies Found Where No One Expected | O8s5QduzExw
+- 448,843 | 17 min | Scene Zero Comms (4,120 subs, 2 mo) | The Galante Hit at Joe and Mary's (Reconstructed in 3D): How the Bonanno Boss Died at Lunch? | 6N7AK5UHQ7s
+- 411,112 | 12 min | Wolfsight (735 subs, 1 mo) | The Gang That Blew Up a German ATM Every Day | iG91vxoyhBc
+- 373,874 | 13 min | DOCUMENTALES DEL NARCO (599 subs, 1 mo) | IVÁN ARCHIVALDO: el ÚLTIMO CHAPITO que sigue libre | Cómo se fue quedando SOLO | I2uUCgKpJGk
+- 343,254 | 16 min | Turf Maps (2,320 subs, 1 mo) | The Mexican Mafia VS Nuestra Familia Prison War (Mapped) | bQ6n4FC43DU
+- 333,480 | 75 min | Apellidos Malditos  (32,400 subs, 16 mo) | La LUJOSA vida de EMMA CORONEL: de REINA de BELLEZA a PRESA en EE. UU. (y cómo vive HOY) | vSBzdCKGRXQ
