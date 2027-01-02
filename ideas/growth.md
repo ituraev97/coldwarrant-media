@@ -1,4 +1,4 @@
-# FIX FIRST — automatic health check of this channel (2027-01-01)
+# FIX FIRST — automatic health check of this channel (2027-01-02)
 Do these BEFORE anything else in this run; say in the run report what you fixed.
 - Shorts keep stacking 3+ text blocks (title + subtitles + caption). Keep ONE caption line + at most a small title.
 - Packaging keeps scoring <= 5/10. Before rendering, write 5 titles (known name or concrete stake first, <= 60 chars) and pick by the niche outliers in ideas/next.md; thumbnail = one subject + 2-4 huge words.
@@ -264,18 +264,18 @@ approved BEFORE the script is recorded, and the video is built to deliver exactl
 
 ## PROVEN THIS MONTH — long videos of small channels that won in this niche (auto, YouTube API)
 views | minutes | channel (subs, channel age) | title | id
-- 1,398,223 | 118 min | Tommy G Top Videos (77,700 subs, 17 mo) | Meeting the Most Notorious Criminals in America | Tommy G | cHsYq59f4Qc
-- 1,076,671 | 14 min | World Files Global (1,970 subs, 2 mo) | How One Wedding Photo Exposed a $20B Cartel | tLdAYmV7hFU
-- 1,001,069 | 96 min | GoreHound Cinema (42,100 subs, 10 mo) | This $12M Inheritance Sparked Capturing Mexican Cartel Boss! Can They Live?! | jWoHNq7nTSI
-- 953,876 | 42 min | Ink & Ash (4,520 subs, 17 mo) | Baby Face Nelson (1934): The Bloodiest FBI Gunfight in History | JmAjLnSmA7w
-- 943,063 | 16 min | Fin Films (1,020 subs, 2 mo) | Why El Chapo Can Never Escape This Prison | llWJEPIFckM
-- 933,600 | 26 min | Gunsmoke & Gin (5,090 subs, 4 mo) | The Real Death of Bonnie and Clyde Was Worse Than the Movie | Uz315vww3zI
-- 931,574 | 22 min | AK BizzEra (974 subs, 4 mo) | How Pablo Escobar Built a Billion-Dollar cocaine Empire / Full documentary. | 3jSkJNvJxo4
-- 785,454 | 55 min | Moon Drum (11,100 subs, 1 mo) | Prison Gang Bullies the Wrong Inmate, Not Knowing He's a Special Forces Operative | NYG9WCV0O5A
-- 626,582 | 10 min | ArcVox (984 subs, 4 mo) | How Bhai Thakur Became An Underworld Mafia? | True Crime Documentry | 2D Animation  | tCmbj4d_Dqw
-- 562,987 | 22 min | Fourth & Felony (2,180 subs, 1 mo) | How an Olympic Snowboarder Became the FBI's Most Wanted Man | HaZqa31hR6I
-- 520,107 | 16 min | Madson Brief (19,400 subs, 9 mo) | Nigerian Bandits Kidnapped an American — SEAL Team 6 MASSACRED Them | LlOgsPrwuVo
-- 452,982 | 17 min | Scene Zero Comms (4,630 subs, 2 mo) | The Galante Hit at Joe and Mary's (Reconstructed in 3D): How the Bonanno Boss Died at Lunch? | 6N7AK5UHQ7s
-- 446,294 | 12 min | Wolfsight (770 subs, 2 mo) | The Gang That Blew Up a German ATM Every Day | iG91vxoyhBc
-- 407,724 | 16 min | Turf Maps (3,120 subs, 1 mo) | The Mexican Mafia VS Nuestra Familia Prison War (Mapped) | bQ6n4FC43DU
-- 381,108 | 13 min | DOCUMENTALES DEL NARCO (644 subs, 1 mo) | IVÁN ARCHIVALDO: el ÚLTIMO CHAPITO que sigue libre | Cómo se fue quedando SOLO | I2uUCgKpJGk
+- 1,410,965 | 118 min | Tommy G Top Videos (77,800 subs, 17 mo) | Meeting the Most Notorious Criminals in America | Tommy G | cHsYq59f4Qc
+- 1,112,464 | 14 min | World Files Global (2,130 subs, 2 mo) | How One Wedding Photo Exposed a $20B Cartel | tLdAYmV7hFU
+- 1,006,307 | 96 min | GoreHound Cinema (42,200 subs, 10 mo) | This $12M Inheritance Sparked Capturing Mexican Cartel Boss! Can They Live?! | jWoHNq7nTSI
+- 976,426 | 22 min | AK BizzEra (1,020 subs, 4 mo) | How Pablo Escobar Built a Billion-Dollar cocaine Empire / Full documentary. | 3jSkJNvJxo4
+- 949,279 | 26 min | Gunsmoke & Gin (5,180 subs, 4 mo) | The Real Death of Bonnie and Clyde Was Worse Than the Movie | Uz315vww3zI
+- 947,796 | 16 min | Fin Films (1,030 subs, 2 mo) | Why El Chapo Can Never Escape This Prison | llWJEPIFckM
+- 901,924 | 55 min | Moon Drum (12,100 subs, 1 mo) | Prison Gang Bullies the Wrong Inmate, Not Knowing He's a Special Forces Operative | NYG9WCV0O5A
+- 567,875 | 22 min | Fourth & Felony (2,190 subs, 1 mo) | How an Olympic Snowboarder Became the FBI's Most Wanted Man | HaZqa31hR6I
+- 521,873 | 16 min | Madson Brief (19,500 subs, 9 mo) | Nigerian Bandits Kidnapped an American — SEAL Team 6 MASSACRED Them | LlOgsPrwuVo
+- 459,726 | 12 min | Wolfsight (790 subs, 2 mo) | The Gang That Blew Up a German ATM Every Day | iG91vxoyhBc
+- 453,713 | 17 min | Scene Zero Comms (4,750 subs, 2 mo) | The Galante Hit at Joe and Mary's (Reconstructed in 3D): How the Bonanno Boss Died at Lunch? | 6N7AK5UHQ7s
+- 419,373 | 16 min | Turf Maps (3,340 subs, 1 mo) | The Mexican Mafia VS Nuestra Familia Prison War (Mapped) | bQ6n4FC43DU
+- 382,204 | 13 min | DOCUMENTALES DEL NARCO (649 subs, 1 mo) | IVÁN ARCHIVALDO: el ÚLTIMO CHAPITO que sigue libre | Cómo se fue quedando SOLO | I2uUCgKpJGk
+- 365,947 | 76 min | Investigate Latin America (15,100 subs, 14 mo) | Inside Tijuana’s Meth War: The Brutal Battle against the Cartels | Investigate LATAM | EI8XIYdLmtg
+- 343,877 | 27 min | Hollywood Unmade (3,200 subs, 3 mo) | Donnie Brasco's Real Mob Boss Was Found With His HANDS Cut Off for Vouching for an FBI Agent | UEj5DJy6qXY
